@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T18:50:31.274906+00:00",
-  "count": 436,
-  "shutdown_count": 44,
+  "generated_at": "2026-12-03T00:00:23.300943+00:00",
+  "count": 423,
+  "shutdown_count": 42,
   "by_country": {
-    "United Arab Emirates": 436
+    "United Arab Emirates": 423
   },
   "by_industry": {
-    "Construction / Infrastructure": 177,
-    "Financial Services / Fintech": 68,
+    "Construction / Infrastructure": 167,
+    "Financial Services / Fintech": 67,
     "Energy / Oil & Gas": 39,
-    "Technology / Software": 37,
+    "Technology / Software": 36,
     "Other": 31,
     "Information and communication": 18,
     "Other service activities": 17,
@@ -18,16 +18,16 @@
     "Financial and insurance activities": 6,
     "Transportation and storage": 5,
     "Hospitality / Tourism": 4,
-    "Real estate activities": 4,
     "Public administration and defence; compulsory social security": 3,
+    "Real estate activities": 3,
     "Healthcare / Pharma": 2,
     "Accommodation and food service activities": 2,
     "Wholesale and retail trade; repair of motor vehicles and motorcycles": 2
   },
   "sources": [
-    "Jooble (12)",
+    "Jooble (9)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (48)",
+    "Workday (3)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -151,14 +151,15 @@
         "valves",
         "civil",
         "construction",
-        "commissioning"
+        "commissioning",
+        "quality control"
       ],
       "seniority": "Mid",
       "shutdown": true,
       "nationals_only": null,
       "posted": "2026-12-01T10:43:15.231Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_016d7ac3f52152",
@@ -183,7 +184,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T10:08:11.407Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_18f7634301c680",
@@ -210,7 +211,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T10:06:19.918Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_ce1319168e5e8a",
@@ -237,7 +238,7 @@
       },
       "posted": "2026-12-01T08:41:41.524Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_e48b0daf451801",
@@ -265,7 +266,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T08:14:18.934Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_f743b1c621db3b",
@@ -315,7 +316,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T06:44:25.621Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_45f74642559c48",
@@ -344,7 +345,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T06:27:15.658Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_6685540632184a",
@@ -370,7 +371,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T06:24:57.856Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_c66c674204a694",
@@ -396,7 +397,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T05:11:04.480Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_f06a455bb680ea",
@@ -418,7 +419,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -440,7 +441,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -462,7 +463,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_201253e004c456",
@@ -556,7 +557,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T06:18:37.272Z",
       "first_seen": "2026-11-30T11:15:09.523658+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_9b9d5bd0812e73",
@@ -585,7 +586,7 @@
       "nationals_only": null,
       "posted": "2026-11-28T19:29:46.942Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_71bc9ef5dc0619",
@@ -609,7 +610,7 @@
       "nationals_only": null,
       "posted": "2026-11-28T19:12:41.696Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_9cadf05d342711",
@@ -636,7 +637,7 @@
       "nationals_only": null,
       "posted": "2026-11-28T19:05:00.151Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_286c5bf5639fac",
@@ -665,7 +666,7 @@
       "nationals_only": null,
       "posted": "2026-11-28T15:46:52.093Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_ee74eac31a6270",
@@ -693,7 +694,7 @@
       "nationals_only": null,
       "posted": "2026-11-28T15:40:48.658Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_e39fd7f0fdddb2",
@@ -715,7 +716,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_79cd560380510e",
@@ -737,7 +738,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -759,7 +760,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_2e9748737e70ce",
@@ -783,7 +784,7 @@
       "nationals_only": null,
       "posted": "2026-11-29T08:35:01.167Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_9e13ad2f83ea9a",
@@ -805,7 +806,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_6317c237fe0962",
@@ -827,7 +828,7 @@
       "nationals_only": null,
       "posted": "2026-10-04T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_dbb73395ada88b",
@@ -874,7 +875,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -896,7 +897,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -918,7 +919,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T10:58:04.731Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_9a8ab4170e3daf",
@@ -940,7 +941,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_240f98b4ab0454",
@@ -965,7 +966,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T01:38:39.0770000",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_97d57a9bd03840",
@@ -1046,7 +1047,7 @@
       "nationals_only": null,
       "posted": "2026-11-27",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_e01bf41e2f53e8",
@@ -1072,7 +1073,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T09:19:42.229Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_bf77bde81d9609",
@@ -1101,7 +1102,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T07:08:03.522Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_1980b8c87987ce",
@@ -1130,7 +1131,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:15:49.113Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_de6d2a4151cc7a",
@@ -1155,7 +1156,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T04:51:40.568Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_c2ede4f91a9d9e",
@@ -1183,7 +1184,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T13:38:11.982Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_12339ae3e5b286",
@@ -1208,7 +1209,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T12:34:58.187Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_f028b198b6c738",
@@ -1256,7 +1257,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:28.456Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_bf17442a92d6e6",
@@ -1280,7 +1281,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:03.639Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_d736563f1a4757",
@@ -1302,7 +1303,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_6c07e83a0828a3",
@@ -1470,7 +1471,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T09:33:17.825Z",
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_3b7db57bc1a85f",
@@ -1522,7 +1523,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T08:04:44.326Z",
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_94432f7e4f2aeb",
@@ -1577,7 +1578,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T05:11:16.615Z",
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_650e3d7637af18",
@@ -1604,7 +1605,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T13:29:55.061Z",
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_5c24c5d9635670",
@@ -1746,7 +1747,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T09:09:32.099Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_9ab65c3759081a",
@@ -1822,7 +1823,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T07:37:04.079Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_ca309f502fdc60",
@@ -1870,7 +1871,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T07:06:42.479Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_00352d976a686d",
@@ -1895,7 +1896,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:52:00.605Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_0fb97f230e44d0",
@@ -2244,7 +2245,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T09:49:08.466Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-30T11:15:09.523658+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_867ced2795fce7",
@@ -2836,7 +2837,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_4a41a5c2a322d9",
@@ -2858,7 +2859,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_78ccb04faca3be",
@@ -2880,7 +2881,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:45:22.285Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_a3d7b42ed79ec4",
@@ -2902,7 +2903,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:41.82Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_7f428c45f8bf59",
@@ -2924,7 +2925,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:20.624Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -3103,7 +3104,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T09:34:30.568Z",
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_3b9151051ff5ea",
@@ -3321,7 +3322,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:21:32.359Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_841d5cdaeff015",
@@ -3343,7 +3344,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T13:31:48.757Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_bff735be84a835",
@@ -3365,7 +3366,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:26:38.855Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_68ca16a2d83a65",
@@ -3387,7 +3388,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:28.144Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_71d1ecda383ba1",
@@ -3409,7 +3410,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:36.248Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_ecfd978ef7a09f",
@@ -3534,7 +3535,7 @@
       "nationals_only": null,
       "posted": "2026-11-20",
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_4c31716bdb60f2",
@@ -3745,7 +3746,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_c810ad381c2c69",
@@ -4088,7 +4089,7 @@
       "nationals_only": null,
       "posted": "2026-11-18T12:41:07.695Z",
       "first_seen": "2026-11-19T10:03:06.610654+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_cdcac418c4e989",
@@ -4946,7 +4947,7 @@
       "nationals_only": null,
       "posted": "2026-11-10T22:12:13.3200000",
       "first_seen": "2026-11-14T08:43:52.283828+00:00",
-      "last_seen": "2026-11-18T09:52:20.033614+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_ceb5087cc895ff",
@@ -5321,7 +5322,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_496dd74bf874c6",
@@ -5641,7 +5642,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:51.82Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_e026bf8a08e950",
@@ -6558,7 +6559,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T06:23:03.139Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_1eb919a69f9905",
@@ -6580,7 +6581,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:29:09.325Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_2b0c08d55b1610",
@@ -6602,7 +6603,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:31:30.654Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_960ec18868c2eb",
@@ -6624,7 +6625,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:17:07.859Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_0fe98b1b571ee4",
@@ -6646,7 +6647,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -6668,7 +6669,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:24:45.637Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_3c4097a5edd510",
@@ -6692,7 +6693,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T13:40:22.731Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_2a01f2349f025e",
@@ -6739,199 +6740,6 @@
       "last_seen": "2026-11-29T09:59:05.694842+00:00"
     },
     {
-      "id": "smartrecruiters_46baf5a07ebfaf",
-      "title": "Senior Design Engineer - Water",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We are seeking an experienced and innovative Senior Engineer - Water to join our dynamic team in Abu Dhabi, United Arab Emirates. In this pivotal role, you will lead technical initiatives and drive excellence in water and wastewater treatment, reclamation, and desalination projects. You will combine strong engineering expertise with strategic thinking to deliver value-added solutions that meet client needs and advance organizational objectives. This position offers the opportunity to make a meaningful impact on critical water infrastructure while mentoring a talented team and fostering a culture of continuous improvement. Lead the water engineering team in developing comprehensive technical and commercial proposals for water and wastewater treatment, reclamation, and desalination projects Manage project execution and contract coordination, ensuring seamless delivery from initiation through completion while maintaining the highest professional standards Design gravity and pressurized pipeline systems, pumping stations, storage reservoirs, manholes, and appurtenances. Build and run computer simulations to analyze pressure, flow rates, and system capacity using industry software (e.g., Water GEMS, Sewer GEMS, InfoWater, and Info Works ICM)Prepare detailed engineering drawings, layouts, profiles, and bills of quantities (BOQ). Ensure all designs align with local municipal codes, environmental regulations, and international engineering standards (must be familiar with design codes and standards of DMT and TAQA). Coordinate with urban planners, dry services, roads and mechanical teams to integrate utility layouts into broader infrastructure. Education: Bachelor’s degree in Civil, Environmental, or Water Resources Engineering. Experience: 5 to 8+ years (mid-level) in wet utilities or municipal infrastructure design. Candidates with experience in Dubai and wider UAE will be given preference. Software Proficiency: Strong working knowledge of AutoCAD/Civil 3D , Navisworks and hydraulic modeling packages like WaterGEMS, SewerGEMS, StormCAD and InfoWorks ICM. Technical Skills: Sound understanding of fluid mechanics, pipe sizing criteria, and network optimization.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160550109-senior-design-engineer-water",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "civil",
-        "planner",
-        "autocad"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-09T08:11:31.485Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_e98ec901694e1e",
-      "title": "Principal Design Engineer - Water",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We are seeking an accomplished Principal Design Engineer - Water to join our organization in Abu Dhabi, United Arab Emirates. In this strategic leadership role, you will drive the design, development, and delivery of innovative water infrastructure projects while providing technical expertise and mentorship to our engineering team. As a visionary leader, you will shape the future of water systems in the region by combining advanced engineering practices with sustainable design principles. Strategic Leadership : Provide strategic direction and leadership for wet utilities projects, ensuring alignment with organizational goals and client requirements. Act as a technical authority and subject matter expert in the field of wet utilities engineering. Project Oversight : Oversee the planning, design, and execution of complex water and wastewater infrastructure projects. Ensure projects are delivered on time, within budget, and meet quality standards. Manage risk and ensure compliance with all relevant regulations and standards. Client and Stakeholder Engagement : Build and maintain strong relationships with clients, stakeholders, and regulatory bodies Lead client meetings, presentations, and negotiations to secure and maintain projects. Team Development : Mentor and develop junior engineers and technical staff. Foster a culture of collaboration, innovation, and continuous improvement within the team. Technical Excellence : Lead the development of innovative solutions for complex engineering challenges. Ensure the application of advanced modeling techniques and software tools, such as InfoWorks and InfoWater, in project delivery. Promote the adoption of sustainable and resilient design practices in all projects. Business Development : Lead proposal development efforts. Develop and maintain relationships with key clients to secure repeat business Professional Engineer (Peng) certification, MICE or similar is required; additional certifications such as LEED AP or PMP are highly desirable. Minimum of 15 years of experience in wet utilities engineering, including leadership roles out of which minimum 8 years should be in UAE or other GCC countries. Proven track record in managing large-scale, multidisciplinary projects. Extensive experience with hydrology, hydraulic modeling, and municipal infrastructure design. Proficiency in relevant software tools, including Sewer GEMS, Water GEMS, Info Works, InfoWater, and GIS applications. Key Skills: Strong leadership and team management abilities. Expertise in water and wastewater infrastructure design and management. Advanced knowledge of hydrology and hydraulic modeling. Exceptional communication and stakeholder management skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160546186-principal-design-engineer-water",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-09T08:06:53.812Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_9401614b7ae33f",
-      "title": "Senior Engineer - ICT",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "AECOM is seeking an experienced Senior ICT / Digital Infrastructure Engineer with 10–15 years of relevant experience in the planning and design of site-wide ICT infrastructure, Outside Plant (OSP) networks, fibre optic connectivity, and telecommunications infrastructure for large-scale masterplanning, urban development, and infrastructure projects The successful candidate will be responsible for leading ICT infrastructure design activities across various project stages, from Concept Master Planning (CMP) and Detailed Master Planning (DMP) through Concept Design, Detailed Design, and IFC The role requires strong technical expertise in ICT passive infrastructure, multidisciplinary design coordination, and familiarity with UAE and KSA authority requirements and international standards Key Responsibilities 1. Site-Wide ICT & OSP Infrastructure Design Lead the planning and design of site-wide ICT and telecommunications infrastructure for large-scale developments, mixed-use communities, and infrastructure projects Develop OSP infrastructure designs, including underground duct networks, multiway duct banks, manholes, handholes, chambers, and associated civil infrastructure Design fibre optic backbone and distribution networks, including FTTx, GPON, passive optical networks, and fibre ring topologies Develop ICT network connectivity strategies, including network topology, fibre allocation, redundancy, diversity, and capacity planning Plan and coordinate telecom infrastructure facilities, including Points of Presence (POP), Main Distribution Rooms (MMR), and network interface locations. Develop infrastructure requirements and connectivity provisions for Smart City, ITS, security, IoT, and other site-wide technology systems Coordinate GSM/mobile telecommunications infrastructure requirements, including macro tower plot allocations, fibre and power connectivity, and interfaces with telecom operators 2. Engineering Design & Technical Deliverables Prepare and review ICT design reports, Basis of Design documents, technical specifications, drawings, and Bills of Quantities (BOQs) Develop site-wide ICT network schematics, fibre connectivity diagrams, duct allocation schedules, and infrastructure layouts Perform preliminary ICT network capacity assessments, fibre core allocation, duct sizing, and infrastructure demand calculations Ensure designs comply with relevant international standards (TIA, BICSI, ISO/IEC, ITU-T) and applicable local authority requirements 3. Multidisciplinary Coordination & Project Delivery Coordinate closely with masterplanning, roads, utilities, electrical, ITS, security, and other engineering disciplines to ensure integrated infrastructure design Coordinate ICT utility corridors, road crossings, network interfaces, and infrastructure tie-ins with existing and proposed networks Liaise with clients, telecommunications operators, authorities, and specialist subconsultants to resolve technical requirements and design interfaces Provide technical guidance to engineers, designers, and BIM/CAD teams, ensuring the quality and timely delivery of project documentation Participate in design reviews, technical workshops, and authority coordination meetings &#xa0; Qualifications & Experience Bachelor's degree in ICT, Telecommunications, Electrical Engineering, or a related discipline 10–15 years of relevant engineering experience, with substantial hands-on experience in site-wide ICT infrastructure and OSP design Demonstrated experience delivering ICT infrastructure designs for large-scale masterplanning, urban developments, infrastructure, and public realm projects Strong knowledge of fibre optic networks, telecom duct infrastructure, network topology, and passive ICT systems Familiarity with telecommunications operator requirements and applicable UAE/KSA regulations Experience coordinating with Civil 3D, Revit, and BIM-based design workflows. Strong experience preparing technical reports, design calculations, specifications, BOQ …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160546965-senior-engineer-ict",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "civil",
-        "telecommunications"
-      ],
-      "seniority": "Senior",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-11-09T07:57:38.646Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_a225030a738f90",
-      "title": "Senior Engineer - Process",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Review and verify process design calculations for sewage treatment plants (STP), pumping stations, and irrigation systems Ensure compliance with Dubai Municipality standards, guidelines, and regulations Evaluate hydraulic profiles, flow diagrams (PFDs), and piping & instrumentation diagrams (P&IDs) Assess treatment processes (primary, secondary, tertiary) and recommend improvements Review contractor’s technical submittals related to process equipment and systems Verify design reports, method statements, and material submittals Coordinate with DM for approvals, comments, and design clarifications Review and respond to RFIs related to process engineering valuate and inspect installation of process equipment such as: Pumps, blowers, filters, clarifiers Chemical dosing systems Odor control systems Ensure equipment meets project specifications and performance criteria Witness factory acceptance tests (FAT) and site acceptance tests (SAT) Monitor installation of process systems to ensure compliance with approved drawings Coordinate with civil, mechanical, and electrical teams for interface issues Conduct site inspections and issue observations/NCRs where required Ensure adherence to health, safety, and environmental standards articipate in pre-commissioning and commissioning activities Verify system performance against design parameters Monitor trial runs and process optimization Ensure proper calibration of instruments and control systems nsure all works comply with project specifications, DM standards, and international codes Support QA/QC processes and documentation Review O&M manuals and as-built documentation",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160542482-senior-engineer-process",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "process engineering",
-        "piping",
-        "pumps",
-        "qa/qc",
-        "instrumentation",
-        "electrical",
-        "civil",
-        "control systems",
-        "commissioning",
-        "pre-commissioning"
-      ],
-      "seniority": "Senior",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-11-09T07:18:22.100Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_35c1f3b6e8d5b4",
-      "title": "Electrical Design - Dry Utilities",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Job Summary We are seeking an experienced Electrical Infrastructure Design Engineer experienced in design consultancy, particularly in infrastructure and land development projects across the UAE and KSA. The candidate should have strong technical expertise in dry utilities design, electrical distribution networks, street lighting, and telecommunications infrastructure. Key Responsibilities Design and coordinate electrical infrastructure networks for land development projects, including primary substations, HV corridors, distribution substations, package unit substations, feeder pillars, service turrets, MV networks (up to 33kV), and LV networks. Develop dry utility infrastructure designs from concept master planning through detailed design stages. Undertake utility corridor space proofing, Right of Way (ROW) assessments, and utility coordination with wet utilities, roads, transportation, landscaping, and other infrastructure disciplines. Perform electrical network calculations, load assessments, cable sizing, voltage drop calculations, and prepare technical reports. Design telecommunications infrastructure networks, including duct routes, manholes, and coordination for GSM coverage requirements. Prepare street lighting designs for various road classifications and ROWs, including lighting calculations, Single Line Diagrams (SLDs), load schedules, and landscape lighting branch wiring. Develop electrical infrastructure designs using Civil 3D and ensure compliance with project specifications and authority requirements. Coordinate with multidisciplinary teams, clients, contractors, and relevant authorities to ensure timely and accurate project delivery. Explore digital design solutions, innovative technologies, and workflow improvements to enhance design efficiency and manage deliverables across multiple projects. Ensure all designs comply with applicable UAE and KSA authority standards, guidelines, and regulations. 4–5 years of relevant experience in electrical infrastructure design within an engineering design consultancy. Experience working on infrastructure and land development projects. Strong knowledge of UAE and KSA authority requirements, standards, and regulations. Proven experience in electrical network calculations, utility coordination, and detailed design development.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160535059-electrical-design-dry-utilities-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "civil",
-        "telecommunications"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-09T05:24:41.456Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_2f1864dc9597d4",
-      "title": "Engineer - EICA",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We are seeking a detail-oriented and analytical Engineer - EICA to join our team in Abu Dhabi, United Arab Emirates. In this role, you will&#xa0; Support Electrical, Instrumentation, Control and Automation design activities for various projects. The engineer will work under the guidance of Senior/Principal Engineers and will be involved in preparation of design drawings, calculations, specifications and other engineering deliverables. &#xa0; Main Responsibilities Assist in preparation of Electrical, Instrumentation and Control engineering deliverables. Prepare and update electrical load schedules, cable schedules, equipment schedules and single line diagrams. Assist with LV/MV system design, including MCCs, switchboards, transformers, generators, UPS, VFDs and motors. Carry out basic electrical calculations such as cable sizing, voltage drop, load calculations and equipment sizing. Assist in preparation of instrumentation index, instrument datasheets, I/O lists and instrument cable schedules. Assist in preparation of PLC, RTU, HMI and SCADA-related documents. Prepare and update control philosophy, control narratives, cause and effect diagrams and I/O schedules under the direction of senior engineers. Review electrical and instrumentation drawings and identify any design or coordination issues. Coordinate with Process, Mechanical, Civil, Structural and other disciplines for design interfaces. Assist in review of vendor drawings, technical submittals and equipment documents. Support preparation of design report, technical specifications, tender documents. Assist during design reviews, client meetings and technical coordination meetings. Support site surveys and verification of existing electrical, instrumentation and control systems. Maintain project drawings, calculations, comments and other engineering records. Follow project specifications, client requirements and applicable international standards. In-depth and strong understanding of UAE/ KSA authority guidelines is a must. &#xa0; Proven experience in electrical engineering, instrumentation, or control systems design and implementation 4-5 years’ experience of working in Design consultancy. Bachelors or Master’s Degree in Electrical Engineering Strong knowledge of automation systems, PLC programming, and SCADA platforms Proficiency with CAD software and technical design tools Solid understanding of electrical principles, circuit design, and industrial control systems Experience with troubleshooting and diagnostics of complex technical systems Strong analytical and problem-solving skill set Excellent organizational and project management capabilities",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160534629-engineer-eica",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "instrumentation",
-        "electrical",
-        "civil",
-        "structural",
-        "scada",
-        "plc",
-        "control systems",
-        "project management"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-09T05:16:26.949Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_343bd5a3f767cb",
-      "title": "Advisor - Safety, Health & Environment - Storm Water Experienced",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Role purpose The HSE Advisor supports the PMC’s HSE oversight of a major stormwater infrastructure programme in the UAE. Working under the senior HSE lead, the role monitors contractors’ safety, health and environmental performance on site. It also makes sure the works comply with the contract, UAE regulations and the client’s HSE requirements. Key responsibilities Carry out regular site inspections and audits of contractor activities, record findings and track corrective actions to closure. Review contractor HSE plans, risk assessments, method statements and permit-to-work documents, and escalate concerns to the senior HSE lead. Monitor high-risk stormwater activities such as trenching and excavation, confined space entry, work at height, lifting operations, traffic management, dewatering and heat stress. Support environmental compliance, including dust, noise, waste, spill control and stormwater discharge, and check that permit conditions are met. Take part in incident investigations, and help make sure lessons learned are shared. Collect HSE data and prepare weekly and monthly reports on HSE performance. Check that workers are inducted, trained and competent, and that welfare standards are met. Attend HSE meetings, toolbox talks and site walkdowns, and promote good safety behaviour on site. Liaise with the contractors’ HSE teams and, where needed, the relevant authorities. Qualifications and experience Bachelor’s degree or diploma in Engineering, Occupational Health and Safety, Environmental Science or a related field. NEBOSH International General Certificate, or equivalent, as a minimum. The NEBOSH Diploma is preferred, or progress towards it. [8-10]+ years of HSE experience in construction or infrastructure, with at least [3-5] years in the UAE or GCC. Experience on civil, drainage, water or other infrastructure projects. Stormwater experience is an advantage. Experience in a PMC, client-side or supervision role is preferred, but not essential. Working knowledge of UAE HSE requirements, such as the applicable local authority or emirate frameworks (for example OSHAD in Abu Dhabi). Understanding of ISO 45001 and ISO 14001. Good report writing, communication and stakeholder skills",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160486390-advisor-safety-health-environment-storm-water-experienced",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "construction",
-        "hse",
-        "nebosh",
-        "confined space"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-08T13:26:05.811Z",
-      "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
       "id": "nadia global_1cef70f51a50c3",
       "title": "AV Technical Presales / Solution Architect",
       "company": "NADIA Global (agency)",
@@ -6951,7 +6759,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -6973,7 +6781,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T09:13:47.237Z",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "greenhouse_574263ca6e88fd",
@@ -6997,7 +6805,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_b7e04ecfdd7ff2",
@@ -7129,7 +6937,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:26.937Z",
       "first_seen": "2026-11-07T08:29:46.769209+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_12c4a7414a9b60",
@@ -7243,7 +7051,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T02:42:34-05:00",
       "first_seen": "2026-11-06T09:01:35.772476+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_517f469539ee8a",
@@ -7511,7 +7319,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T11:52:12.244Z",
       "first_seen": "2026-11-05T09:09:40.360829+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_5fc7609f40a657",
@@ -7681,7 +7489,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:36:48.523Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_2326cabc94e4b6",
@@ -7749,7 +7557,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T14:48:52.536Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_e8ceacc3b86383",
@@ -7842,30 +7650,6 @@
       "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
-      "id": "adecco_969f633d5ae473",
-      "title": "Property Management Accountant",
-      "company": "Adecco Middle East (agency)",
-      "location": "JLT, Dubai",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Property Management Accountant. Construction and Realestate Full time Permanent. Location: JLT, Dubai. Listed via Adecco Middle East recruitment agency — full JD & apply via the link.",
-      "url": "https://foeurope.my.salesforce-sites.com/jobboard/JobRegister?JobId=a1hSa000004qQ0vIAE",
-      "source": "Adecco",
-      "company_type": "agency",
-      "industry": "Real estate activities",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-04T07:32:16.827Z",
-      "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
       "id": "adecco_1e0fe7bf53341a",
       "title": "Cost Manager",
       "company": "Adecco Middle East (agency)",
@@ -7909,7 +7693,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:10.068Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_0bc12509e51b43",
@@ -7931,7 +7715,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:36:49.925Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_1db0f752adfb9f",
@@ -7953,7 +7737,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:35:21.588Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_1398f568e8321d",
@@ -8053,7 +7837,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:42:58.977Z",
       "first_seen": "2026-11-01T08:53:52.695571+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_5de7927110e78d",
@@ -8075,7 +7859,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_9d3e3e2a88e25c",
@@ -8208,7 +7992,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -8230,7 +8014,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_4091b0010f4422",
@@ -8255,28 +8039,6 @@
       "posted": "2026-11-17",
       "first_seen": "2026-10-27T07:29:19.898632+00:00",
       "last_seen": "2026-11-19T10:03:06.610654+00:00"
-    },
-    {
-      "id": "workday_e34d9dbaa7e7cb",
-      "title": "Specialist, Franchise Innovation",
-      "company": "Mastercard",
-      "location": "Dubai, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Specialist, Franchise Innovation About Mastercard Mastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that benefits everyone, everywhere by making transactions safe, simple, smart and accessible. Through secure data, technology, partnerships and innovation, we help individuals, businesses and governments realize their greatest potential. The Mastercard Franchise model is the foundation of our global network, enabling trust, interoperability, scale and innovation across the payments ecosystem. The Franchise organization plays a critical role in protecting network integrity, enabling new business models, onboarding ecosystem participants and driving sustainable growth across traditional and emerging payment flows. Overview The Franchise Innovation team is responsible for developing and deploying innovative Franchise solutions that support Mastercard's customers and strengthen the payments ecosystem across Eastern Europe, Middle East and Africa (EEMEA). We work at the intersection of payments innovation, ecosystem enablement, compliance and business growth. We are seeking a highly analytical and motivated Analyst to join our Dubai-based team. The successful candidate will support the development, promotion and execution of Franchise-enabled solutions that help customers grow while ensuring adherence to Mastercard Standards. The role combines customer engagement, data analysis, market intelligence, ecosystem monitoring and operational support for onboarding new participants into the Mastercard network. This is an excellent opportunity for an individual seeking exposure to the rapidly evolving payments industry, emerging business models, digital commerce, fintechs, service providers and the broader Mastercard ecosystem. Key Responsibilities • Support the promotion and adoption of Mastercard Franchise solutions with customers across the EEMEA region. • Assist in customer engagements by presenting Franchise programs, standards and value propositions. • Develop internal and customer-facing presentations, reports and supporting materials. • Analyze transaction data to identify trends, opportunities, risks and areas requiring attention. • Support the onboarding and enablement of new Service Providers and other ecosystem participants. • Assist in managing Franchise Innovation initiatives, ensuring milestones and deliverables are tracked effectively. • Support process improvements, automation initiatives and operational excellence projects. Requirements • Experience in payments, merchant acquiring, e-commerce or payment network operations is required. • Experience working with customers, data analysis, reporting and business insights is desirable. • Strong analytical and problem-solving skills with the ability to translate data into actionable insights. • Excellent attention to detail and ability to manage multiple priorities simultaneously. • Strong team player with good communication and presentation skills with the ability to engage both business and technical audiences. • Ability to work effectively within a cross-functional and multicultural environment. • Self-motivated, organized and able to operate with a sense of urgency. • Strong stakeholder management and collaboration skills. • Curiosity about emerging payment technologies, fintech innovation and evolving business models. • Proficiency in Microsoft Excel, PowerPoint and Word.  …",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Analyst--Franchise-Innovation_R-293349",
-      "source": "Workday:Mastercard",
-      "company_type": "employer",
-      "industry": "Financial Services / Fintech",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-09",
-      "first_seen": "2026-10-27T07:29:19.898632+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
     },
     {
       "id": "workday_5a0f0728463594",
@@ -8360,58 +8122,6 @@
       "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
-      "id": "smartrecruiters_f1055d1101c76d",
-      "title": "Land Surveyor – Infrastructure & Bridges",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We're looking for a **Land Surveyor – Infrastructure & Bridges** to join our dynamic project team in Abu Dhabi, United Arab Emirates. In this role, you will play a critical part in ensuring the precision and accuracy of surveying activities for major infrastructure and bridge construction projects. You will work collaboratively with engineers, contractors, and site teams to verify that all surveying work complies with approved specifications, coordinates, and project standards.&#xa0; Conduct comprehensive surveying inspections and verification activities for infrastructure and bridge construction works, ensuring compliance with approved drawings and project specifications Establish, verify, and maintain survey control points, benchmarks, coordinates, and levels before, during, and after construction phases Verify setting-out and alignment for critical structural elements including bridge foundations, piles, pile caps, abutments, piers, retaining walls, and bridge decks Inspect surveying work related to roads, earthworks, drainage systems, utilities, and other infrastructure components Verify excavation levels, formation levels, embankments, road profiles, and finished levels to ensure accuracy and compliance Review and analyze survey reports, setting-out data, level records, and as-built drawings submitted by contractors Coordinate effectively with the contractor's survey team, site inspectors, and engineering staff to identify and resolve discrepancies in levels, coordinates, and dimensions Identify surveying errors or deviations promptly and follow up on corrective actions to maintain project integrity Monitor the accuracy and calibration of surveying equipment, verify calibration certificates, and ensure all instruments meet project requirements Maintain organized and accurate survey inspection records, prepare comprehensive progress reports, and support project handover documentation Ensure all surveying activities adhere to applicable industry standards, regulations, and best practices **Required Qualifications:** Diploma or Bachelor's degree in Surveying, Geomatics, Civil Engineering, or related discipline, with proven experience in surveying inspection for infrastructure, bridge, or major civil construction projects Proficiency in operating surveying equipment (Total Station, GNSS/GPS systems, Auto Level) and knowledge of setting-out procedures, leveling techniques, and coordinate systems Demonstrated ability to read, interpret, and analyze construction drawings and survey data Excellent communication, coordination, and reporting skills with strong organizational abilities and meticulous attention to detail Professional surveying certifications, UAE project experience, and proficiency in surveying software and digital documentation systems is preferred",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160196954-land-surveyor-infrastructure-bridges",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "structural",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-06T13:28:19.353Z",
-      "first_seen": "2026-10-27T07:29:19.898632+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
-      "id": "smartrecruiters_78d77bb6d496c2",
-      "title": "Civil Inspector",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We're looking for a detail-oriented and collaborative Civil Inspector to join our team in Abu Dhabi, United Arab Emirates. In this role, you will play a vital part in ensuring the quality, safety, and compliance of civil construction works. You will work closely with engineers, contractors, and other stakeholders to monitor construction activities, verify adherence to specifications, and maintain the highest standards of project delivery. Your meticulous attention to detail, analytical mindset, and decisive approach will be essential in identifying and resolving site issues efficiently while supporting our commitment to transparent and organized project execution. Inspect and monitor civil and infrastructure works, including roads, earthworks, pavements, kerbs, footpaths, and associated structures to ensure compliance with approved drawings and specifications Conduct thorough inspections of excavation, backfilling, compaction, subgrade, subbase, road base, and asphalt works, maintaining detailed records of all findings Monitor concrete works, including reinforcement, formwork, concrete placement, curing, and finishing, ensuring adherence to quality standards and project requirements Inspect drainage structures, manholes, catch basins, chambers, culverts, and other civil structures for proper construction and functionality Verify line, level, alignment, dimensions, and elevations in accordance with approved drawings and project specifications Review and verify Inspection Requests (IRs), shop drawings, method statements, and material approvals with precision and transparency Coordinate with surveyors to verify setting-out, levels, and as-built information, ensuring accurate and organized project documentation Witness and monitor field and laboratory testing, including compaction, concrete, and asphalt testing, maintaining comprehensive testing records Identify defective or non-conforming works and follow up on corrective actions, working collaboratively with contractors to resolve issues efficiently Coordinate with the Resident Engineer, Assistant Resident Engineer, Contractor, and other discipline inspectors to address site challenges and maintain project momentum Monitor interfaces between civil works, roads, drainage, wet utilities, and dry utilities to ensure seamless integration and compliance Maintain organized inspection records, daily reports, testing records, and quality documentation in accordance with project standards and local UAE regulations Support final inspections, completion of outstanding works, and project handover activities Demonstrate resilience and problem-solving abilities when addressing complex site conditions and construction challenges Communicate findings and recommendations clearly through written reports and verbal updates to project stakeholders **Required Qualifications:** Diploma or Bachelor's Degree in Civil Engineering or related discipline Minimum 5 years of proven experience in civil inspection for infrastructure projects Strong knowledge of roads, earthworks, pavements, concrete works, and drainage structures with proficiency in reading and interpreting construction drawings and specifications Solid understanding of inspection procedures, field testing methodologies, quality documentation, and inspection software Excellent written and verbal communication skills in English Strong organizational and time management abilities Knowledge of UAE construction standards, regulations, and safety protocols Problem-solving abilities and analytical thinking skills",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160202269-civil-inspector",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "construction",
-        "commissioning"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-06T13:30:58.097Z",
-      "first_seen": "2026-10-26T07:33:08.518193+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
       "id": "smartrecruiters_8480136c04575e",
       "title": "Assistant Resident Engineer – Civil & Wet Utilities",
       "company": "AECOM",
@@ -8461,7 +8171,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T11:42:24.3630000",
       "first_seen": "2026-10-23T07:09:17.143435+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_b02bbac63836fa",
@@ -8609,7 +8319,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -8631,7 +8341,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -8653,7 +8363,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -8675,7 +8385,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -8697,7 +8407,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_72b9a39d9c3419",
@@ -8752,34 +8462,6 @@
       "last_seen": "2026-11-26T10:35:07.394144+00:00"
     },
     {
-      "id": "smartrecruiters_4b5d16b01f647e",
-      "title": "Senior Advisor - Safety, Health & Environment",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We are seeking a Senior Advisor - Safety, Health & Environment to join our organization in Abu Dhabi, United Arab Emirates. In this pivotal role, you will serve as a strategic leader and trusted advisor, driving the development and implementation of comprehensive safety, health, and environmental programs across our operations. You will champion a culture of safety excellence, ensure full compliance with UAE regulations and international standards, and mentor teams to foster a proactive approach to risk management and environmental stewardship. Develop, implement, and continuously enhance organization-wide safety, health, and environmental policies, procedures, and programs that align with UAE labor laws, OSHA standards, and industry best practices Conduct comprehensive risk assessments and hazard analyses across all operational areas, identifying potential threats to personnel safety, equipment integrity, and environmental compliance Design and oversee robust emergency response and crisis management plans, ensuring swift and effective action during critical incidents such as chemical spills, equipment failures, or workplace accidents Lead the establishment and maintenance of coordination protocols with relevant UAE authorities and emergency services, facilitating immediate and appropriate responses when required Perform detailed reviews of project plans, specifications, and operational procedures to identify and mitigate potential safety and environmental risks before they materialize Develop and deliver targeted training programs to build organizational capability in safety awareness, hazard recognition, and emergency preparedness across all levels Conduct regular audits, inspections, and compliance reviews to ensure adherence to all safety and environmental standards, documenting findings and recommending corrective actions Collaborate with cross-functional teams, project managers, and external stakeholders to integrate safety and environmental considerations into all business decisions and operations Analyze incident data and near-miss reports to identify trends, root causes, and systemic improvements, driving continuous enhancement of safety performance Mentor and support safety teams, fostering a collaborative and inclusive environment where all employees feel empowered to contribute to safety excellence Stay current with evolving safety regulations, environmental standards, and industry innovations, ensuring the organization remains at the forefront of best practices Prepare comprehensive reports and presentations for senior leadership on safety performance, compliance status, and strategic recommendations **Required Qualifications:** Bachelor's degree or higher in civil engineering, environmental science, occupational health and safety, or related engineering discipline Advanced professional certification such as NEBOSH, IOSH, or equivalent internationally recognized qualification Minimum 5-7 years of progressive experience in safety, health, and environmental management, with at least 3 years in a senior advisory or leadership capacity Proven experience working in the UAE or Middle East region, with demonstrated knowledge of UAE labor laws and local compliance requirements Expertise in risk assessments, hazard analyses, emergency response planning, audit methodologies, and corrective action management Strong analytical and problem-solving skills with proficiency in safety management systems and relevant software tools Excellent leadership, mentoring, and stakeholder management capabilities with the ability to influence at all organizational levels",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160200739-senior-advisor-safety-health-environment",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "nebosh",
-        "iosh",
-        "aws",
-        "construction"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-06T13:25:04.466Z",
-      "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
       "id": "adecco_efa4b7076dbc0e",
       "title": "Customer Delivery Consultant",
       "company": "Adecco Middle East (agency)",
@@ -8823,7 +8505,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:20.827Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_7a51bc6352a766",
@@ -8845,7 +8527,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:43.378Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_6d8705d8a2768a",
@@ -8867,7 +8549,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:53:28.319Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "smartrecruiters_bb7772a6e24563",
@@ -8919,7 +8601,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_83213239ecbd02",
@@ -9047,30 +8729,6 @@
       "last_seen": "2026-11-13T09:14:43.658235+00:00"
     },
     {
-      "id": "workday_74ea906c9191ee",
-      "title": "Partner Account Executive - Architecture",
-      "company": "Cisco",
-      "location": "Dubai, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Role Title: Partner Account Executive - Collaboration Architecture About the Role As a Partner Account Executive - Collaboration Architecture , you will be responsible for accelerating growth and driving strategic partner engagement across Cisco's market-leading Collaboration portfolio in the Gulf. You will work closely with our top Focus Partners to build dedicated Collaboration practices, expand partner-led pipeline, and accelerate customer adoption of Cisco's cloud, hybrid work, and customer experience solutions. In this role, you will develop deep domain expertise across the entire Cisco Collaboration architecture-including the Webex Suite, Webex Calling, Webex Contact Centre (CCaaS), Cisco Collaboration Devices, and Webex AI capabilities -while orchestrating joint go-to-market strategies with partner sales teams, Cisco specialist sellers, and regional account leadership. What You'll Do • Drive Partner Collaboration Strategy: Own the Collaboration business plan with aligned Focus Partners across the Gulf, setting joint growth targets, pipeline generation initiatives, and capability roadmaps. • Collaboration Practice Enablement: Coach and support partners in building and scaling profitable Cisco Collaboration practices, driving partner capability in cloud calling, modern meeting room workspaces, and contact centre solutions. • Pipeline & Deal Acceleration: Actively engage with partner sales teams on high-impact Collaboration opportunities, facilitating competitive displacements and multi-year SaaS/subscription agreements (TCV and ACV). • Cross-Functional Orchestration: Partner closely with Cisco Collaboration Specialist Sellers, Partner Technical Advocates (PAEs/SEs), and Regional Account Managers to ensure unified execution across joint accounts. • Drive Lifecycle & SaaS Adoption: Work with partners to build robust customer success and adoption motions for Collaboration subscriptions, ensuring strong renewals and expansion. • Market & Competitive Intelligence: Deliver sharp positioning and competitive differentiation for Cisco Collaboration against market alternatives (UCaaS, CCaaS, and video endpoints). Who You Are & Desired Experience • Collaboration Domain Experience: Demonstrated experience (3&#43; years) in partner sales, channel management, or solution sales specifically within Collaboration technologies, Unified Communications as a Service (UCaaS), Contact Centre (CCaaS), Cloud Calling, or Smart Workspace/Video Devices . • Partner & Channel Fluency: Strong understanding of channel sales dynamics, partner profitability models, and building joint GTM programmes with systems integrators and service providers in the Gulf region. • Subscription & SaaS Mindset: Experience selling software subscriptions, recurring revenue models, and cloud-first collaboration architectures. • Commercial & Execution Acumen: Proven track record of quota attainment, pipeline management, and closing complex multi-architecture collaboration deals. • Communication & Influencing Skills: Ability to engage and influence partner executive leadership, sales teams, and technical practices with clarity and impact. • Location & Language: Based in the UAE with strong business fluency in English and Arabic is preferred. Why Cisco? At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint. Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our  …",
-      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Dubai-United-Arab-Emirates/Partner-Account-Executive---Architecture_2025099-1",
-      "source": "Workday:Cisco",
-      "company_type": "employer",
-      "industry": "Technology / Software",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-10-14",
-      "first_seen": "2026-10-15T07:08:02.454100+00:00",
-      "last_seen": "2026-11-11T09:00:16.739903+00:00"
-    },
-    {
       "id": "workday_a229cb5cfcb422",
       "title": "Quality Professional - QA Engineering",
       "company": "Baker Hughes",
@@ -9170,7 +8828,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_b05ccb2544c87c",
@@ -9240,7 +8898,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -9262,7 +8920,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -9361,7 +9019,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:09.873Z",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_b56af1b01b5bd3",
@@ -9455,7 +9113,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:01.961Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -9477,7 +9135,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "adecco_2dc307bd58e576",
@@ -9521,7 +9179,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -9543,7 +9201,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -9592,7 +9250,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -9641,7 +9299,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-09-15T07:24:07.162600+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_b31fdfd2672f0f",
@@ -9693,7 +9351,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_0d5d75bf1a6c92",
@@ -9740,7 +9398,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "greenhouse_85ea27f586e563",
@@ -9865,7 +9523,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -9911,7 +9569,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -9933,7 +9591,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -10004,7 +9662,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -10026,7 +9684,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -10048,7 +9706,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -10070,7 +9728,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -10092,7 +9750,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -10114,7 +9772,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_bb9ba7c53b7cc3",
@@ -10165,7 +9823,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -10189,7 +9847,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -10211,7 +9869,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_4624ddd93a308a",
@@ -10279,7 +9937,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -10303,7 +9961,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -10325,7 +9983,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-01T05:30:52.087411+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_bcc952fd043a95",
@@ -10347,7 +10005,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-07-30T05:12:41.407004+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "nadia global_189e58db4441f1",
@@ -10683,7 +10341,7 @@
       "nationals_only": null,
       "posted": "2026-10-15",
       "first_seen": "2026-06-01T07:25:53.508134+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "jooble_c599368f77c64b",
@@ -10705,7 +10363,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-01T18:50:31.274906+00:00"
+      "last_seen": "2026-12-03T00:00:23.300943+00:00"
     },
     {
       "id": "workday_bc2546e7092d2d",
