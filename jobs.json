@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T10:20:33.684325+00:00",
-  "count": 426,
-  "shutdown_count": 48,
+  "generated_at": "2026-12-06T10:00:42.041208+00:00",
+  "count": 410,
+  "shutdown_count": 47,
   "by_country": {
-    "United Arab Emirates": 426
+    "United Arab Emirates": 410
   },
   "by_industry": {
-    "Construction / Infrastructure": 179,
-    "Financial Services / Fintech": 63,
+    "Construction / Infrastructure": 173,
+    "Financial Services / Fintech": 61,
     "Technology / Software": 35,
-    "Energy / Oil & Gas": 34,
     "Other": 32,
+    "Energy / Oil & Gas": 27,
     "Information and communication": 18,
     "Other service activities": 17,
-    "Manufacturing": 13,
+    "Manufacturing": 12,
     "Construction": 8,
     "Financial and insurance activities": 6,
     "Transportation and storage": 5,
@@ -25,9 +25,9 @@
     "Wholesale and retail trade; repair of motor vehicles and motorcycles": 2
   },
   "sources": [
-    "Jooble (10)",
+    "Jooble (8)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (3)",
+    "Workday (0)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -56,7 +56,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T06:58:12.0770000",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_2bb8af409383a3",
@@ -82,7 +82,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T13:38:53.389Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_0fa3e2285c77d1",
@@ -110,7 +110,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T13:14:01.691Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_6b208b009b105e",
@@ -137,7 +137,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T11:41:46.679Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_2cc42af5970e08",
@@ -161,7 +161,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T11:16:56.509Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_46c26918ab5371",
@@ -190,7 +190,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T11:02:09.895Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_e0aa4afa5747a9",
@@ -217,7 +217,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T10:56:30.981Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_2489cf2a230fea",
@@ -244,7 +244,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T10:33:11.018Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_1a1e9c526fa661",
@@ -272,7 +272,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T09:59:58.644Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_2468c41c42cf2e",
@@ -297,7 +297,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T10:27:32.144Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_e926c09cf057c2",
@@ -323,7 +323,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T10:06:16.940Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_7fb4f493d77996",
@@ -349,7 +349,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T10:01:46.645Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_371dae8ed5c4cf",
@@ -375,7 +375,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T09:45:36.647Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_f8aeda9b2bac7a",
@@ -401,7 +401,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T09:31:56.329Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_a5220c6b7b63ce",
@@ -432,7 +432,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T09:26:32.593Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_0cf72a46971b7d",
@@ -467,7 +467,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T09:07:41.793Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_279e1070f9d05c",
@@ -494,7 +494,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T09:05:04.323Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_107a228aecdcd2",
@@ -520,7 +520,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T08:51:39.619Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_21bdab47eb86e7",
@@ -545,7 +545,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T08:33:12.482Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_a32b6014b149f1",
@@ -571,7 +571,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T05:25:40.616Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_fce66960f0fe66",
@@ -598,7 +598,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T21:20:06.164Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_a4a9101ad22091",
@@ -628,7 +628,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T21:17:31.506Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_0315e3c343290a",
@@ -657,7 +657,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T20:36:21.587Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_e8b013d11c5d89",
@@ -684,7 +684,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T20:34:02.600Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_8ba6fe5f4989c1",
@@ -712,7 +712,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T20:29:19.406Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_8d5458737b2bfd",
@@ -741,7 +741,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T20:25:38.750Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_63e08f1046b476",
@@ -769,7 +769,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T20:19:28.008Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_5a9dc6056233b0",
@@ -793,7 +793,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T11:15:37.554Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_4843ab75152e09",
@@ -850,7 +850,7 @@
       "nationals_only": null,
       "posted": "2026-12-03T04:54:10.422Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_cb1c11b7a71f52",
@@ -1031,7 +1031,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T10:43:15.231Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_016d7ac3f52152",
@@ -1056,7 +1056,7 @@
       "nationals_only": null,
       "posted": "2026-12-01T10:08:11.407Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_18f7634301c680",
@@ -1291,7 +1291,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -1313,7 +1313,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -1335,7 +1335,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_201253e004c456",
@@ -1588,7 +1588,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_79cd560380510e",
@@ -1610,7 +1610,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -1632,7 +1632,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_2e9748737e70ce",
@@ -1656,7 +1656,7 @@
       "nationals_only": null,
       "posted": "2026-11-29T08:35:01.167Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_9e13ad2f83ea9a",
@@ -1678,7 +1678,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_6317c237fe0962",
@@ -1747,7 +1747,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -1769,7 +1769,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -1791,7 +1791,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T10:58:04.731Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_9a8ab4170e3daf",
@@ -1813,7 +1813,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_240f98b4ab0454",
@@ -2129,7 +2129,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:28.456Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_bf17442a92d6e6",
@@ -2153,7 +2153,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:03.639Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_d736563f1a4757",
@@ -2175,7 +2175,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_6c07e83a0828a3",
@@ -2746,7 +2746,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T07:06:42.479Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_00352d976a686d",
@@ -2771,7 +2771,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:52:00.605Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_0fb97f230e44d0",
@@ -3713,7 +3713,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_4a41a5c2a322d9",
@@ -3735,7 +3735,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_78ccb04faca3be",
@@ -3757,7 +3757,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:45:22.285Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_a3d7b42ed79ec4",
@@ -3779,7 +3779,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:41.82Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_7f428c45f8bf59",
@@ -3801,7 +3801,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:20.624Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -3980,7 +3980,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T09:34:30.568Z",
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_3b9151051ff5ea",
@@ -4049,20 +4049,20 @@
       "salary": null,
       "contact": null,
       "skills": [
+        "quality control",
         "electrical",
         "civil",
+        "structural",
         "construction",
         "commissioning",
-        "hse",
-        "quality control",
-        "structural"
+        "hse"
       ],
       "seniority": "Mid",
       "shutdown": true,
       "nationals_only": null,
       "posted": "2026-12-04T09:31:13.719Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_5626e2eeb1d333",
@@ -4202,7 +4202,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:21:32.359Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_841d5cdaeff015",
@@ -4224,7 +4224,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T13:31:48.757Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_bff735be84a835",
@@ -4246,7 +4246,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:26:38.855Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_68ca16a2d83a65",
@@ -4268,7 +4268,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:28.144Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_71d1ecda383ba1",
@@ -4290,7 +4290,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:36.248Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_ecfd978ef7a09f",
@@ -4626,7 +4626,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_c810ad381c2c69",
@@ -4969,7 +4969,7 @@
       "nationals_only": null,
       "posted": "2026-11-18T12:41:07.695Z",
       "first_seen": "2026-11-19T10:03:06.610654+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_cdcac418c4e989",
@@ -5827,7 +5827,7 @@
       "nationals_only": null,
       "posted": "2026-11-10T22:12:13.3200000",
       "first_seen": "2026-11-14T08:43:52.283828+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_ceb5087cc895ff",
@@ -5853,33 +5853,6 @@
       "posted": "2026-11-13T11:37:28.704Z",
       "first_seen": "2026-11-14T08:43:52.283828+00:00",
       "last_seen": "2026-11-20T09:49:16.807434+00:00"
-    },
-    {
-      "id": "smartrecruiters_a36e4dd30f7d4f",
-      "title": "Graduate - Talent Delivery & Recruitment Specialist",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "The Talent Acquisition Specialist will support Emiratisation & Early Careers recruitment. This role will be responsible for attracting, engaging, and hiring UAE National talent and early-career professionals to support the organization's Emiratisation objectives and future talent pipeline. The role focuses on building strong partnerships with universities, government entities, career services, and internal stakeholders to deliver high-quality recruitment programs, internships, graduate hiring initiatives, and employer branding activities. Key Responsibilities: Source, screen, and coordinate hiring of UAE National and graduate talent. Support graduate, internship, and trainee recruitment programs. Build relationships with universities, career centers, and government partners. Attend career fairs and employer branding events. Coordinate interviews, assessments, offers, and onboarding activities. Maintain talent pipelines and recruitment reports. Ensure a positive candidate experience throughout the hiring process. UAE National with a family book. Bachelor's degree in Human Resources, Business Administration, Psychology, Marketing, or related field. Strong interest in recruitment, Emiratisation, and talent development. Internship or extracurricular experience in HR, recruitment, or events is an advantage. Strong communication and relationship-building skills. Excellent organizational and coordination abilities. Stakeholder management and networking skills. Proficient in Microsoft Office. Experience with ATS systems is an advantage. Fluent in English.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000161460672-graduate-talent-delivery-recruitment-specialist",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": {
-        "country": "United Arab Emirates",
-        "level": "only"
-      },
-      "posted": "2026-11-13T10:53:39.354Z",
-      "first_seen": "2026-11-14T08:43:52.283828+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
       "id": "smartrecruiters_7cc4a7167b25b7",
@@ -5938,7 +5911,7 @@
       "location": "United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "",
-      "description": "...to contribute to a dynamic and diverse learning environment with students from approximately... ...complex questions, conducting research, developing and testing ideas, working across... ...note: To apply, you must have a Google account. Review of applications will begin immediately...",
+      "description": "...excellence in teaching, scholarship, and creative practice; managing personnel, budgets, and facilities; and fostering a collegial, accountable, and ambitious academic environment. The successful candidate will demonstrate distinguished achievement in education,...",
       "url": "https://jooble.org/jdp/2541999146448618314",
       "source": "Jooble",
       "company_type": "unknown",
@@ -5951,7 +5924,7 @@
       "nationals_only": null,
       "posted": "2026-11-12T06:54:42.4370000",
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_ed8d36247a74b0",
@@ -6200,7 +6173,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "jooble_496dd74bf874c6",
@@ -6335,30 +6308,6 @@
       "last_seen": "2026-11-18T09:52:20.033614+00:00"
     },
     {
-      "id": "smartrecruiters_cbf668f97d7cb5",
-      "title": "Architect",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "We are seeking an accomplished and visionary Architect to join our dynamic team in Dubai, United Arab Emirates. In this pivotal role, you will lead the design and development of innovative architectural projects while collaborating with cross-functional teams to deliver exceptional results. You will be responsible for translating client visions into compelling designs, managing technical complexities, and ensuring projects are executed efficiently within approved schedules and budgets. This is an excellent opportunity to make a meaningful impact on Dubai's evolving skyline while advancing your career in a supportive and inclusive environment. Lead the conceptualization, design, and development of architectural projects from inception through completion, ensuring alignment with client objectives and project goals Review, analyze, and approve conceptual designs, technical drawings, and specifications while maintaining the highest standards of quality and precision Execute complex technical assignments independently and collaboratively, working under the direction of senior leadership while demonstrating decisiveness and analytical thinking Coordinate technical and administrative activities across departments and with external stakeholders, fostering transparent communication and efficient project delivery Develop and implement innovative architectural methods, techniques, and best practices; mentor and train architectural and design personnel to elevate team capabilities Maintain strong liaison with design, drafting, and construction teams to ensure project cohesion, consistency, and adherence to timelines Analyze building codes, regulations, and sustainability standards applicable to projects in the UAE and international markets, ensuring full compliance Manage client relationships with empathy and professionalism, providing regular updates and addressing concerns with transparency and clarity Utilize advanced modeling software and tools to create detailed technical documentation and presentations that communicate design intent effectively Collaborate with multidisciplinary teams including engineers, contractors, and consultants to optimize design solutions and resolve technical challenges Bachelor's degree in Architecture or equivalent professional qualification; professional architecture license or registration&#xa0;is required Minimum 4&#xa0;years of professional experience in architectural design, project delivery, and team leadership Experience in the Middle East, markets is highly desirable; familiarity with UAE construction practices and standards is a significant advantage",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000161216481-architect",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-12T04:35:01.509Z",
-      "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
-    },
-    {
       "id": "smartrecruiters_727c99cecab835",
       "title": "Inspector - Civil/Finishes",
       "company": "AECOM",
@@ -6441,35 +6390,6 @@
       "last_seen": "2026-11-30T11:15:09.523658+00:00"
     },
     {
-      "id": "smartrecruiters_cd5c408a5b7093",
-      "title": "Commercial Director - PMC",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "AECOM is seeking a Commercial Director to lead the commercial and contract management function for a major infrastructure programme in the UAE. As part of the Project Management Consultancy (PMC) team acting on behalf of the client, you will provide senior commercial leadership across the programme. This covers cost control, contract administration and commercial risk, and you will advise the client at the most senior level. Key responsibilities Lead the commercial and contracts team across all packages, and set the commercial strategy and controls framework for the programme. Oversee contract administration for the construction contracts, including variations, extensions of time, claims and dispute avoidance. Review and assess contractors’ claims and variation submissions, and provide clear, well-supported recommendations to the client. Manage payment certification, valuations and final accounts, making sure payments are accurate, timely and in line with the contract. Monitor budgets, cost forecasts and cash flow, and report regularly on cost performance, trends and risks. Lead procurement and tendering support, including tender strategy, evaluation, negotiation and contract award recommendations. Identify, assess and manage commercial risks, and recommend mitigation measures. Provide commercial input to change control and value engineering, and track the commercial impact of design and scope changes. Prepare commercial reports and present them to the client, steering committees and senior stakeholders. Make sure commercial processes comply with the contract, client requirements and AECOM’s internal governance. Coordinate with the design, construction supervision, project controls and legal teams, and mentor and develop the commercial team. Bachelor’s degree in Quantity Surveying, Civil Engineering, Construction Management or a related field. A Master’s degree is preferred. Chartered membership of RICS (MRICS or FRICS), or an equivalent professional qualification. 20+ years of commercial or contracts management experience on major infrastructure projects, with 5+ years in the UAE or GCC. Proven experience in a PMC, client-side or supervision consultancy role on large, multi-package programmes. Strong working knowledge of FIDIC contracts and of UAE contractual practice and requirements. Demonstrated experience assessing claims and extensions of time, and managing disputes. Strong financial acumen, with experience in cost control, forecasting and reporting. Excellent leadership, negotiation, stakeholder management and communication skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000161046509-commercial-director-pmc-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "cost control",
-        "project management",
-        "contracts",
-        "procurement",
-        "construction"
-      ],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-11T09:04:46.464Z",
-      "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
-    },
-    {
       "id": "adecco_3c989a4217dea6",
       "title": "SAP IT Support Specialist – Application Support & Implementation",
       "company": "Adecco Middle East (agency)",
@@ -6491,7 +6411,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:51.82Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_e026bf8a08e950",
@@ -6542,30 +6462,6 @@
       "posted": "2026-11-11T06:55:42.194Z",
       "first_seen": "2026-11-11T09:00:16.739903+00:00",
       "last_seen": "2026-11-17T10:20:55.686070+00:00"
-    },
-    {
-      "id": "smartrecruiters_e4e42006b0448b",
-      "title": "Safety Advisor (SHE) - Site Supervision",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We're looking for a detail-oriented and professional Advisor Safety, Health & Environment (Site) to join our team in Abu Dhabi, United Arab Emirates. In this role, you will be responsible for developing, implementing, and maintaining comprehensive safety, health, and environmental programs across our site operations. You will work collaboratively with management and staff to ensure compliance with all applicable regulations and organizational standards while fostering a strong safety culture. Conduct regular site inspections and hazard assessments to identify potential risks and non-compliance issues Develop and implement safety policies, procedures, and protocols aligned with UAE regulations and international standards Investigate incidents, accidents, and near-misses; analyze root causes and recommend corrective and preventive actions Prepare and maintain comprehensive safety documentation, records, and reports for regulatory compliance and internal review Deliver safety training and awareness programs to employees at all organizational levels Audit safety management systems and processes to ensure adherence to established standards and best practices Collaborate with site management and operational teams to develop emergency response and disaster management plans Monitor and analyze safety performance metrics and key performance indicators to drive continuous improvement Liaise with regulatory authorities and external stakeholders on health, safety, and environmental matters Stay current with changes in safety legislation and industry standards applicable to site operations Proven experience (minimum 7&#xa0;years) in occupational health and safety advisory or management roles within industrial or construction environments Strong knowledge of UAE and GCC health and safety regulations, standards, and compliance requirements Proficiency in risk assessment methodologies, hazard identification, and incident investigation techniques Demonstrated expertise in developing and implementing safety management systems and procedures Proficiency in safety management software and Microsoft Office applications Familiarity with ISO 45001 or equivalent occupational health and safety management standards",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000161027119-safety-advisor-she-site-supervision",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-11T05:36:56.785Z",
-      "first_seen": "2026-11-11T09:00:16.739903+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
       "id": "smartrecruiters_d5cff87821a34e",
@@ -6739,33 +6635,6 @@
       "last_seen": "2026-11-29T09:59:05.694842+00:00"
     },
     {
-      "id": "smartrecruiters_7f9e012607a26e",
-      "title": "Resident Engineer - Utilities",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "AECOM is seeking an experienced Senior Resident Engineer for a large roads project. The Resident Engineer will be responsible for the activities and efficiency of his staff for the satisfactory prosecution of the work under his supervision. He has the responsibility to build and maintain an organization that can effectively provide the necessary staking, testing and inspection to ensure the project is constructed according to the plans and specifications. He/she will familiarize rapidly with the plans, specifications and amendments to effectively administer the work. Job Duties Monitor the client’s program or progress report Ensure the Client’s compliance with the Contract Documents. Inspect all workmanship and material. Coordinate the supply of vertical and horizontal controls for the Client’s. Make layout checks online and grades. Coordination with other Clients. Maintain all file records on designated forms. These records include all reports on work force, equipment, progress, safety, etc. Review and approve the Client’s shop drawings. Locate, execute and interpret all soils and materials testing according to the provisions in the Contract Documents and Specifications. Responsible for the Contract and will not relieve the Clients of his responsibilities without authorization. Responsible for the final materials submittals and approval. Check and certify progress payments to the Clients. Check personnel, equipment and material costs for all Variation Orders and Change Orders required under the terms of the Contract. Review requests for additional compensation and time extension. Prepare Variation Orders for all ‘ Additional ’ and ‘ New’ works. Preparation of the Monthly Report. Site Safety monitoring wherein the monitoring activities, meeting, reviews, safety violations, rectification measures, and accident reports are included in the Monthly Progress Report. When necessary, determine proper costs of additions or credits due to the Client and recommend appropriate action. Inspect safety conditions and inform the Clients of construction safety violations and follow up action to be taken. Bachelor's degree in Civil Engineering or a related field Previous experience with RTA projects is preferred&#xa0; Professional Engineering (PE) license preferred Minimum 20&#xa0;years of experience in infrastructure engineering, with a focus on managing large-scale projects including Roads, Bridges & Underpasses Strong knowledge of infrastructure development, construction methodologies, and quality control processes Excellent project management skills, including budget and schedule management Advanced problem-solving and analytical abilities Strong technical report writing and communication skills Ability to work efficiently in a fast-paced environment and manage multiple projects simultaneously Willingness to work on-site and travel as required for project needs",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160870909-resident-engineer-utilities-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "quality control",
-        "civil",
-        "project management",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-10T13:09:19.711Z",
-      "first_seen": "2026-11-11T09:00:16.739903+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
-    },
-    {
       "id": "smartrecruiters_f484677eb59ca1",
       "title": "Land Surveyor",
       "company": "AECOM",
@@ -6795,33 +6664,6 @@
       "posted": "2026-11-24T06:26:19.929Z",
       "first_seen": "2026-11-11T09:00:16.739903+00:00",
       "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_8be4e85f3deb79",
-      "title": "Material Inspector - Infrastructure",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "​​​​​​​We are seeking an experienced Material Inspector – Infrastructure to monitor, inspect, and verify all construction materials used on infrastructure projects to ensure compliance with approved specifications, quality standards, contract requirements, and authority regulations. The successful candidate will be responsible for material inspections, factory and site acceptance activities, material approvals, testing verification, and quality assurance for roads, utilities, drainage, and associated infrastructure works. Inspect all construction materials delivered to the project site against approved material submittals and project specifications. Verify material compliance with approved drawings, technical specifications, BOQ, and relevant authority requirements. Check material certificates, test reports, manufacturer certificates, and compliance documentation. Conduct visual inspections of materials to identify defects, damages, deterioration, or non-compliance. Inspect construction materials, including concrete, cement, reinforcement steel, aggregates, asphalt, pipes, fittings, and road construction materials. Verify material grades, dimensions, sizes, classifications, pressure ratings, and technical properties. Ensure materials are sourced from approved manufacturers and suppliers. Review and verify Material Inspection Requests (MIRs) submitted by the contractor. Witness sampling and laboratory testing of construction materials in accordance with approved specifications. Inspect soil, subgrade, subbase, road base, and asphalt materials for compliance with project requirements. Inspect wet utility materials, including HDPE, GRP, DI, uPVC pipes, valves, and associated fittings. Inspect dry utility materials, including electrical ducts, cables, conduits, chambers, and telecommunication materials. Ensure proper storage, handling, transportation, and preservation of construction materials at site. Monitor material traceability and maintain records of approved, rejected, and quarantined materials. Identify non-conforming materials and report discrepancies to the Resident Engineer and relevant discipline engineers. Raise and follow up on Non-Conformance Reports (NCRs) and Site Observation Reports (SORs), as required. Ensure rejected or unapproved materials are properly segregated and removed from the project site. Coordinate with contractors, suppliers, laboratories, and site engineers for material inspections and testing. Maintain material inspection reports, delivery records, test certificates, MIR logs, and material approval registers. Ensure all materials incorporated into the permanent works comply with project quality requirements and applicable international and local standards. &#xa0; Diploma or Bachelor's Degree in Civil Engineering, Material Engineering, Construction Technology, or a related discipline. Minimum 7 years of experience in construction supervision and material inspection, with at least 5 years on infrastructure projects involving roads, highways, utilities, stormwater, sewerage, irrigation, and related civil works. Proven experience in inspection and approval of construction materials for infrastructure projects, including aggregates, asphalt, concrete, pipes, precast elements, geotextiles, road base, subbase, and utility materials. Strong knowledge of material testing standards including ASTM, AASHTO, BS, EN, and local authority specifications . Experience reviewing material submittals, technical datasheets, mill certificates, manufacturer's compliance certificates, and laboratory test reports. Familiarity with local authority requirements and standards including Dubai Municipality (DM), RTA, DEWA, Dubai Development Authority (DDA), and other relevant authorities . Experience witnessing laboratory and field testing activities for concrete, asphalt, soil, aggregates, pipes, and utility materials. Ability to verify compliance of materials with contract specifications, approved material submittals, and proj …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000160869690-material-inspector-infrastructure",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "valves",
-        "electrical",
-        "civil",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-10T13:07:37.668Z",
-      "first_seen": "2026-11-11T09:00:16.739903+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
       "id": "smartrecruiters_e962e73b777e29",
@@ -6905,30 +6747,6 @@
       "last_seen": "2026-12-04T02:56:32.511488+00:00"
     },
     {
-      "id": "workday_ceff46c7e39d2e",
-      "title": "Administrative Assistant",
-      "company": "Aggreko",
-      "location": "Dubai, UAE",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Bring your energy to Aggreko as Administrative Assistant based in Dubai You will support the smooth deployment of manpower and day-to-day administration, working closely with the Project Coordinators, Service Team Leads, external contractors and company staff. What you’ll do as Administrative Assistant : Provide comprehensive administrative and logistical coordination for Aggreko projects and events across the Middle East region. Prepare and coordinate comprehensive travel arrangements for internal employees and contractors, including flights, accommodation, visa applications, and transportation. Serve as a primary point of contact for subcontractors, coordinating their availability and extending project engagement offers upon instruction of the Planning Manager. Raise requisitions for project materials, services, and equipment in Aggreko's procurement system, adhering to Aggreko compliance regulations. Manage Purchase Orders (POs) accurately and promptly based on Goods Receipt Notes (GRNs) to reflect actual deliveries and services. Maintain frequent and efficient communication with internal stakeholders (e.g., Operations, Procurement, HR, finance) and external stakeholders (e.g., contractors, suppliers, clients) regarding project status, logistics, and requirements. Schedule and coordinate meetings, prepare agendas and distribute meeting minutes, tracking action items. Register subcontractors accurately in the company’s respective platform, ensuring all necessary details and compliance requirements are met. Track employees and external contractors’ documentation, certification and compliance requirements Organise and update project-specific documentation and databases (e.g. expense reports, visa trackers, manpower allocation etc.), ensuring the validity of critical documentation and accessibility of all data. Preparation of accreditation and site access requirements Provide comprehensive administrative and logistical support to the Project Coordinator and Project Managers for various project-related requirements and ad-hoc tasks as needed. Here’s what you’ll get: Minimum of 3 years’ experience in administration. Proven experience in project administration or highly organized administrative role, ideally within a large corporate or industrial environment. Demonstrated proficiency in managing travel logistics, procurement processes, and database maintenance. Excellent communication skills, both written and verbal, with a proven ability to interact effectively with internal and external stakeholders. Strong organizational and time management skills with the ability to prioritize tasks effectively. Quality oriented with attention to details and capable of working to deadlines. Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint, Outlook) Flexibility and adaptability to navigate last-minute changes and ability to resolve challenges in real-time. Proactive and resourceful attitude, pre-emptively identifying and mitigating challenges before they escalate. Ability to work independently and as part of a team in a fast-paced environment. Our people are can-do, positive, resilient and persistent. If that feels like you, apply now and build your career with the people bringing energy to the world. #LI-MK1 Submit your resume and academic record today! Equal employment opportunity We welcome people from different backgrounds and cultures, and respect people’s unique skills, attitudes and experiences. We encourage everyone to be themselves at work because we know that’s how we do our best, for each other, for our customers, for the communities where we work, and for our careers. We are an equal opportunity employer. If you apply for a role at Aggreko, we will consider your application based on your qualifications and experience, and not on your race, colour, ethnicity, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.",
-      "url": "https://aggreko.wd3.myworkdayjobs.com/en-US/Aggreko_Careers_1/job/Dubai-UAE/Administrative-Assistant_JR22247",
-      "source": "Workday:Aggreko",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "procurement"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-10",
-      "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
-    },
-    {
       "id": "smartrecruiters_30185feb3c610a",
       "title": "Design Manager",
       "company": "AECOM",
@@ -7000,7 +6818,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T06:23:03.139Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_1eb919a69f9905",
@@ -7022,7 +6840,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:29:09.325Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_2b0c08d55b1610",
@@ -7044,7 +6862,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:31:30.654Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_960ec18868c2eb",
@@ -7066,7 +6884,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:17:07.859Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_0fe98b1b571ee4",
@@ -7088,7 +6906,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -7110,7 +6928,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:24:45.637Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_3c4097a5edd510",
@@ -7134,7 +6952,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T13:40:22.731Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_2a01f2349f025e",
@@ -7200,7 +7018,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -7222,7 +7040,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T09:13:47.237Z",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "greenhouse_574263ca6e88fd",
@@ -7246,7 +7064,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_b7e04ecfdd7ff2",
@@ -7378,7 +7196,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:26.937Z",
       "first_seen": "2026-11-07T08:29:46.769209+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_12c4a7414a9b60",
@@ -7401,30 +7219,6 @@
       "posted": "2026-11-19",
       "first_seen": "2026-11-06T09:01:35.772476+00:00",
       "last_seen": "2026-12-04T02:56:32.511488+00:00"
-    },
-    {
-      "id": "workday_0d34f2cac52474",
-      "title": "IT Operations Administrator",
-      "company": "Aggreko",
-      "location": "Dubai, UAE",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Bring your energy to Aggreko as IT Operations Administrator based in Dubai You will provide dedicated IT administrative support by managing technology assets, mobile devices, procurement activities, and operational documentation, ensuring compliance with company policies and service delivery standards. The role will also contribute to the smooth functioning of office operations through effective coordination, record management, and administrative support across the business. What you’ll do as IT Operations Administrator: Maintain accurate and up-to-date records of IT assets, including laptops, network devices, mobile devices, accessories, and other equipment, ensuring inventory registers are complete and audit-ready. Manage the end-to-end administration of SIM cards and mobile devices, including issuance, activation, allocation, tracking, replacement, return, and usage monitoring. Prepare and maintain monthly mobile usage reports, identify unusual or excessive consumption, and coordinate with relevant users and stakeholders for follow-up where required. Coordinate with Procurement and Finance teams on i2B/PO processing, vendor communications, quotations, order tracking, deliveries, invoice follow-ups, and related documentation. Maintain and organise IT and administrative documentation, records, and tracking systems, ensuring information is accurate, properly maintained, and readily available for operational and audit requirements. Support employee onboarding and offboarding activities, including coordination of device allocation, collection and return of company assets, and access-related requirements with the appropriate teams. Provide general administrative and coordination support to facilitate smooth day-to-day office operations and timely completion of business requirements. Support office logistics, procurement, supplier coordination, and facilities-related activities, including maintaining office supplies, coordinating service requests, tracking requirements, and assisting with associated documentation. Liaise with internal teams, vendors, and service providers to ensure timely resolution of administrative and operational requests. Provide support for ad hoc administrative, IT coordination, and operational activities as required by the business. Here’s what you’ll get: Strong verbal and written communication skills, with the ability to liaise effectively across teams and stakeholders High attention to detail with excellent organizational and time management capabilities Proficient in Microsoft office applications, particularly excel, word and PowerPoint Strong presentation and reporting skills, with the ability to communicate information clearly and confidently Knowledge with Power BI platform would be an advantage. Our people are can-do, positive, resilient and persistent. If that feels like you, apply now and build your career with the people bringing energy to the world. #LI-MK1 Submit your resume and academic record today! Equal employment opportunity We welcome people from different backgrounds and cultures, and respect people’s unique skills, attitudes and experiences. We encourage everyone to be themselves at work because we know that’s how we do our best, for each other, for our customers, for the communities where we work, and for our careers. We are an equal opportunity employer. If you apply for a role at Aggreko, we will consider your application based on your qualifications and experience, and not on your race, colour, ethnicity, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.",
-      "url": "https://aggreko.wd3.myworkdayjobs.com/en-US/Aggreko_Careers_1/job/Dubai-UAE/IT-Operations-Administrator_JR22099-1",
-      "source": "Workday:Aggreko",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "procurement"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-05",
-      "first_seen": "2026-11-06T09:01:35.772476+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
       "id": "adecco_4bf70ae3640ae9",
@@ -7492,7 +7286,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T02:42:34-05:00",
       "first_seen": "2026-11-06T09:01:35.772476+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_517f469539ee8a",
@@ -7760,7 +7554,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T11:52:12.244Z",
       "first_seen": "2026-11-05T09:09:40.360829+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_78aa6bc5d9da5b",
@@ -7908,7 +7702,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:36:48.523Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_2326cabc94e4b6",
@@ -7976,7 +7770,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T14:48:52.536Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_e8ceacc3b86383",
@@ -8047,28 +7841,6 @@
       "last_seen": "2026-11-26T10:35:07.394144+00:00"
     },
     {
-      "id": "adecco_3799a2b4caa2db",
-      "title": "Regional Sales Manager - International Markets",
-      "company": "Adecco Middle East (agency)",
-      "location": "Dubai",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Regional Sales Manager - International Markets. Engineering and Manufacturing Full time Permanent. Location: Dubai. Listed via Adecco Middle East recruitment agency — full JD & apply via the link.",
-      "url": "https://foeurope.my.salesforce-sites.com/jobboard/JobRegister?JobId=a1hSa000004qQIfIAM",
-      "source": "Adecco",
-      "company_type": "agency",
-      "industry": "Manufacturing",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-04T07:45:35.133Z",
-      "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
-    },
-    {
       "id": "adecco_1e0fe7bf53341a",
       "title": "Cost Manager",
       "company": "Adecco Middle East (agency)",
@@ -8112,7 +7884,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:10.068Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_0bc12509e51b43",
@@ -8134,7 +7906,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:36:49.925Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_1db0f752adfb9f",
@@ -8156,7 +7928,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:35:21.588Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_1398f568e8321d",
@@ -8254,7 +8026,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:42:58.977Z",
       "first_seen": "2026-11-01T08:53:52.695571+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_5de7927110e78d",
@@ -8276,34 +8048,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
-    },
-    {
-      "id": "workday_9d3e3e2a88e25c",
-      "title": "Applications Support Analyst (UAE Nationals Only) - DUBAI",
-      "company": "Citi",
-      "location": "Dubai United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "The Applications Support Analyst is a developing professional role. Applies specialty area knowledge in monitoring, assessing, analyzing and/or evaluating processes and data. Identifies policy gaps and formulates policies. Interprets data and makes recommendations. Researches and interprets factual information. Identifies inconsistencies in data or results, defines business issues and formulates recommendations on policies, procedures or practices. Integrates established disciplinary knowledge within own specialty area with basic understanding of related industry practices. Good understanding of how the team interacts with others in accomplishing the objectives of the area. Develops working knowledge of industry practices and standards. Limited but direct impact on the business through the quality of the tasks/services provided. Impact of the job holder is restricted to own team. Responsibilities: The Application Support Analyst is responsible having a good understanding of apps support procedures and concepts and basic knowledge of other technical areas to maintain, identify and define enhancements to existing applications and their operating environments; thus, making recommendations for improvements. Analyzes existing system logic and uses evaluative judgment to make recommendations and implement enhancements or fixes. Formulates and defines scope and objectives for changes through research and fact-finding combined with a basic understanding of business systems and industry standards; documents requirements. Partners with appropriate development and production support areas. Participates in validation and testing activities. Applies good understanding of how the team interacts with others in accomplishing the objectives of the area. Assesses the applicability of previous or similar experiences and evaluates options under circumstances not covered by procedures. Has limited but direct impact on the business through quality of activities provided; impacts team and closely related teams. Exchanges ideas and information in a concise and logical manner. Performs other duties and functions as assigned Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency. Support execution of business decisions within the function by translating direction into actionable steps and ensuring effective follow‑through. Address non‑routine situations and practical challenges by applying judgement to identify solutions or take decisions within scope. Support effective functioning of the business area by ensuring processes are implemented consistently and outputs meet expected standards. Will operate across varied and evolving situations, exercising discretion to respond to changing requirements and priorities, while ensuring reliability, timeliness, and quality in execution within defined scope. Applies domain expertise and advanced analytical capability to deliver outputs aligned with established standards and professional benchmarks. Will evaluate business requirements by analyzing complex issues, forming well‑reasoned views, and recommending practical, implementable solutions. Apply structured thinking, analytical rigor, and creativity in approaching work, particularly in situations where standard methodologies may require refinement. Exercise sound professional judgement in interpreting requirements and determining appropriate courses of action, taking into account the broader business context and potential implications. Independently exercise judgement and decision-making in managing day-to-day responsibilities, including evaluating complex situations, resolving issues, and dete …",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Applications-Support-Analyst--UAE-Nationals-Only----DUBAI_261004095",
-      "source": "Workday:Citi",
-      "company_type": "employer",
-      "industry": "Financial Services / Fintech",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "aws"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": {
-        "country": "United Arab Emirates",
-        "level": "only"
-      },
-      "posted": "2026-10-28",
-      "first_seen": "2026-10-29T08:13:30.450763+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_7fcdb47a6e93a9",
@@ -8384,7 +8129,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -8406,7 +8151,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_4091b0010f4422",
@@ -8431,62 +8176,6 @@
       "posted": "2026-11-17",
       "first_seen": "2026-10-27T07:29:19.898632+00:00",
       "last_seen": "2026-11-19T10:03:06.610654+00:00"
-    },
-    {
-      "id": "workday_5a0f0728463594",
-      "title": "Legal Specialist - Government Affairs UAE National",
-      "company": "Baker Hughes",
-      "location": "AE-ABU DHABI-AL GHAITH YARD, MUSSAFAH INDUSTRIAL 16th STREET",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Lead Specialist - Government Affairs UAE National Abu Dhabi, UAE Would you like to play a key role in enabling business success through government relations and compliance? Do you enjoy building strong relationships with government authorities and ensuring seamless regulatory operations? Join our Government Relations Team Our Government Relations team plays a critical role in supporting business operations by managing regulatory requirements, ensuring compliance with UAE laws and regulations, and maintaining strong relationships with government entities. The team provides expert guidance on labor, immigration, licensing, and Emiratization matters while delivering a high standard of service to employees and stakeholders. Partner with the best As a Lead Specialist - Government Affairs , you will serve as the key liaison between Baker Hughes and UAE government authorities. You will ensure compliance with labor, immigration, and corporate regulatory requirements while driving operational excellence across government relations activities. As a Government Relations – Lead Specialist, you will be responsible for: Managing employee visas, work permits, Emirates IDs, labor contracts, visa renewals, and cancellations through relevant government authorities and online systems. Coordinating company licensing activities including permit applications, trade license renewals, establishment cards, document attestations, and other regulatory requirements. Handling transactions and activities across government portals and systems including MOHRE, ICP, MOFA, ADDED, TAMM, Abu Dhabi Chamber, Abu Dhabi Civil Defense, Abu Dhabi Police, Nafis, and other relevant authorities. Liaising with government entities and maintaining effective working relationships to support business requirements. Monitoring document validity and ensuring timely renewals to maintain full legal and regulatory compliance. Tracking changes in UAE labor, immigration, Emiratization, and commercial regulations and advising stakeholders on applicable requirements. Maintaining accurate records and reporting activities to ensure compliance and operational efficiency. Identifying opportunities to simplify and improve government relations processes, enhancing employee experience and service delivery. Supporting audits, inspections, and compliance reviews as required. Mentoring team members and promoting best practices, knowledge sharing, accountability, and continuous improvement within the Government Relations function. Fuel your passion To be successful in this role you will: Have a Bachelor's degree or Diploma from an accredited university or college. Have a minimum of 5 years of Government Relations experience within the UAE. Have hands-on experience working with UAE government authorities and Abu Dhabi government portals including TAMM, ADDED, MOHRE, ICP, and related systems. Demonstrate strong knowledge of UAE labor, immigration, visa, licensing, and Emiratization regulations. Be fluent in written and spoken English and Arabic. Demonstrate excellent communication and stakeholder management skills. Be able to effectively prioritize multiple activities in a fast-paced and time-sensitive environment. Be proactive, self-motivated, and capable of working independently with minimal supervision. Demonstrate sound judgment, strong attention to detail, and a high level of integrity. Be a collaborative team player with the ability to support and develop others. Work in a way that works for you We recognize that everyone is different and that the way in which people want to work and deliver at their best is different for everyone too. In this role, we can offer flexible working patterns aligned with business and operational requirements while supporting employee wellbeing and work-life balance. Working with us Our people are at the heart of what we do at Baker Hughes. We know we are better when all our people are developed, engaged and able to bring their whole authentic selves to work. We i …",
-      "url": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/BakerHughes/job/AE-ABU-DHABI-AL-GHAITH-YARD-MUSSAFAH-INDUSTRIAL-16th-STREET/Legal-Specialist---Government-Affairs_R170807-1",
-      "source": "Workday:Baker Hughes",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "contracts",
-        "aws"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": {
-        "country": "United Arab Emirates",
-        "level": "only"
-      },
-      "posted": "2026-11-10",
-      "first_seen": "2026-10-27T07:29:19.898632+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
-    },
-    {
-      "id": "workday_cefa429bc72324",
-      "title": "Finance Advisor - FP&A Operations | UAE Nationals",
-      "company": "Baker Hughes",
-      "location": "AE-DUBAI-TECHNO PARK",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Are you passionate about driving value through financial analysis, business planning, and strategic decision-making? Do you enjoy evaluating business opportunities, developing financial models, and partnering with leaders to deliver insights that drive operational and financial performance? Partnering with the Best As a Finance Advisor – FP&A Operations, you will support business performance through commercial evaluation, investment analysis, and project economics evaluation. You will partner with business leaders and functional teams to assess opportunities, quantify risks and value drivers, and provide insights that support decision making and capital allocation. Fueling Your Passion As a Finance Advisor – FP&A Operations, you will leverage your financial expertise, analytical skills, and business acumen to support strategic and operational objectives. You will work closely with stakeholders across the organization to develop business cases, evaluate investment opportunities, manage planning cycles, and provide robust financial analysis that enables informed decision-making. As a Finance Advisor – FP&A Operations, you will be responsible for: Developing and maintaining project economics and investment evaluation models for strategic business opportunities. Building and maintaining economic baselines, including value drivers, assumptions, cost estimates, capital requirements, and expected returns. Tracking and driving project performance and due diligence. Performing financial modeling and scenario analysis to support business decisions. Analyzing project performance and recommending action plans to improve profitability, cash generation, and operational effectiveness. Identifying risks, opportunities, and key uncertainties that may impact project outcomes and investment performance. Supporting the development of business cases, alternatives analyses, and investment recommendations. Communicating to stakeholders across the organization. Supporting governance, model validation, and documentation processes to ensure consistency and transparency in financial decision-making. Leading and supporting finance-related projects and continuous improvement initiatives that enhance planning, reporting, analytics, and business performance processes. To be successful in this role, you will: Have a bachelor’s degree from an accredited university or college in Finance, Economics, Accounting, Engineering, or a related field. Have a minimum of 5-7 years of experience in Financial Planning & Analysis (FP&A), Corporate Finance, Commercial Finance, Project Economics, or Investment Analysis. Demonstrate strong financial analysis, business planning, and financial modeling capabilities. Possess experience evaluating business opportunities through NPV, IRR, payback, sensitivity, and scenario analyses. Demonstrate strong problem-solving and analytical skills. Have the ability to work effectively across multiple functions and organizational levels. Possess strong communication and stakeholder management capabilities. Demonstrate the ability to manage multiple priorities in a dynamic business environment. Desired Characteristics Strong oral and written communication skills. Strong interpersonal and leadership skills. Demonstrated ability to analyze and resolve complex business problems. Demonstrated ability to lead programs and projects. Ability to document, plan, communicate, and execute strategic initiatives. Established project management skills. Experience with investment analysis, business case development, and financial decision-support processes. Familiarity with digital tools, analytics, and AI-enabled financial solutions. Work in a Way That Works for You This role requires close collaboration with business leaders and cross-functional teams to support planning, forecasting, financial analysis, investment evaluations, and strategic initiatives. The position may involve participation in projects and programs that support long-term business object …",
-      "url": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/BakerHughes/job/AE-DUBAI-TECHNO-PARK/Finance-Advisor---FP-A-Operations_R170042",
-      "source": "Workday:Baker Hughes",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "project management"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": {
-        "country": "United Arab Emirates",
-        "level": "only"
-      },
-      "posted": "2026-11-10",
-      "first_seen": "2026-10-27T07:29:19.898632+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
       "id": "jooble_b6e9888780d049",
@@ -8608,7 +8297,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -8630,7 +8319,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -8652,7 +8341,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -8674,7 +8363,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -8696,7 +8385,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_e90e1ff51b9485",
@@ -8768,7 +8457,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:20.827Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_7a51bc6352a766",
@@ -8790,7 +8479,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:43.378Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_6d8705d8a2768a",
@@ -8812,7 +8501,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:53:28.319Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_079f018ee93405",
@@ -8834,31 +8523,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
-    },
-    {
-      "id": "workday_83213239ecbd02",
-      "title": "Logistics Senior Team leader - Logistics",
-      "company": "Baker Hughes",
-      "location": "AE-DUBAI-TECHNO PARK",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Do you relish the prospect of working with cutting-edge energy technology? Would you enjoy contributing to global energy solutions in a dynamic and evolving industry? Join our International Logistics team Our Supply Chain team select suppliers through qualification processes and provides improvements utilizing supplier scorecards. Own supplier audits, ensuring compliance, and advise improvement plans where needed. Be a part of team who will work on development of sustainable supply chain. Partner with the best To manage transportation and related logistics of goods and services to and from internal and/or external customers/suppliers. Develops operational plan for own department. Contributions to plan of the larger unit. Collaborate with the best As a Logistics Senior Team leader - Logistics , you’ll play a vital role in leading end-to-end logistics solutions to achieve required on-time pick up & delivery of goods. As a Logistics Senior Team leader - Logistics , you will be responsible for Developing and lead end-to-end logistics solutions to achieve required on time pick up & delivery of goods. Managing Logistics Costs to meet budgets and Op Plans. Developing regular redesign of processes due to changing circumstances or management needs. Elaboration of process improvement are expected taking into consideration broader functional context. Effective communication with other functional areas required. Influencing peers to meet the objectives. Service unit providing services to the function or directly to the business. Handling work requiring analysis and interpretation. Procedures don't cover all the exceptions. Approaches for exceptions have to be developed. Leading a team and be responsible for their development. Fuel your passion To be successful in this role, you will have: • Bachelor's degree from an accredited university or college (or a high school diploma / GED with at least 4 years of experience in Logistics). • Minimum of 3 additional years of experience in Logistics. • Experience in Energy sector within the middle east • Experience in SAP and Transport Management system • Fluent in English Work in a way that works for you We recognise that everyone is different and the way in which people want to work and deliver at their best varies. In this role, we can offer the following flexible working patterns • Working flexible hours - flexing the times when you work in the day to help you fit in everything in and work when you are the most productive. • This role is working with our customers on-site in locations across the world. When onsite, you will have the flexibility to work in line with customer working patterns. When projects are complete, we offer you the opportunity to take extended leave before you take on your next project. Working with us Our people are at the heart of what we do at Baker Hughes. We know we are better when all our people are developed, engaged, and able to bring their whole authentic selves to work. We invest in the health and well-being of our workforce, train and reward talent, and develop leaders at all levels to bring out the best in each other. Working for you Our inventions have revolutionized energy for over a century. But to keep going forward tomorrow, we know we have to push the boundaries today. We prioritize rewarding those who embrace change with a package that reflects how much we value their input. Join us, and you can expect • Contemporary work-life balance policies and wellbeing activities • Comprehensive private medical care options • Safety net of life insurance and disability programs • Tailored financial programs • Additional elected or voluntary benefits Baker Hughes Company is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law. #LI-Onsite The Baker Hughes int …",
-      "url": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/BakerHughes/job/AE-DUBAI-TECHNO-PARK/Logistics-Senior-Team-leader---Logistics_R169667",
-      "source": "Workday:Baker Hughes",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "sap"
-      ],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-10",
-      "first_seen": "2026-10-16T06:51:00.608297+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_6a3db137ed1e29",
@@ -8884,32 +8549,6 @@
       "posted": "2026-11-30",
       "first_seen": "2026-10-16T06:51:00.608297+00:00",
       "last_seen": "2026-12-01T18:50:31.274906+00:00"
-    },
-    {
-      "id": "workday_a229cb5cfcb422",
-      "title": "Quality Professional - QA Engineering",
-      "company": "Baker Hughes",
-      "location": "AE-DUBAI-TECHNO PARK",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Quality Professional - QA Engineering Would developing cutting-edge energy solutions excite you? Do you love collaborating with teams to solve complex problems? Join our growing team We are the leader in Oilfield well construction and production. Our innovative physical and digital solutions improve production and increase reservoir value. Our Completions Team partners with on-site operators and customers to provide support and guidance to ensure the capacity and value of the well is maximized to its full potential. Partner with the best As a Quality Professional - QA Engineering, you will be responsible for: Engineering Procure Construct tendering and project execution phases. Verifying contractual and regulatory requirements are fulfilled and have maximized customer satisfaction and profitability. Establishing and executing project quality plan, witness-points, quality records for compliance with contract. Ensuring customer quality requirement, Feedback of Experience (FOE)/Lessons Learned are c onsidered in the tender proposal to avoid deviation and to continually improve execution processes. Detecting and signaling flaws in approaches, methods, procedures and processes and suggests improvements. Handling communication with direct colleagues and the business about data gathering and analysis. Contributing to project as a team member. Work goals typically take 1-3 months to complete, and results are seen immediately or within 1-2 months Fuel your passion To be successful in this role, you will: Have bachelor’s degree from an accredited university or college, or a high school diploma / GED with at least 4 years of experience in Quality Have 4 years’ experience in quality assurance, quality engineering, equipment reliability, maintenance quality, or field service quality within manufacturing industry Be able to interpret technical drawings, inspection reports, and quality documentation to support risk-based decisions. Show strong analytical, troubleshooting, auditing, problem-solving, and stakeholder management skills, with the ability to drive corrective actions through cross-functional teams. Be committed to HSE, compliance, operational discipline, service quality, defect prevention, and continuous improvement in pressure pumping operations. Have good communication skills in English, both written and verbal, with the ability to prepare clear reports, explain quality findings, and influence operational improvements. undefined Work in a way that works for you We recognize that everyone is different and that the way in which people want to work and deliver at their best is different for everyone too. In this role, we can offer the following flexible working patterns: Working flexible hours - flexing the times when you work in the day to help you fit everything in and work when you are the most productive Working with us Our people are at the heart of what we do at Baker Hughes. We know we are better when all of our people are developed, engaged and able to bring their whole authentic selves to work. We invest in the health and well-being of our workforce, train and reward talent and develop leaders at all levels to bring out the best in each other. Working for you Our inventions have revolutionized energy for over a century. But to keep going forward tomorrow, we know we must push the boundaries today. We prioritize rewarding those who embrace change with a package that reflects how much we value their input. Join us, and you can expect: Contemporary work-life balance policies and wellbeing activities Comprehensive private medical care options Safety net of life insurance and disability programs Tailored financial programs Additional elected or voluntary benefits The Baker Hughes internal title for this role is: Quality Professional - QA Engineering",
-      "url": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/BakerHughes/job/AE-DUBAI-TECHNO-PARK/Quality-Professional---QA-Engineering_R170397",
-      "source": "Workday:Baker Hughes",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction",
-        "hse",
-        "aws"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-10",
-      "first_seen": "2026-10-15T07:08:02.454100+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
     },
     {
       "id": "workday_e0c36420e73876",
@@ -8985,31 +8624,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
-    },
-    {
-      "id": "workday_b05ccb2544c87c",
-      "title": "Specialist, Products and Solutions",
-      "company": "Mastercard",
-      "location": "Dubai, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Specialist, Products and Solutions Who is Mastercard? We are the global technology company behind the world’s fastest payments processing network. We are a vehicle for commerce, a connection to financial systems for the previously excluded, a technology innovation lab, and the home of Priceless®. We ensure every employee has the opportunity to be a part of something bigger and to change lives. We believe as our company grows, so should you. We believe in connecting everyone to endless, priceless possibilities. Key Responsibilities 1. Supports strategic commercialization activities across priority clients, market initiatives, and growth opportunities. 2. Collaborates with business units to enable better decision making and supports the delivery of strategy and performance 3. Contributes to client development efforts by supporting business cases, opportunity assessments, solution positioning, and commercialization strategies. 4. Assists in the development of RFP responses, client presentations, executive-ready materials, and proposal content that articulate Mastercard's value proposition. 5. Performs research and analysis on market trends, client needs, competitive dynamics, and business opportunities to support strategic decision-making. 6. Utilizes problem-solving, communication, and project management skills to support multiple priorities simultaneously. All About You • Experience in consulting, strategy, product management, commercialization, business development, payments. • Excellent analytical and problem solving skills. • Ability to synthesize complex information into clear business insights and recommendations. • Strong verbal and written communication skills incl. executive and client presentations. • Proven team player with excellent interpersonal skills. • Ability to manage multiple workstreams in a fast-paced environment. • Strong attention to detail and commitment to delivering high-quality outputs. • Proven ability to work independently and collaboratively across cross-functional teams. • Proficiency in Microsoft PowerPoint, Excel, Word and Copilot. • Familiarity with payments, financial services, fintech, or digital commerce is a plus. Preferred Capabilities • Strategic thinking and commercial acumen. • Executive presentation and storytelling skills. • Stakeholder management and cross-functional collaboration. • Client-centric mindset with strong communication skills. • Business case development and opportunity assessment. • Project coordination and organizational skills. • Curiosity, adaptability, and willingness to learn in a dynamic environment. Languages: • English required • Additional languages a plus Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Specialist--Products-and-Solutions_R-293068",
-      "source": "Workday:Mastercard",
-      "company_type": "employer",
-      "industry": "Financial Services / Fintech",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "project management"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-11",
-      "first_seen": "2026-10-13T09:09:12.352403+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_6cd3522abba369",
@@ -9055,7 +8670,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -9077,7 +8692,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -9176,7 +8791,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:09.873Z",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_b56af1b01b5bd3",
@@ -9270,7 +8885,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:01.961Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -9292,7 +8907,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "adecco_2dc307bd58e576",
@@ -9336,7 +8951,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -9358,7 +8973,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -9407,7 +9022,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -9454,7 +9069,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-09-15T07:24:07.162600+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_b31fdfd2672f0f",
@@ -9506,7 +9121,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_0d5d75bf1a6c92",
@@ -9553,7 +9168,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "greenhouse_85ea27f586e563",
@@ -9678,7 +9293,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -9724,7 +9339,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -9746,7 +9361,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -9817,7 +9432,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -9839,7 +9454,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -9861,7 +9476,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -9883,7 +9498,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -9905,7 +9520,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -9927,36 +9542,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
-    },
-    {
-      "id": "workday_bb9ba7c53b7cc3",
-      "title": "Global Field Service Engineer - Electrical (UAE National)",
-      "company": "Baker Hughes",
-      "location": "AE-ABU DHABI-AL GHAITH HOLDING TOWER, AIRPORT ROAD",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Are you passionate about Electrical Engineering? Are you an Electrical/Electronic Engineer looking for a new opportunity? Join our Baker Hughes - Global BRUSH Team! We deliver innovative, integrated, and secure engineered solutions for some of the most challenging critical process applications on the planet. With a global reputation for product excellence and dedicated customer service, we support power distribution and power network sectors with intelligent, engineering-led solutions and highly acclaimed technical services that they can rely on. Partner with the best To carry out commissioning /installation/repair/maintenance and upgrading of large rotating electrical machines and their associated control equipment. As a Global Electrical Field Services Engineer, you will be responsible for: Commissioning HV Generators, Motors, Synchronous condensers, Power management systems (PMS), Electrical protection systems, Excitation Controllers (AVRs), and Synchronising equipment. Conducting upgrades to AVRS, PMS systems, Synchronisers, Protection relays and other control elements. Carrying out electrical testing on high and low voltage equipment and machine windings in the field. Delivering training on Brush Power Gen products to clients and field service colleagues. Interpreting technical drawings, specifications and technical requirements. Attend technical meetings on site and at customers’ premises. Preparing method statements and risk assessments in relation to client sites where needed. Assisting mechanical service engineer(s) on assignments, which will not necessarily involve electrical related activities. Fuel your passion To be successful in this role you will: Have an accredited Electrical or Electronic qualification or relevant experience Have knowledge of networking systems. Such as, Modbus, Ethernet, 61850, Fibre would be advantageous Have knowledge of concepts, practices and procedures of Health, Safety & Environment Have minimum 3 years of experience in electrical power generation and distribution systems Be Self-reliant, resourceful and a problem solver with well-developed commercial awareness Be an effective communicator, fluent in both spoken and written English. Able to undertake extensive overseas and offshore working - working away approximately 29 weeks per annum Have experience in dealing with external stakeholders on site and operating remotely on own initiative Be a good team player with the ability to work independently Work in a way that works for you We recognize that everyone is different and that the way in which people want to work and deliver at their best is different for everyone too. Working with us Our people are at the heart of what we do at Baker Hughes. We know we are better when all of our people are developed, engaged and able to bring their whole authentic selves to work. We invest in the health and well-being of our workforce, train and reward talent and develop leaders at all levels to bring out the best in each other. Working for you Our inventions have revolutionized energy for over a century. But to keep going forward tomorrow, we know we have to push the boundaries today. We prioritize rewarding those who embrace change with a package that reflects how much we value their input. Join us, and you can expect: Contemporary work-life balance policies and wellbeing activities Comprehensive private medical care options Safety net of life insurance and disability programs Tailored financial programs Additional elected or voluntary benefits #LI_Onsite The Baker Hughes internal title for this role is: Field Specialist III - SVS",
-      "url": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/BakerHughes/job/AE-ABU-DHABI-AL-GHAITH-HOLDING-TOWER-AIRPORT-ROAD/Global-Field-Service-Engineer---Electrical--UAE-National-_R162683-1",
-      "source": "Workday:Baker Hughes",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "commissioning",
-        "offshore"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": {
-        "country": "United Arab Emirates",
-        "level": "only"
-      },
-      "posted": "2026-11-10",
-      "first_seen": "2026-08-21T03:06:02.307828+00:00",
-      "last_seen": "2026-11-15T08:56:17.346081+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "lever_af277b157a8110",
@@ -9978,7 +9564,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -10002,7 +9588,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -10024,7 +9610,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_a1de8710b225ce",
@@ -10068,7 +9654,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -10092,7 +9678,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -10114,7 +9700,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-01T05:30:52.087411+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_bcc952fd043a95",
@@ -10136,7 +9722,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-07-30T05:12:41.407004+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "nadia global_189e58db4441f1",
@@ -10466,7 +10052,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-05T10:20:33.684325+00:00"
+      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "workday_bc2546e7092d2d",
