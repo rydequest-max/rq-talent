@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-12T16:39:39.287112+00:00",
-  "count": 430,
+  "generated_at": "2026-12-13T15:41:31.362550+00:00",
+  "count": 426,
   "shutdown_count": 59,
   "by_country": {
-    "United Arab Emirates": 430
+    "United Arab Emirates": 426
   },
   "by_industry": {
-    "Construction / Infrastructure": 216,
-    "Financial Services / Fintech": 59,
+    "Construction / Infrastructure": 213,
+    "Financial Services / Fintech": 61,
     "Technology / Software": 31,
     "Other": 29,
-    "Energy / Oil & Gas": 24,
+    "Energy / Oil & Gas": 23,
     "Other service activities": 16,
     "Information and communication": 16,
-    "Manufacturing": 11,
-    "Construction": 5,
+    "Manufacturing": 10,
     "Transportation and storage": 5,
     "Financial and insurance activities": 4,
     "Hospitality / Tourism": 4,
+    "Construction": 4,
     "Public administration and defence; compulsory social security": 3,
     "Healthcare / Pharma": 2,
     "Accommodation and food service activities": 2,
@@ -25,9 +25,9 @@
     "Wholesale and retail trade; repair of motor vehicles and motorcycles": 1
   },
   "sources": [
-    "Jooble (7)",
+    "Jooble (8)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (3)",
+    "Workday (27)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -36,6 +36,50 @@
     "RSS (0)"
   ],
   "jobs": [
+    {
+      "id": "workday_7f83b10a51bd85",
+      "title": "Citigold Private Client Relationship Banker - AVP- DUBAI",
+      "company": "Citi",
+      "location": "Dubai United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/CPC-Relationship-Banker---C12---DUBAI_261005029",
+      "source": "Workday:Citi",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Lead",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": null,
+      "first_seen": "2026-12-13T15:41:31.362550+00:00",
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+    },
+    {
+      "id": "workday_5f342f553fd420",
+      "title": "Director, Specialist Sales - SIP - IC",
+      "company": "Mastercard",
+      "location": "Dubai, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Director, Specialist Sales - SIP - IC Who is Mastercard? Mastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that benefits everyone, everywhere by making transactions safe, simple, smart, and accessible. Using secure data and networks, partnerships and passion, our innovations and solutions help individuals, financial institutions, governments, and businesses realize their greatest potential. Overview The Acceptance & Merchant Solutions team is responsible for driving Mastercard's acceptance strategy and expanding the reach, usage and relevance of Mastercard payments across the merchant ecosystem. The Director, Specialist Sales, Acceptance, UAE & Oman will play a key role in accelerating acceptance growth across the division by identifying and developing new commercial opportunities with acquirers, payment service providers, merchants and ecosystem partners. The role will work closely with Mastercard's country teams, account management, Product, Services and other specialist teams to identify market opportunities, develop compelling customer propositions and translate them into measurable incremental payment volumes and revenue. The role requires a combination of strong acquiring and payments knowledge, commercial acumen, analytical capability and the ability to influence senior internal and external stakeholders. Do you enjoy identifying untapped payment flows and turning them into scalable commercial opportunities? Are you passionate about growing digital acceptance and developing solutions for rapidly evolving merchant and payment ecosystems? Can you combine strong payment economics and analytical thinking with the ability to influence customers and internal stakeholders? Role In this client-facing position, you will: • Drive the acceptance growth strategy for UAE & Oman, identifying opportunities to expand Mastercard acceptance, increase active acceptance and generate incremental payment volumes. • Identify and develop opportunities across traditional and emerging merchant segments, including underpenetrated verticals and payment flows where Mastercard solutions can deliver differentiated value. • Develop strong relationships with acquiring banks, payment service providers, payment facilitators, merchants, fintechs and other ecosystem partners to originate and commercialize new opportunities. • Understand partners' business priorities, economics, technology models and strategic objectives and translate them into opportunities for Mastercard. • Develop robust commercial business cases, including market sizing, volume and revenue opportunities, investment requirements and expected commercial returns. • Utilize market, transaction and competitive insights to identify acceptance gaps, assess merchant and vertical opportunities and prioritize initiatives with the greatest potential commercial impact. • Partner with account management, country teams, Product, Services and specialist teams to develop and execute differentiated acceptance propositions. • Identify relevant Mastercard products and solutions that address the needs of customers and work with product teams to identify and address gaps in existing propositions. • Drive opportunities from origination through proposition development, business case creation, customer engagement, commercial negotiation and implementation. • Support Mastercard's strategy to capture payment f …",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Director--Specialist-Sales---SIP---IC_R-295416",
+      "source": "Workday:Mastercard",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Lead",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-13T15:41:31.362550+00:00",
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+    },
     {
       "id": "smartrecruiters_bd240a7261d669",
       "title": "Document Controller (Site)",
@@ -59,7 +103,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T13:45:42.787Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_837930bbc2b2f2",
@@ -85,7 +129,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T12:34:38.787Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_c85761da090113",
@@ -111,7 +155,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T12:32:42.898Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_12e5587ebfc013",
@@ -139,7 +183,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T12:27:57.148Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_eab3aa21806615",
@@ -165,7 +209,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T11:06:25.826Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_a1628bf961137b",
@@ -189,7 +233,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T10:55:37.882Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_5bd8e5222a3d70",
@@ -221,7 +265,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T10:50:00.636Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_397ef3cdc5a1dc",
@@ -247,7 +291,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T06:31:45.143Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_a795619e697e34",
@@ -272,7 +316,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T03:53:06.390Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_55da91843fd06f",
@@ -294,7 +338,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T17:33:25.587Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_e16f365bd05720",
@@ -316,7 +360,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_73fb9c7b1c1b13",
@@ -340,7 +384,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T07:00:39.721Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_86d7760affee35",
@@ -367,7 +411,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:27:25.871Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_5eaeeddea6c29a",
@@ -392,7 +436,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:21:31.388Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_bcbe7aca4e1382",
@@ -423,7 +467,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:19:19.694Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_aa03ea5ca8b3ee",
@@ -455,7 +499,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:11:25.583Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_64c2b7e0061f08",
@@ -481,7 +525,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:06:51.478Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_3170d96e15b840",
@@ -507,7 +551,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:02:59.048Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_a8163017c5b3c8",
@@ -535,7 +579,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T15:57:59.537Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_b56322ed8de7ff",
@@ -562,7 +606,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T15:52:25.907Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_969ea3df001323",
@@ -591,7 +635,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T15:39:07.129Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_db1df3f354c2a5",
@@ -644,7 +688,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T12:42:46.871Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_38f99459146872",
@@ -671,7 +715,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T09:54:48.420Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_62b02b5aeca497",
@@ -695,7 +739,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T09:00:12.442Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_988c5c4e42ff64",
@@ -724,7 +768,7 @@
       },
       "posted": "2026-12-10T08:58:23.147Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_d38fc8747deb49",
@@ -752,7 +796,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T08:50:24.668Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_2c02fa8ac0ec21",
@@ -808,7 +852,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T04:49:28.064Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_a18c02baac4252",
@@ -834,7 +878,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T17:20:15.033Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_03ce0169028a44",
@@ -884,7 +928,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:57:53.936Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_01f8ebcc20cdc2",
@@ -906,7 +950,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:56:59.003Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_b26adb5bd622cf",
@@ -934,7 +978,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:55:28.522Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_b1ad66b50808f3",
@@ -963,7 +1007,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:53:45.738Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_56ec6446de98fd",
@@ -993,7 +1037,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:53:14.671Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_15e612a67b83b6",
@@ -1020,7 +1064,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:52:37.299Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_ce6267bd07cd1d",
@@ -1045,7 +1089,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:51:38.323Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_b9dba1d90d4ae0",
@@ -1350,7 +1394,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_f6194dbe83e476",
@@ -2166,7 +2210,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T06:46:11.2030000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_bd96b954ef5a69",
@@ -2188,7 +2232,7 @@
       "nationals_only": null,
       "posted": "2026-11-16T05:15:12.3200000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_8cb5296e3c9d86",
@@ -2266,7 +2310,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T06:58:12.0770000",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_2bb8af409383a3",
@@ -3144,7 +3188,7 @@
       "nationals_only": null,
       "posted": "2026-12-01",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_b391431e2f793d",
@@ -3169,7 +3213,7 @@
       },
       "posted": "2026-12-01",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_7822a778d93b90",
@@ -3505,7 +3549,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -3527,7 +3571,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -3549,7 +3593,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_201253e004c456",
@@ -3824,7 +3868,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -3870,7 +3914,7 @@
       "nationals_only": null,
       "posted": "2026-11-29T08:35:01.167Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_9e13ad2f83ea9a",
@@ -3892,7 +3936,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_6317c237fe0962",
@@ -3914,7 +3958,7 @@
       "nationals_only": null,
       "posted": "2026-10-04T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-11T17:46:43.002721+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_dbb73395ada88b",
@@ -3958,7 +4002,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -3980,7 +4024,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -4002,7 +4046,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T10:58:04.731Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_9a8ab4170e3daf",
@@ -4024,7 +4068,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_240f98b4ab0454",
@@ -4130,7 +4174,7 @@
       "nationals_only": null,
       "posted": "2026-11-27",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_e01bf41e2f53e8",
@@ -4340,7 +4384,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:28.456Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_bf17442a92d6e6",
@@ -4364,7 +4408,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:03.639Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_d736563f1a4757",
@@ -4386,7 +4430,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_6c07e83a0828a3",
@@ -4417,22 +4461,20 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "This role is responsible for the distribution of electronic FX to our clients and the origination of FX Digital solutions across electronic FX and integrated solutions with Services. With the evolving FX technology landscape this is an integral role to the evolution of the FX business and how we service our clients. The candidate would join the UK, Europe and MEA FX Digital Sales team. The role is based in Dubai and will be working with corporate and public sector clients across Middle East and Central Asia. . This team is part of the Global FX Digital Sales organization which is part of the Global FX Sales organization within FX Markets. In this role you will: Achieve ambitious goals in FX Digital revenue, market and wallet share from the identified client franchise whilst supporting our growth aspirations in the voice business Identify and develop digital FX leads. Analyse client FX flows, payment patterns and platform usage to find FX adoption opportunities. Be responsible for the distribution of Citi’s electronic FX liquidity to corporate and financial institutions clients Leverage internal and external data to drive client pricing strategy, balancing revenue and returns Originate and execute to win marquee mandates, grow net new business and drive new client acquisition in FX Digital solutions and FX as a Service Obtain client feedback, understand client needs and work with FX Trading partners, FX product and technology to enable delivery of new integrated products and solutions. Keep informed of changes in a dynamic, competitive marketplace and update internal partners on trends Partner effectively with stakeholders across Trading, FX Product, FX Digital Sales, FX Sales and partners in Banking and Services Enhance share of mind with clients on their Digital strategy Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behaviour, conduct and business practices, and escalating, managing and reporting control issues with transparency. What we will need from you Understanding of Foreign Exchange with a preference for Digital FX experience Previous experience in client-facing roles with proven track record on growing and maintaining relationships through value added service and commercial skills An entrepreneurial approach for business origination and developing new relationships and solutions Keen interest in digitalization and understanding of FX markets Excellent interpersonal and communication skills Good team ethic with the ability to build effective relationships and leverage a network of partners across the business. Bachelor’s/University degree What we can offer you We work hard to have a positive financial and social impact on the communities we serve. In turn, we put our employees first and provide the best-in-class benefits they need to be well, live well and save well.By joining Citi Dubai, you will be part of a hybrid working model (up to 2 days working at home per week, subject to business discretion), but also receive a competitive base salary (which is annually reviewed), and enjoy a whole host of additional benefits such as: Generous holiday allowance starting at 30 days plus bank holidays; increasing with tenure A discretional annual performance related bonus Private medical insurance packages to suit your personal circumstances Employee Assistance Program Pension Plan Paid Parental Leave Special discounts for employees, family, and friends Access to an array of learning and development resources UAE specific benefits Alongside these benefits Citi is committed to ensuring our workplace is where everyone feels comfortable coming to work as their whole self every day. We want the best talent around the world to be energized to join us, motivated to stay …",
+      "description": "",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Salesperson-Digital-FX---Vice-President---DUBAI_261008848",
       "source": "Workday:Citi",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [
-        "aws"
-      ],
+      "skills": [],
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-11-25",
+      "posted": null,
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_9131ddb8a3c50c",
@@ -4959,7 +5001,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T07:06:42.479Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_00352d976a686d",
@@ -4984,7 +5026,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:52:00.605Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_0fb97f230e44d0",
@@ -5926,7 +5968,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_4a41a5c2a322d9",
@@ -5948,7 +5990,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_78ccb04faca3be",
@@ -5970,7 +6012,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:45:22.285Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_a3d7b42ed79ec4",
@@ -5992,7 +6034,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:41.82Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_7f428c45f8bf59",
@@ -6014,7 +6056,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:20.624Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -6036,7 +6078,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_d80a5721e51f91",
@@ -6193,32 +6235,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T09:34:30.568Z",
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
-    },
-    {
-      "id": "smartrecruiters_3b9151051ff5ea",
-      "title": "Project Manager - Infrastructure Coordination",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Project Oversight: Oversee the planning, execution, and delivery of all infrastructure works in accordance with the project scope, schedule, and budget. Ensure compliance with design specifications, quality standards, and safety regulations. Contractor Management: Manage and coordinate contractors to ensure adherence to project timelines and deliverables. Conduct regular site visits to monitor progress, quality, and compliance with project requirements. Address and resolve any disputes or issues arising during construction. Authority Liaison: Act as the primary point of contact between the project team and relevant authorities. Ensure timely acquisition of all necessary permits, approvals, and clearances. Maintain effective communication with regulatory bodies to address and resolve any compliance issues. Stakeholder Coordination: Facilitate collaboration among project stakeholders, including the client, contractors, consultants, and other relevant parties. Conduct regular progress meetings and provide updates to stakeholders. Ensure alignment with the client’s objectives and expectations. Risk and Change Management: Identify potential risks and develop mitigation strategies to minimize project disruptions. Manage change requests and ensure proper documentation and approval processes are followed. Reporting and Documentation: Prepare and present regular progress reports, including updates on schedule, budget, risks, and quality. Maintain accurate and up-to-date project documentation, including contracts, permits, and progress records. Health, Safety, and Environmental Compliance: Ensure all infrastructure works adhere to health, safety, and environmental standards. Conduct regular safety audits and implement corrective actions as needed. Team Leadership: Lead and mentor the project team, ensuring effective communication and collaboration. Provide guidance and support to team members to achieve project objectives.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000162761034-project-manager-infrastructure-coordination",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "contracts",
-        "construction"
-      ],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-20T15:26:13.124Z",
-      "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-11-22T09:29:37.263214+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_042aa6f6ba1325",
@@ -6415,7 +6432,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:21:32.359Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_841d5cdaeff015",
@@ -6437,7 +6454,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T13:31:48.757Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_bff735be84a835",
@@ -6459,7 +6476,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:26:38.855Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_68ca16a2d83a65",
@@ -6481,7 +6498,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:28.144Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_71d1ecda383ba1",
@@ -6503,7 +6520,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:36.248Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_293748e5131348",
@@ -6606,7 +6623,7 @@
       "nationals_only": null,
       "posted": "2026-11-20",
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_4c31716bdb60f2",
@@ -6656,31 +6673,6 @@
       "posted": "2026-11-20T06:40:30.370Z",
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
       "last_seen": "2026-11-24T12:08:48.922981+00:00"
-    },
-    {
-      "id": "smartrecruiters_c4f7a6859137a9",
-      "title": "Senior Advisor - Talent Acquisition",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "AECOM are currently seeking a Senior Talent Acquisition Advisor to be based in Dubai. This role is critical to ensuring the successful delivery of high-volume recruitment needs, for our Buildings and Places end market. The ideal candidate will be a 360-degree recruiter with prior exposure to high-volume recruitment in a consultancy environment, and the ability to build strong relationships with internal hiring managers across various practices. Responsibilities: Manage end-to-end recruitment processes for high-volume construction supervision roles across the Middle East region. Develop and implement innovative sourcing strategies to attract top talent, leveraging internal recruiting systems, job boards, social media platforms, and professional networks. Conduct proactive talent mapping and pipeline building to meet current and future hiring needs. Build strong relationships with key stakeholders across the Middle East region to ensure seamless communication and recruitment delivery. Screen, interview, and assess candidates to ensure alignment with role requirements and organizational culture. Provide an exceptional candidate experience through timely communication, feedback, and support throughout the recruitment process. Negotiate offers and manage onboarding processes in collaboration with the Mobilization team. Maintain accurate candidate, hiring manager and recruitment activity records within the ATS to ensure data integrity and reliable reporting. Consistently meet or exceed established recruitment KPI's. Monitor personal performance against recruitment metrics, proactively adjusting strategies to achieve business demand. &#xa0; &#xa0; &#xa0; Bachelor’s degree in Human Resources, Business administration, or a related field. from an accredited university.&#xa0; &#xa0; &#xa0; &#xa0; Requirements: Familiarity with Middle East market and recruitment practices. Experience in managing recruitment for Buildings Design (Architecture & Engineering), Urban Planning & Design, Advisory and Cost Management &#xa0; Previous experience focusing on high volume recruitment",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000162659159-senior-advisor-talent-acquisition",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "construction"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-20T05:39:56.742Z",
-      "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-11-22T09:29:37.263214+00:00"
     },
     {
       "id": "smartrecruiters_7fd443d3917edd",
@@ -6768,36 +6760,6 @@
       "last_seen": "2026-11-23T10:27:32.009074+00:00"
     },
     {
-      "id": "smartrecruiters_5aabce2f0cd985",
-      "title": "Inspector - Civil",
-      "company": "AECOM",
-      "location": "Al Ain, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Al Ain",
-      "description": "Job Description – Technical Inspector (Falaj Project) &#xa0; 1. Position Overview &#xa0; The Technical Inspector shall be responsible for inspecting and monitoring the rehabilitation, repair, and refurbishment of existing residential villas in Al Ain, ensuring compliance with approved drawings, specifications, AACM requirements, and applicable quality and HSE standards. The position requires practical experience in building rehabilitation, structural repairs, architectural finishes, waterproofing, and maintenance of existing residential properties, including occupied villas. 2. Key Responsibilities A. Site Inspection and Supervision Conduct daily inspections of rehabilitation and refurbishment works across multiple villa locations. Inspect concrete repairs, crack treatment, plastering, painting, flooring, tiling, roofing, waterproofing, and architectural finishes. Monitor repair and replacement of doors, windows, ceilings, and other building components. Identify existing building defects, deterioration, water leakage, and workmanship deficiencies. Verify construction activities against approved drawings, specifications, and method statements. Coordinate with MEP inspectors regarding electrical, plumbing, drainage, and HVAC rehabilitation works. B. Technical and Quality Control Inspect construction materials, workmanship, and completed rehabilitation activities. Witness relevant site tests and verify compliance with approved quality requirements. Maintain daily inspection reports, photographic records, and villa-by-villa progress updates. Identify and report non-conformances, defective works, and unforeseen site conditions. Monitor corrective actions and verify satisfactory rectification of identified defects. C. HSE and Stakeholder Coordination Monitor compliance with approved HSE procedures, particularly during demolition, structural repairs, electrical works, and working at height. Ensure appropriate protection of existing building elements, utilities, and surrounding properties. Coordinate site access and inspections with contractors, villa owners, and occupants. Minimize disruption to residents and maintain safe access within occupied residential environments. Report technical concerns and site constraints promptly to the Resident Engineer. D. Completion and Handover Participate in final inspections and preparation of snag lists for individual villas. Verify completion of rehabilitation works against the approved scope. Review relevant inspection records, testing documentation, and as-built information. Assist in villa-by-villa handover and closure of outstanding defects. 3. Minimum Qualifications and Experience Diploma or Bachelor's Degree in Civil Engineering or a relevant technical discipline. Minimum 10 years of overall construction inspection experience . Minimum 5 years of UAE experience , preferably in Abu Dhabi and Al Ain. Demonstrated experience in existing building rehabilitation, residential villa refurbishment, structural repairs, and architectural finishing works . Previous experience with AACM, DMT, or Abu Dhabi government housing projects is highly desirable. Experience working in occupied residential properties and managing multiple villa locations is preferred.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000162246009-inspector-civil",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "quality control",
-        "electrical",
-        "civil",
-        "structural",
-        "hvac",
-        "construction",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-18T09:02:04.047Z",
-      "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-11-22T09:29:37.263214+00:00"
-    },
-    {
       "id": "nadia global_89ae22185a732b",
       "title": "Estimator -",
       "company": "NADIA Global (agency)",
@@ -6817,7 +6779,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_617e1f181d5d21",
@@ -7086,7 +7048,7 @@
       "nationals_only": null,
       "posted": "2026-11-18T12:41:07.695Z",
       "first_seen": "2026-11-19T10:03:06.610654+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_cdcac418c4e989",
@@ -7688,7 +7650,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_496dd74bf874c6",
@@ -7815,7 +7777,7 @@
       "nationals_only": null,
       "posted": "2026-12-07T05:44:38.395Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_e026bf8a08e950",
@@ -7963,25 +7925,23 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "The Service Relationship staff will provide Client Account Relationship Management, review customer needs and pro-actively engage with the customer to provide resolution based on customer needs. Responsibilities: Client Account Relationship Management, review customer needs and pro-actively engage with the customer to validate the understanding of the needs and provide resolution based on customer needs. Responsible for executing day to day customer service activities, while ensuring adherence to Citi’s policies and guidelines, in coordination with the Customer Service function. The overall objective is to resolve client inquiries and issues and to provide on-going customer support. Advise CG customers to enrich the relationships by mobilizing additional funds and to be able to buy products/services. Review product penetration for the assigned client base, identify potential CG customers who can be sold tailored products to enhance product penetration. Ensure coverage of all the relationships through customer engagements. Compliance, Risk & Controls. Ensure coverage of all relationships through customer engagements, follow the engagement model prescribed by the bank for periodic interaction with the customers (includes client on boarding, relationship management etc.). Identify opportunities for process/service improvements and volunteer in process improvement initiatives to help Business achieve its objective in Building Customer Satisfaction and Loyalty as well as operating efficiency. Follow all the operational risk mitigants implemented in BAU, through checklists, process manuals, etc. No operational risk events/breaches. Continue to ensure that Compliance & Regulatory risks are adequately addressed and that the Business unit is in Audit ready state at all points of time. Accelerate delivery of service through Analytical thinking and Automation with focus on process simplification & Accuracy. Ensure that KYC/AML and other compliance norms are strictly adhered to. Follow all the operational risk mitigants implemented in BAU, through checklists, process manuals, etc. No operational risk events/breaches. Identify opportunities for streamlining/straight-through/centralized processing so as to significantly improve our operating efficiency, reduce cycle time and costs. To ensure all work processes are executed in compliance with Bank’s policies and procedures, timely and error-free, delivering consistency in client experience, in tandem with business & financial objective, and as per regulatory requirement. Complete/follow-up documentation for client’s transaction/investment needs or due diligence purpose. Drive Bank’s digitization strategy by actively preparing clients to be digitally equipped. Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behaviour, conduct and business practices, and escalating, managing and reporting control issues with transparency. Qualifications: 3-5 years of experience in a related role Basic level of experience in a related role (combination of education/experience) Ability to exchange information in a clear and concise way Effective verbal and written communication skills Demonstrated ability to remain unbiased in a diverse working environment Education: Bachelor’s/University degree or equivalent experience This job description provides a high-level review of the types of work performed. Other job-related duties may be assigned as required. ------------------------------------------------------ Job Family Group: Customer Service ------------------------------------------------------ Job Family: Service ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Most R …",
+      "description": "",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Service-Analyst--UAE-Nationals-Only----DUBAI_26977478",
       "source": "Workday:Citi",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [
-        "aws"
-      ],
+      "skills": [],
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "only"
       },
-      "posted": "2026-10-23",
+      "posted": null,
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_30185feb3c610a",
@@ -8055,7 +8015,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T06:23:03.139Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_1eb919a69f9905",
@@ -8077,7 +8037,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:29:09.325Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_2b0c08d55b1610",
@@ -8099,7 +8059,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:31:30.654Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_960ec18868c2eb",
@@ -8121,7 +8081,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:17:07.859Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_0fe98b1b571ee4",
@@ -8143,7 +8103,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -8165,7 +8125,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:24:45.637Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_3c4097a5edd510",
@@ -8189,7 +8149,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T13:40:22.731Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_2a01f2349f025e",
@@ -8255,7 +8215,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -8277,7 +8237,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T09:13:47.237Z",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "greenhouse_574263ca6e88fd",
@@ -8301,7 +8261,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_290d1c1a1bbd4c",
@@ -8411,7 +8371,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:26.937Z",
       "first_seen": "2026-11-07T08:29:46.769209+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_12c4a7414a9b60",
@@ -8420,7 +8380,7 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Director, East Arabia Division Lead – Security Solutions Director, East Arabia Division Lead – Security Solutions Title and Summary Mastercard’s Security Solutions Organization (SSO) in Eastern Europe, Middle East & Africa (EEMEA) protects and grows the payments ecosystem through world-class fraud, cyber, identity, disputes and compliance solutions. It is part of the Mastercard Services organization. Working closely with its key stakeholders, the Division Lead is accountable for the Security Solutions divisional P&L, leading across every lever and cross functional team that generates revenue. As the key common person across the cross functional teams, the Division Lead oversees the market and client specific initiatives to help optimize existing revenue, converting whitespace, and tailoring our solutions to local realities. The Division Lead reports into the EEMEA Security Solutions product organisation and is a member of the SSO leadership team. In parallel, they act as the Division President’s single point of accountability for everything Security Solutions — performance, plan, escalations, client commitments and investment asks — and are expected to operate as a de facto member of the division leadership team. Role • Own the divisional Security Solutions P&L and strategy: revenue plan, budget landing and multi-year growth targets across network and sellable revenue • Serve as the single accountable SSO owner for the division, building trusted relationships with division leadership, product, sales, and synergy teams • With key stakeholders, build and execute the divisional plan, including translating regional product strategy into market-specific execution, and accelerate time-to-revenue • Feed structured market intelligence back into the regional product and commercialization teams to shape roadmap, pricing and go-to-market • Represent SSO externally in vendor relationships and different buying centers. Act as voice of customer for the division • Represent the division in regional business reviews, QBRs and budget cycles with a clear, data-backed narrative All About You • Proven P&L or commercial ownership at scale, ideally in payments, security or enterprise technology • Credibility with senior client stakeholders and internal sales leadership, and able to lead cross-functional teams without direct reporting lines • Strong commercial and analytical judgement — pricing, revenue drivers, penetration and forecasting • Deep market knowledge of the relevant division, including regulatory and competitive dynamics • Comfort operating in matrixed, fast-moving environments with a bias to execution Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
+      "description": "",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Director--East-Arabia-Division-Lead---Security-Solutions_R-294321",
       "source": "Workday:Mastercard",
       "company_type": "employer",
@@ -8431,9 +8391,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-11-19",
+      "posted": null,
       "first_seen": "2026-11-06T09:01:35.772476+00:00",
-      "last_seen": "2026-12-04T02:56:32.511488+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_4bf70ae3640ae9",
@@ -8501,7 +8461,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T02:42:34-05:00",
       "first_seen": "2026-11-06T09:01:35.772476+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_33f8b1f0a80622",
@@ -8570,52 +8530,6 @@
       "last_seen": "2026-11-26T10:35:07.394144+00:00"
     },
     {
-      "id": "adecco_b68339eb28aa0f",
-      "title": "Technical Commercial Manager",
-      "company": "Adecco Middle East (agency)",
-      "location": "Abu Dhabi",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Technical Commercial Manager. Engineering and Manufacturing Full time Permanent. Location: Abu Dhabi. Listed via Adecco Middle East recruitment agency — full JD & apply via the link.",
-      "url": "https://foeurope.my.salesforce-sites.com/jobboard/JobRegister?JobId=a1hSa000004VNajIAG",
-      "source": "Adecco",
-      "company_type": "agency",
-      "industry": "Manufacturing",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-04T13:07:57.577Z",
-      "first_seen": "2026-11-05T09:09:40.360829+00:00",
-      "last_seen": "2026-11-22T09:29:37.263214+00:00"
-    },
-    {
-      "id": "adecco_2660c66bfdfa71",
-      "title": "Senior Mechanical Engineer",
-      "company": "Adecco Middle East (agency)",
-      "location": "Abu Dhabi, Abu Dhabi",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Senior Mechanical Engineer. Construction and Realestate Full time Permanent. Location: Abu Dhabi, Abu Dhabi. Listed via Adecco Middle East recruitment agency — full JD & apply via the link.",
-      "url": "https://foeurope.my.salesforce-sites.com/jobboard/JobRegister?JobId=a1hSa000003qmGXIAY",
-      "source": "Adecco",
-      "company_type": "agency",
-      "industry": "Construction",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-04T12:50:59.011Z",
-      "first_seen": "2026-11-05T09:09:40.360829+00:00",
-      "last_seen": "2026-11-22T09:29:37.263214+00:00"
-    },
-    {
       "id": "adecco_b9d14b6ab60598",
       "title": "Junior Accountant / Cashier",
       "company": "Adecco Middle East (agency)",
@@ -8635,7 +8549,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T11:52:12.244Z",
       "first_seen": "2026-11-05T09:09:40.360829+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_78aa6bc5d9da5b",
@@ -8690,7 +8604,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:36:48.523Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_f8810c21cf0591",
@@ -8712,7 +8626,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T14:48:52.536Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_e8ceacc3b86383",
@@ -8804,7 +8718,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:10.068Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_0bc12509e51b43",
@@ -8826,7 +8740,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:36:49.925Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_1db0f752adfb9f",
@@ -8848,7 +8762,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:35:21.588Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_1398f568e8321d",
@@ -8875,7 +8789,7 @@
       },
       "posted": "2026-03-13",
       "first_seen": "2026-11-03T09:10:14.286766+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_640f75067c0ea4",
@@ -8948,7 +8862,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:42:58.977Z",
       "first_seen": "2026-11-01T08:53:52.695571+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_5de7927110e78d",
@@ -8970,7 +8884,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "smartrecruiters_8e30b308cbd2ca",
@@ -9023,7 +8937,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -9045,7 +8959,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_b6e9888780d049",
@@ -9067,7 +8981,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T00:00:00.0000000",
       "first_seen": "2026-10-23T07:09:17.143435+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_b02bbac63836fa",
@@ -9116,7 +9030,7 @@
       },
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_fde0bf49e9a6e4",
@@ -9138,7 +9052,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -9160,7 +9074,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -9182,7 +9096,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -9204,7 +9118,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -9226,7 +9140,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_e90e1ff51b9485",
@@ -9298,7 +9212,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:20.827Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_7a51bc6352a766",
@@ -9320,7 +9234,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:43.378Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_6d8705d8a2768a",
@@ -9342,7 +9256,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:53:28.319Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_079f018ee93405",
@@ -9364,7 +9278,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_6a3db137ed1e29",
@@ -9437,7 +9351,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_6cd3522abba369",
@@ -9483,7 +9397,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -9505,7 +9419,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -9514,25 +9428,23 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Global Markets Summer Internship 2027 - Product Management intern & Sales Analyst Intern - Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program? Mastercard's internship program offers more than hands-on work. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. Global Markets This Internship is part of the Global Markets business unit and serves as a core pipeline into the Graduate Programme the following year, which features two curated rotations across specialised career tracks. Internship roles are therefore aligned with these tracks, offering early exposure to the skills and experiences that will be further developed during the graduate journey. Please specify if you have a preferred function as part of your application or if you are open to all. This information will be leveraged to best match applicants to the most suitable role. Career Track 1. Sales and Business Development As part of our Sales and Business Development track, you can expect to focus on strategic sales planning and consultative and solution selling. These teams provide: Product expertise and help leverage Mastercard integrated solutions to drive sales and revenue goals Is responsible for setting sales strategies as it relates to products that are aligned with geographical strategy and help identify and close sales leads Market intelligence to product developers and managers to support design, development and implementation efforts Career Track 2. Product Management and Solutions As part of our Product Management and Solutions track, you can expect to focus on user experience, product performance and ongoing management, customer needs and insights and architecting solutions. These teams provide: The overall coordination, status reporting, financials, schedules and stability of project-oriented work efforts, ensuring that project goals and objectives are met within agreed time, scope and resource requirements Detailed project plans and manages all implementation processes within budget constraints What you’ll do As an intern, you'll benefit from: Mentorship and coaching from experienced professionals and leaders Networking opportunities with fellow interns, employees, and senior leaders Professional development experiences focused on career growth and skill-building Exposure to innovative technologies and global business challenges Volunteer, community engagement, and team-building activities What we’re looking for: Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between December 2027 to July 2028. Available to work full-time for 10- 12 weeks starting on June 2027 Passion: Actively seeks responsibility and takes pride in delivering the highest quality results and recommendations to our clients. Proven record of leadership in a work setting and/or through extracurricular activities. Rapid Growth: Eagerness to learn quickly, both through Mastercard's structured training curriculum and organic development opportunities. Communication: Ability to communicate complex ideas effectively. Excellent written and verbal communication skills. Corporate Security Responsibility All activities involving acce …",
+      "description": "",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Global-Markets-Summer-Internship-2027---Product-Management-intern---Sales-Analyst-Intern---Dubai--UAE--UAE-Nationals-Preferred-_R-287598-2",
       "source": "Workday:Mastercard",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [
-        "pipeline"
-      ],
+      "skills": [],
       "seniority": "Junior",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "preferred"
       },
-      "posted": "2026-11-10",
+      "posted": null,
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-04T02:56:32.511488+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_20cbe2d22e0580",
@@ -9541,7 +9453,7 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program? Mastercard's internship program offers more than hands-on work. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. Product Management As a Product Management Intern, you will be assigned to a business unit where you will learn, develop new skills, and gain valuable on the job experience. You will have the chance to gain an understanding of how Mastercard develops business cases for new product opportunities, develops scalable customer-centric products, and sees those projects through to go-to-market. We are looking for passionate and talented interns who share our vision for developing scalable customer-centric products with agility and excellence. What you’ll do As an intern, you'll benefit from: Mentorship and coaching from experienced professionals and leaders Networking opportunities with fellow interns, employees, and senior leaders Professional development experiences focused on career growth and skill-building Exposure to innovative technologies and global business challenges Volunteer, community engagement, and team-building activities What we’re looking for: Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between Dec 2027 to July 2028. Available to work full-time for 10-12 weeks starting June 2027 Strong verbal and written communication skills Flexible, adaptive and a strong collaborator Well planned, organized and structured to manage time and work effectively Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
+      "description": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200&#43; countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. Title and Summary Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program? Mastercard's internship program offers more than hands-on work. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. Product Management As a Product Management Intern, you will be assigned to a business unit where you will learn, develop new skills, and gain valuable on the job experience. You will have the chance to gain an understanding of how Mastercard develops business cases for new product opportunities, develops scalable customer-centric products, and sees those projects through to go-to-market. We are looking for passionate and talented interns who share our vision for developing scalable customer-centric products with agility and excellence. What you’ll do As an intern, you'll benefit from: Mentorship and coaching from experienced professionals and leaders Networking opportunities with fellow interns, employees, and senior leaders Professional development experiences focused on career growth and skill-building Exposure to innovative technologies and global business challenges Volunteer, community engagement, and team-building activities What we’re looking for: Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between Dec 2027 to July 2028. Available to work full-time for 10-12 weeks starting June 2027 Strong verbal and written communication skills Flexible, adaptive and a strong collaborator Well planned, organized and structured to manage time and work effectively Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Product-Management-Intern--Summer-2027---Dubai--UAE--UAE-Nationals-Preferred-_R-287599-1",
       "source": "Workday:Mastercard",
       "company_type": "employer",
@@ -9555,9 +9467,9 @@
         "country": "United Arab Emirates",
         "level": "preferred"
       },
-      "posted": "2026-11-06",
+      "posted": "2026-12-11",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-11-26T10:35:07.394144+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_d55b75155ff3f9",
@@ -9604,7 +9516,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:09.873Z",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_b56af1b01b5bd3",
@@ -9657,28 +9569,6 @@
       "last_seen": "2026-11-29T09:59:05.694842+00:00"
     },
     {
-      "id": "workday_6e5bac28914bc8",
-      "title": "Statutory Compliance Specialist",
-      "company": "Aggreko",
-      "location": "Dubai, UAE",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Bring your energy to Aggreko as a Statutory Compliance Specialist. You'll play a key role in ensuring our statutory reporting, audit, and tax compliance obligations are delivered accurately and on time. Working closely with finance teams, external auditors, tax advisors, and key business stakeholders, you'll help maintain the integrity of our financial reporting while identifying opportunities to simplify and improve processes. Power without pause. Heating, cooling and oil-free air without end. We keep our customers’ worlds on. From world-class events that last a few weeks to mining operations and remote communities who rely on us for decades. What you’ll do as a Statutory Compliance Specialist: Prepare annual statutory financial statements in line with IFRS and local GAAP requirements. Ensure statutory accounts are fully reconciled to management accounts, accounting records, and ERP balances. Prepare financial statement disclosures, reconciliations, supporting schedules, and statutory reporting working papers. Coordinate year-end and periodic statutory reporting activities to meet local and Group reporting deadlines. Prepare and review statutory balance sheet reconciliations, including intercompany, tax, provision, and equity accounts. Act as the primary point of contact for external auditors throughout the audit process. Coordinate audit requests and facilitate timely resolution of queries with finance teams and stakeholders. Prepare audit schedules, reconciliations, and supporting analyses for statutory audits. Support Company Secretarial activities, including annual returns, statutory filings, and regulatory submissions. Coordinate direct and indirect tax compliance activities across assigned entities. You are: A qualified accountant (ACA, ACCA, CA, CPA or equivalent). Knowledge of IFRS and financial reporting standards Experienced in statutory accounting, financial reporting, and external audit management. Familiar with corporate tax, VAT, and wider tax compliance obligations. An excellent stakeholder manager, capable of building strong relationships both internally and externally. Proactive in your approach, taking ownership of issues and driving activities through to completion. Comfortable working in a fast-paced, deadline-driven environment. Solutions-focused, with the ability to identify risks, resolve challenges, and continually improve processes. Here’s what you’ll get? An opportunity to support diverse and fast-paced regions. Exposure to senior regional and global stakeholders. Work within a global market leader with strong career development opportunities. A focus on continued personal development. Access to our Employee Assistance Programme, which helps promote and support a healthy lifestyle. Our people are can-do, positive, resilient and persistent. If that feels like you, apply now and build your career with the people bringing energy to the world. #LI-LW1 Equal employment opportunity We welcome people from different backgrounds and cultures, and respect people’s unique skills, attitudes and experiences. We encourage everyone to be themselves at work because we know that’s how we do our best, for each other, for our customers, for the communities where we work, and for our careers. We are an equal opportunity employer. If you apply for a role at Aggreko, we will consider your application based on your qualifications and experience, and not on your race, colour, ethnicity, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.",
-      "url": "https://aggreko.wd3.myworkdayjobs.com/en-US/Aggreko_Careers_1/job/Dubai-UAE/Statutory-Compliance-Specialist_JR21674",
-      "source": "Workday:Aggreko",
-      "company_type": "service",
-      "industry": "Energy / Oil & Gas",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-18",
-      "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-11-22T09:29:37.263214+00:00"
-    },
-    {
       "id": "adecco_0c7469a47172a3",
       "title": "Analyst -Retail Credit",
       "company": "Adecco Middle East (agency)",
@@ -9698,7 +9588,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:01.961Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -9720,7 +9610,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_ce001c9350e305",
@@ -9742,7 +9632,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -9764,7 +9654,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -9789,7 +9679,7 @@
       },
       "posted": null,
       "first_seen": "2026-09-21T07:45:46.028411+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_6ef46d631d521e",
@@ -9811,7 +9701,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -9820,25 +9710,23 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "The AML Compliance Officer (AMLCO) manages multiple teams through other managers. In-depth understanding of how own sub-function contributes to achieving the objectives of the function. A good understanding of the industry, direct competitors' products and services, is also necessary in order to contribute to the commercial objectives of the business. Requires thorough understanding of strategic direction of the function within the relevant part of the business, combined with a solid conceptual/practical grounding in both the function and/or area of expertise and related subject areas. Excellent communication skills required in order to negotiate internally, often at a senior level. Some external communication/negotiation may be necessary. Responsible for executing functional strategy in area managed. Determines approach to implementing functional strategy. Accountable for end results, budgeting, planning, policy formulation and contribution to future strategy of the area(s). Impact reflects size of team managed, strategic influence on the business and interaction with other functions or businesses. Full management responsibility for multiple teams, including management of people, budget and planning, to include duties such as performance evaluation, compensation, hiring, disciplinary actions and terminations and budget approval. Shall be doing involved or responsible for diverse (cross-discipline) activities. Responsibilities: Design, develop, deliver, and maintain best-in-class AML Compliance policies and practices; provide a mechanism for identifying key money laundering risks and how the mitigation of those risks would be monitored and measured through a robust control framework. Confirm that reviews are conducted consistently across each entity on a regular basis to validate that the controls identified are operating effectively. Develop and improve upon the Governance and Escalation framework to inform senior management in a timely manner of emerging issues for promptly action and correction. Establish a formal Feedback Channel with the Businesses, Internal Audit and Compliance Assurance to validate that root cause analysis is performed proactively and communicated to relevant stakeholders through the established channel. In addition, review, consolidate, address, and track to resolution significant issues identified through root cause analysis to senior management. Furthermore, validate that the feedback / root causes from various channels is consolidated and shared within Compliance to allow for enhancements to Policy/Standards and Learning & Development, as necessary. Continually review and monitor the results from Manager Control Assessments (MCAs) to determine if changes are required. Liaise with regulators externally and Citi Internal Audit and Compliance Assurance staff, as appropriate, including coordinating AML-related examinations, audit and reviews, document production, and issue responses - to confirm that there is consistency in responses and issues are communicated across regions, such that actions and conclusions are shared. Provide adequate training is provided to the Business lines and other AML Compliance employees, and, as needed, participate in the design and delivery of training as required, to inform employees of the objectives of the program. Lead and manage a diverse team of staff across multiple locations; invest in the development of all team members to facilitate consistent execution. Additional duties as assigned. Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency, as well as effectively supervise the activity of others an …",
+      "description": "",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Head-Of-AML-UAE---UAE-Nationals-Preferred-_26983431",
       "source": "Workday:Citi",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [
-        "aws"
-      ],
+      "skills": [],
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "preferred"
       },
-      "posted": "2026-11-25",
+      "posted": null,
       "first_seen": "2026-09-15T07:24:07.162600+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "greenhouse_c748c667d24d90",
@@ -9912,7 +9800,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_0d5d75bf1a6c92",
@@ -9959,7 +9847,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "greenhouse_85ea27f586e563",
@@ -10020,25 +9908,23 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "The Product Management Analyst is an entry level position responsible for assisting in the development of product plans, strategies and tactics in coordination with the Product Management team.The overall objective of this role is to coordinate the promotion of products to develop new markets, increase share of market and obtain competitive position. Responsibilities: Participate in creation and implementation of product roadmaps, product launches, and product marketing to gain maximum benefit from each product Review, survey, and analyze competitive industry landscape to identify relative trends, threats, and opportunities for product managers Participate in day-to-day product management for core products such as product delivery, client experience, and client communication strategies Assist in executing client value propositions, positioning, segmentation, pricing, targeting, channel strategies, and competitive differentiation to achieve preferred status as a partner to Citi clients Assist in client and competitor market research, developing product innovation roadmap, and addressing fundamental trials of product commoditization to create an advanced set of solutions Contribute to achievement of acquisition targets, product financial performance, revenue performance, and expense management goals Implement team procedures, client problem resolution, and client management Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency. Qualifications: Relevant experience preferred Knowledge of marketing, credit, acquisitions, product development, and/or analytics Ability to work unsupervised and adjust priorities quickly as circumstances dictate Ability to work under pressure and manage deadlines or unexpected changes in expectations or requirements Consistently demonstrates clear and concise written and verbal communication Demonstrated analytical skills Demonstrated problem-solving and decision-making skills Education: Bachelor’s degree/University degree or equivalent experience ------------------------------------------------------ Job Family Group: Product Management and Development ------------------------------------------------------ Job Family: Product Management ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Most Relevant Skills Please see the requirements listed above. ------------------------------------------------------ Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi . View Citi’s EEO Policy Statement and the Know Your Rights poster.",
+      "description": "",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Product-Mngt-Analyst---C09---DUBAI_26983398-1",
       "source": "Workday:Citi",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [
-        "aws"
-      ],
+      "skills": [],
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "only"
       },
-      "posted": "2026-10-29",
+      "posted": null,
       "first_seen": "2026-09-09T07:11:30.035851+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "adecco_a406f9de376db6",
@@ -10084,7 +9970,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -10128,7 +10014,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -10150,7 +10036,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -10172,7 +10058,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_9ebe73ecf5a45f",
@@ -10219,7 +10105,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -10241,7 +10127,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -10263,7 +10149,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -10285,7 +10171,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -10307,7 +10193,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -10329,7 +10215,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "lever_af277b157a8110",
@@ -10351,7 +10237,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -10375,7 +10261,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -10397,7 +10283,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_a1de8710b225ce",
@@ -10441,7 +10327,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -10465,7 +10351,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -10487,7 +10373,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-01T05:30:52.087411+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_bcc952fd043a95",
@@ -10558,7 +10444,7 @@
       },
       "posted": "2026-12-01",
       "first_seen": "2026-07-28T05:18:32.378387+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "nadia global_77248eb9cffdd1",
@@ -10633,7 +10519,7 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "Excited to grow your career? We value our talented employees, and whenever possible, help to grow professionally before recruiting new talent to our open positions. If you think the open position you see is right for you, we encourage you to apply! We are looking for experienced talent interested in AML-KYC space. AML is a key risk area for all banks and this role provides lots of learning related to AML guidelines, policies and procedures. The Consumer Business AML KYC Analyst is an intermediate-level position, responsible for Anti-Money Laundering (AML) transaction monitoring and KYC (Know Your Client) program at Citi. Responsibilities: Conduct client profile reviews for customer accounts, ensuring all information and supporting documentation comply with applicable local regulations, Citi policies, and KYC standards. Update KYC records and client profiles within required timelines and prior to due dates. Perform activities related to transaction monitoring, including preparation and analysis of Management Information System (MIS) reports, and actively participate in quality review discussions and governance forums. Support the implementation of technology enhancements, policy updates, and regulatory changes by conducting gap analyses, assessing impacts, and communicating requirements to relevant stakeholders. Contribute to process automation initiatives and support the timely implementation of new and revised policies, procedures, and operational controls. Maintain and update capacity plans, perform time-and-motion studies, and analyze resource utilization to support workforce planning and operational efficiency initiatives. Review, draft, and maintain operational procedures to ensure alignment with current policies, regulatory requirements, and best practices. Prepare, validate, and publish daily operational MIS and monthly management reports, ensuring accuracy, timeliness, and meaningful insights for stakeholders. Ensure you are meeting quality threshold for all the reviews completed. Support continuous improvement initiatives by identifying process gaps, recommending enhancements, and collaborating with stakeholders to improve productivity, quality, and control effectiveness. Ensure adherence to Citi's risk and control framework by escalating issues appropriately, maintaining high standards of compliance, and supporting a strong culture of accountability and operational excellence. Role Qualifications: Strong written and oral communication skills - Ability to interact and facilitate across diverse audiences, including Senior Management Ability to support and obtain buy-in from others and lead by example of high performance. Relevant experience with similar responsibilities in a high volume, fast-paced environment and industry systems and platforms Excellent time management skills Strong analytical and problem-solving skills. Basic project participation experience Knowledge/Experience: Experience with contributing to a collaborative environment through knowledge sharing and mutual respect. Business experience in the Consumer and Commercial Banking industry and experience within a medium/large financial organization, including knowledge of banking products and different types of transactions and client-facing procedures. Relevant work experience and understanding of global and local AML KYC regulations, associated risks of non-compliance and changing dynamics, and knowledge of KYC processes throughout the client life cycle. Understanding of the inter-dependencies of roles within KYC process and requirements for KYC Record successful completion across relevant client types. Experience with regulatory compliance, AML transaction/risk monitoring tools, and solving AML related issues. Skills: Proficient Microsoft Office user (i.e., Excel, PowerPoint) and ability to perform moderately complex queries. Excellent communication and presentation skills Strong multitasking skills and attention to detail. Education: Bachelor's degree/ …",
+      "description": "",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/KYC-Operations-Analyst--UAE-Nationals-Only----DUBAI_26980291",
       "source": "Workday:Citi",
       "company_type": "employer",
@@ -10647,9 +10533,9 @@
         "country": "United Arab Emirates",
         "level": "only"
       },
-      "posted": "2026-11-24",
+      "posted": null,
       "first_seen": "2026-07-17T05:17:37.069139+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_03a6e5f8299469",
@@ -10677,7 +10563,7 @@
       },
       "posted": "2026-03-10",
       "first_seen": "2026-06-30T06:16:28.416198+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_8900de8dfaf0da",
@@ -10704,7 +10590,7 @@
       },
       "posted": "2026-12-07",
       "first_seen": "2026-06-04T06:46:48.564591+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_0ac40216fc0c64",
@@ -10729,7 +10615,7 @@
       "nationals_only": null,
       "posted": "2026-10-15",
       "first_seen": "2026-06-01T07:25:53.508134+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "jooble_c599368f77c64b",
@@ -10751,7 +10637,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-12T16:39:39.287112+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_bc2546e7092d2d",
@@ -10806,7 +10692,7 @@
       },
       "posted": "2026-03-03",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_a81ffc2a760d08",
@@ -10815,7 +10701,7 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "If you’re ready to bring your knowledge from the classroom to the boardroom, Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our early career Mehnaty program in the UAE will equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. Our Citi Dubai office will be hiring analysts across different businesses for a 12-month program. Starting in July or September, we want to hear from you if you are an Emirati citizen who is a final year undergraduate (any discipline) and graduating this year or next year or you have recently graduated with a GPA of 2.5 or above. You should also have completed your military service. Through the program you will gain valuable on-the-job 12 months of work experience in one of Citi’s departments. Register your interest now! ------------------------------------------------------ Job Family Group: Legal ------------------------------------------------------ Job Family: Legal Professionals ------------------------------------------------------ Time Type: ------------------------------------------------------ Most Relevant Skills Please see the requirements listed above. ------------------------------------------------------ Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi . View Citi’s EEO Policy Statement and the Know Your Rights poster.",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/REGISTER---Apprenticeship-Programmes-2025Dubai--Mehnaty--_25848278",
       "source": "Workday:Citi",
       "company_type": "employer",
@@ -10829,9 +10715,9 @@
         "country": "United Arab Emirates",
         "level": "only"
       },
-      "posted": null,
+      "posted": "2026-11-03",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_533e141f6ae318",
@@ -10855,7 +10741,7 @@
       "nationals_only": null,
       "posted": "2026-03-31",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_76e85c2d75109f",
@@ -10907,7 +10793,7 @@
       },
       "posted": "2025-01-16",
       "first_seen": "2026-05-31T20:44:17.034244+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
       "id": "workday_540531d44b0712",
