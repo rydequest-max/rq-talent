@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T07:34:05.711332+00:00",
-  "count": 368,
-  "shutdown_count": 56,
+  "generated_at": "2026-12-20T07:44:09.997741+00:00",
+  "count": 360,
+  "shutdown_count": 53,
   "by_country": {
-    "United Arab Emirates": 368
+    "United Arab Emirates": 360
   },
   "by_industry": {
-    "Construction / Infrastructure": 191,
-    "Financial Services / Fintech": 52,
-    "Other": 28,
+    "Construction / Infrastructure": 183,
+    "Financial Services / Fintech": 55,
+    "Other": 25,
     "Technology / Software": 24,
     "Energy / Oil & Gas": 18,
     "Information and communication": 13,
@@ -24,9 +24,9 @@
     "Accommodation and food service activities": 1
   },
   "sources": [
-    "Jooble (8)",
+    "Jooble (6)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (0)",
+    "Workday (32)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -35,6 +35,127 @@
     "RSS (0)"
   ],
   "jobs": [
+    {
+      "id": "workday_40cc2e4c737b5e",
+      "title": "Sanctions Lead, UAE & MEA",
+      "company": "Citi",
+      "location": "Dubai United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "Serves as a senior compliance risk lead for Independent Compliance Risk Management (ICRM) responsible for establishing internal strategies, policies, procedures, processes related to monitoring and fostering awareness of sanctions regulatory requirements that Citi must comply with; assessing related sanctions risk exposure, overseeing the quality of sanctions control processes and setting global standards to manage and mitigate those sanctions risks and protect the franchise. In addition, provides support for the collation of potential breaches of sanctions from across the firm and work with contacts in the Business and Compliance to ensure consistent and effective application and implementation of, and controls to evidence adherence to, relevant sanctions related global standards, policies and procedures. Responsibilities: Setting, developing, and supporting the implementation of firm-wide sanctions risk management policy as well as the strategic ICRM direction; maintaining the sanctions compliance program for the businesses (assessment of risks, development of policies, procedures, governance). Furthermore, translating sanctions strategy and goals across Citi’s clients, products and geographies in a succinct and clear manner; providing direction and guidance on the program. Acting as an Economic Sanctions Subject Matter Expert responsible for overseeing the bank’s risk-taking activities. Directly / Indirectly managing a team or multiple teams of specialized compliance professionals, reviewing assignments, coordinating and conducting weekly staff meetings, and contributing to decisions regarding hiring, compensation, performance appraisals, staff development, training, etc. Providing review, oversight and guidance over the assessment of complex transactions, deals and issues, structuring potential solutions and driving effective resolution with other senior stakeholders. Providing advice to the businesses on an ongoing basis on new business initiatives, new products, business acquisitions, and client-related matters with respect to applicability of policies, resolution of potential red flags or other client/transaction-related compliance escalations. Supporting investigations and interactions with the U.S. Treasury Departments' Office of Foreign Assets Control (OFAC) and/or local government authorities. Monitoring adherence to Citi’s Global Sanctions Policy and relevant procedures to verify adherence to applicable requirements. Working closely with ICRM Compliance Assurance and Internal Audit in the evaluation of results and proposed remedial actions, identifying opportunities to conduct more targeted comprehensive reviews. Identifying and escalating to the Chief Sanctions Officer material risks and significant instances of not adherence to the Framework by accountable front line units; directing investigations in coordination with GIU, CSIS, Legal, HR or as appropriate. Interacting with Management to raise awareness of Sanctions trends, emerging issues, remedial actions or enhancements to the program. Assessing the impact of issues/violations (legal/regulatory, policy, reputational, etc.) and dimensions control process gaps to help management define disciplinary and corrective actions, as appropriate. Participating in and managing, as appropriate, various internal assurance processes, e.g. Regional Enterprise wide and Horizontal risk assessments, self-assessment, internal audit or compliance assurance reviews. Additional duties as assigned Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency, as well as effectively supervise the activity of others and crea …",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Sanctions-Lead--UAE---MEA_261007507-1",
+      "source": "Workday:Citi",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "aws"
+      ],
+      "seniority": "Lead",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-20T07:44:09.997741+00:00",
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+    },
+    {
+      "id": "workday_de907a3da82dd0",
+      "title": "Cross-disciplinary Controls Intermediate Analyst (UAE Nationals Only)",
+      "company": "Citi",
+      "location": "Dubai United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Cross-disciplinary-Controls-Intermediate-Analyst--UAE-Nationals-Only-_261012331",
+      "source": "Workday:Citi",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": {
+        "country": "United Arab Emirates",
+        "level": "only"
+      },
+      "posted": null,
+      "first_seen": "2026-12-20T07:44:09.997741+00:00",
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+    },
+    {
+      "id": "workday_aa2e1cf0cea3b2",
+      "title": "Senior Business Associate - C13 - DUBAI",
+      "company": "Citi",
+      "location": "Dubai United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Senior-Business-Associate---C13---DUBAI_261010581",
+      "source": "Workday:Citi",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Senior",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": null,
+      "first_seen": "2026-12-20T07:44:09.997741+00:00",
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+    },
+    {
+      "id": "smartrecruiters_bf87c652f4d161",
+      "title": "Land Surveyor",
+      "company": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "Carry out all land surveying activities for infrastructure, roadworks, drainage, sewerage, and utility projects in accordance with approved drawings and project specifications. Establish, verify, and maintain project survey control points, benchmarks, and reference coordinates as per Dubai Municipality requirements. Conduct topographical surveys, setting-out, alignment, and level surveys for proposed infrastructure and construction works. Verify horizontal and vertical alignments, coordinates, elevations, gradients, and invert levels of drainage, sewerage, and utility networks. Perform setting-out activities for roads, pavements, manholes, chambers, pipelines, structures, and other infrastructure components. Check and verify contractor's survey works to ensure compliance with approved construction drawings and design coordinates. Monitor construction activities through regular surveying and ensure that executed works comply with approved lines, levels, slopes, and dimensions. Conduct as-built surveys for completed works, including underground utilities, pipelines, manholes, road levels, and associated structures. Review and verify contractor's survey reports, setting-out data, and as-built drawings before submission for consultant/DM approval. Operate and maintain surveying equipment, including Total Stations, GPS/GNSS, Auto Levels, and other relevant instruments. Coordinate with the Resident Engineer, site engineers, inspectors, and contractor's survey team to resolve discrepancies in survey data. Identify and report any discrepancies between existing site conditions, approved drawings, and actual construction levels. Prepare and maintain survey records, field books, level sheets, coordinate lists, and measurement reports. Ensure surveying activities are carried out in accordance with approved method statements, project specifications, and DM standards. Assist the supervision team in verifying completed quantities and construction progress through accurate survey measurements. Ensure all survey instruments are properly calibrated and maintained, with valid calibration certificates. Support final inspections, testing, and project handover by providing verified as-built survey data and records. &#xa0;",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000166148836-land-surveyor",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "pipeline",
+        "construction"
+      ],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-09T08:56:20.454Z",
+      "first_seen": "2026-12-20T07:44:09.997741+00:00",
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+    },
+    {
+      "id": "adecco_22d85ffd54f0e1",
+      "title": "AI Developer (React, Python & Generative AI)",
+      "company": "Adecco Middle East (agency)",
+      "location": "Abud Dhabi, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "",
+      "description": "AI Developer (React, Python & Generative AI). IT. Location: Abud Dhabi, United Arab Emirates. Listed via Adecco Middle East recruitment agency — full JD & apply via the link.",
+      "url": "https://eemenatr.my.salesforce-sites.com/jobboard/QuickApplyToJob?JobId=a0WWT00000502Jt2AI&boardName=Adecco%20website&language=en-AE",
+      "source": "Adecco",
+      "company_type": "agency",
+      "industry": "Technology / Software",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "python",
+        "react"
+      ],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-04-07T07:45:21Z",
+      "first_seen": "2026-12-20T07:44:09.997741+00:00",
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+    },
     {
       "id": "jooble_fe811c1540d00a",
       "title": "Senior Manager, Internal Audit",
@@ -53,9 +174,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-12-19T00:00:00.0000000",
+      "posted": "2026-12-20T00:00:00.0000000",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_539effd7b99c1f",
@@ -83,7 +204,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:28:27.887Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_d05047eb84feb9",
@@ -112,7 +233,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:14:47.765Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_194a4b4557e49d",
@@ -140,7 +261,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T12:24:17.791Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_b6609add5c773c",
@@ -162,7 +283,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:22:35.021Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_340e1f9eca5f31",
@@ -184,7 +305,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T07:00:40.986Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_8146f85c499780",
@@ -210,7 +331,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T13:19:25.274Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_b46d17a4565e7d",
@@ -232,7 +353,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:15:44.851Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_bb7cc6b696c01c",
@@ -256,7 +377,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T08:04:24.855Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_562c914805605e",
@@ -281,7 +402,7 @@
       "nationals_only": null,
       "posted": "2026-12-17",
       "first_seen": "2026-12-17T08:09:50.224020+00:00",
-      "last_seen": "2026-12-17T08:09:50.224020+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_87f16db599fdc0",
@@ -290,20 +411,22 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200&#43; countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. Title and Summary Vice President, Services Business Development, EEMEA Buying Center Lead - Data, Analytics and AI Who is Mastercard? Mastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that benefits everyone, everywhere by making transactions safe, simple, smart, and accessible. Using secure data and networks, partnerships and passion, our innovations and solutions help individuals, financial institutions, governments, and businesses realize their greatest potential. Our decency quotient, or DQ, drives our culture and everything we do inside and outside of our company. With connections across more than 210 countries and territories, we are building a sustainable world that unlocks priceless possibilities for all. Overview The Regional Buying Center Lead for Data, Analytics and AI (DAAI) is responsible for accelerating growth and commercial execution for the Buying Center. This role leads a regional sales organization, bringing together specialist sellers, sales engineers, and business development representatives to build pipeline, advance priority opportunities, and deliver revenue growth across the Buying Center’s solutions. This role will report to the Regional Business Development Lead and dual report to the Global Buying Center Lead for DAAI. This leader translates global strategy into regional sales execution, builds relationships with senior customer executives, and drives commercial success across priority industries and customer segments. Combining strong sales leadership with industry expertise, the role expands Mastercard’s presence and unlocks new commercial opportunities. Role • Drive execution of the regional go-to-market strategy for the Buying Center, adapting global solution narratives, commercial plays, and sales motions to regional market, customer, segment, and regulatory needs. • Own the Buying Center’s regional sales target and drive disciplined execution across sales total contract value (TCV), bookings, revenue, pipeline progression, forecasting, coverage, and customer outcomes. • Drive penetration of priority buyer groups by building relationships with senior decision-makers and influencers and creating demand for integrated solutions. • Lead executive customer engagements, positioning integrated solutions that address customer priorities and deliver measurable business value. • Build and maintain a high-quality pipeline by aligning specialist sellers, sales engineers, and business development representatives around priority accounts and growth opportunities. • Serve as a player-coach, guiding the team’s sales strategy and execution while remaining actively engaged in priority opportunities and complex deals. • Provide the global Buying Center and product teams with regional market insights, customer feedback, and execution barriers to inform solution development and commercial strategy. • Develop and retain a high-performing team while fostering a culture of commercial excellence, collaboration, accountability, and customer-centricity. All About You • Proven track record of commercial leadership with experience in sales, strategic account management, business development, or related customer-facing roles. • Demonstrated success leading specialized sales teams and delivering ambitious commercial outcomes. • Deep subject matter expertise in the Buying Center’s domain, including relevant solutions, customer challenge …",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Vice-President--Services-Business-Development--EEMEA-Buying-Center-Lead---Data--Analytics-and-AI_R-296143",
       "source": "Workday:Mastercard",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [],
+      "skills": [
+        "pipeline"
+      ],
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": null,
+      "posted": "2026-12-14",
       "first_seen": "2026-12-17T08:09:50.224020+00:00",
-      "last_seen": "2026-12-17T08:09:50.224020+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_2f047892e69369",
@@ -328,7 +451,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T13:02:17.296Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_45b1841423e424",
@@ -350,7 +473,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T11:14:37.510Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_5e865c8429e39f",
@@ -377,7 +500,7 @@
       "nationals_only": null,
       "posted": "2026-12-15T11:10:18.005Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_0f06bbd92d744d",
@@ -483,7 +606,7 @@
       "nationals_only": null,
       "posted": "2026-12-15T05:31:52.588Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_4958536978fb01",
@@ -512,7 +635,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T22:06:44.414Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_6b8d86d1bce2a0",
@@ -539,7 +662,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T11:03:41.978Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_b692273f81cdbd",
@@ -563,7 +686,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:06.31Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_b1075978cf5aba",
@@ -585,7 +708,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:00:56.259Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_885d8af6e8dcf6",
@@ -610,7 +733,7 @@
       },
       "posted": "2026-12-14T14:47:01.259Z",
       "first_seen": "2026-12-14T16:59:25.573775+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_9005ce74d203a7",
@@ -639,7 +762,7 @@
       },
       "posted": "2026-12-14T06:49:42.144Z",
       "first_seen": "2026-12-14T16:59:25.573775+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_9109a96a79c182",
@@ -688,7 +811,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-14T16:59:25.573775+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_7f83b10a51bd85",
@@ -719,7 +842,7 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "Our Purpose Mastercard powers economies and empowers people in 200&#43; countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential. Title and Summary Director, Specialist Sales - SIP - IC Who is Mastercard? Mastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that benefits everyone, everywhere by making transactions safe, simple, smart, and accessible. Using secure data and networks, partnerships and passion, our innovations and solutions help individuals, financial institutions, governments, and businesses realize their greatest potential. Overview The Acceptance & Merchant Solutions team is responsible for driving Mastercard's acceptance strategy and expanding the reach, usage and relevance of Mastercard payments across the merchant ecosystem. The Director, Specialist Sales, Acceptance, UAE & Oman will play a key role in accelerating acceptance growth across the division by identifying and developing new commercial opportunities with acquirers, payment service providers, merchants and ecosystem partners. The role will work closely with Mastercard's country teams, account management, Product, Services and other specialist teams to identify market opportunities, develop compelling customer propositions and translate them into measurable incremental payment volumes and revenue. The role requires a combination of strong acquiring and payments knowledge, commercial acumen, analytical capability and the ability to influence senior internal and external stakeholders. Do you enjoy identifying untapped payment flows and turning them into scalable commercial opportunities? Are you passionate about growing digital acceptance and developing solutions for rapidly evolving merchant and payment ecosystems? Can you combine strong payment economics and analytical thinking with the ability to influence customers and internal stakeholders? Role In this client-facing position, you will: • Drive the acceptance growth strategy for UAE & Oman, identifying opportunities to expand Mastercard acceptance, increase active acceptance and generate incremental payment volumes. • Identify and develop opportunities across traditional and emerging merchant segments, including underpenetrated verticals and payment flows where Mastercard solutions can deliver differentiated value. • Develop strong relationships with acquiring banks, payment service providers, payment facilitators, merchants, fintechs and other ecosystem partners to originate and commercialize new opportunities. • Understand partners' business priorities, economics, technology models and strategic objectives and translate them into opportunities for Mastercard. • Develop robust commercial business cases, including market sizing, volume and revenue opportunities, investment requirements and expected commercial returns. • Utilize market, transaction and competitive insights to identify acceptance gaps, assess merchant and vertical opportunities and prioritize initiatives with the greatest potential commercial impact. • Partner with account management, country teams, Product, Services and specialist teams to develop and execute differentiated acceptance propositions. • Identify relevant Mastercard products and solutions that address the needs of customers and work with product teams to identify and address gaps in existing propositions. • Drive opportunities from origination through proposition development, business case creation, customer engagement, commercial negotiation and implementation. • Support Mastercard's strategy to capture payment f …",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Director--Specialist-Sales---SIP---IC_R-295416",
       "source": "Workday:Mastercard",
       "company_type": "employer",
@@ -730,9 +853,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": null,
+      "posted": "2026-12-08",
       "first_seen": "2026-12-13T15:41:31.362550+00:00",
-      "last_seen": "2026-12-17T08:09:50.224020+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_bd240a7261d669",
@@ -809,7 +932,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T12:32:42.898Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_12e5587ebfc013",
@@ -863,7 +986,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T11:06:25.826Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_a1628bf961137b",
@@ -919,7 +1042,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T10:50:00.636Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_397ef3cdc5a1dc",
@@ -945,7 +1068,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T06:31:45.143Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_a795619e697e34",
@@ -1014,7 +1137,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_73fb9c7b1c1b13",
@@ -1038,7 +1161,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T07:00:39.721Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_86d7760affee35",
@@ -1090,7 +1213,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:21:31.388Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_bcbe7aca4e1382",
@@ -1121,7 +1244,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:19:19.694Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_aa03ea5ca8b3ee",
@@ -1153,7 +1276,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:11:25.583Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_64c2b7e0061f08",
@@ -1179,7 +1302,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:06:51.478Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_3170d96e15b840",
@@ -1205,7 +1328,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T16:02:59.048Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_a8163017c5b3c8",
@@ -1233,7 +1356,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T15:57:59.537Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_b56322ed8de7ff",
@@ -1260,7 +1383,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T15:52:25.907Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_969ea3df001323",
@@ -1289,7 +1412,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T15:39:07.129Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_db1df3f354c2a5",
@@ -1369,7 +1492,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T07:51:47.551Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_62b02b5aeca497",
@@ -1393,7 +1516,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T09:00:12.442Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_988c5c4e42ff64",
@@ -1422,7 +1545,7 @@
       },
       "posted": "2026-12-10T08:58:23.147Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_d38fc8747deb49",
@@ -1450,7 +1573,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T08:50:24.668Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_2c02fa8ac0ec21",
@@ -1506,7 +1629,7 @@
       "nationals_only": null,
       "posted": "2026-12-10T04:49:28.064Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_a18c02baac4252",
@@ -1532,7 +1655,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T17:20:15.033Z",
       "first_seen": "2026-12-10T16:31:37.440836+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_03ce0169028a44",
@@ -1582,7 +1705,7 @@
       "nationals_only": null,
       "posted": "2026-12-09T07:57:53.936Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_01f8ebcc20cdc2",
@@ -1761,19 +1884,16 @@
       "contact": null,
       "skills": [
         "process engineering",
-        "piping",
-        "pumps",
-        "qa/qc",
         "instrumentation",
         "electrical",
         "civil",
-        "control systems",
-        "commissioning",
-        "pre-commissioning",
         "scada",
         "plc",
+        "control systems",
         "primavera",
         "construction",
+        "commissioning",
+        "pre-commissioning",
         "hse"
       ],
       "seniority": "Senior",
@@ -1781,7 +1901,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:55:33.757Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_85ca1d5094c827",
@@ -2053,7 +2173,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_f6194dbe83e476",
@@ -2869,7 +2989,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T06:46:11.2030000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_bd96b954ef5a69",
@@ -2891,7 +3011,7 @@
       "nationals_only": null,
       "posted": "2026-11-16T05:15:12.3200000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_8cb5296e3c9d86",
@@ -2969,7 +3089,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T06:58:12.0770000",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_2bb8af409383a3",
@@ -3477,18 +3597,17 @@
       "salary": null,
       "contact": null,
       "skills": [
-        "hse",
-        "nebosh",
-        "aws",
         "civil",
-        "iosh"
+        "nebosh",
+        "iosh",
+        "aws"
       ],
       "seniority": "Senior",
       "shutdown": false,
       "nationals_only": null,
       "posted": "2026-12-18T08:15:11.107Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_fce66960f0fe66",
@@ -3824,7 +3943,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T05:09:48.449Z",
       "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_9ac077327b7902",
@@ -3873,7 +3992,7 @@
       },
       "posted": "2026-12-01",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_7822a778d93b90",
@@ -3920,7 +4039,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_ba9e052727e891",
@@ -4209,7 +4328,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -4231,7 +4350,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -4253,7 +4372,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_201253e004c456",
@@ -4528,7 +4647,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -4574,7 +4693,7 @@
       "nationals_only": null,
       "posted": "2026-11-29T08:35:01.167Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_9e13ad2f83ea9a",
@@ -4596,7 +4715,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_6317c237fe0962",
@@ -4662,7 +4781,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -4684,7 +4803,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -4706,7 +4825,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T10:58:04.731Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_9a8ab4170e3daf",
@@ -4728,7 +4847,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_240f98b4ab0454",
@@ -4809,7 +4928,7 @@
       "nationals_only": null,
       "posted": "2026-11-27",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-18T07:52:13.837752+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_e01bf41e2f53e8",
@@ -5019,7 +5138,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:28.456Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_bf17442a92d6e6",
@@ -5043,7 +5162,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:03.639Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_d736563f1a4757",
@@ -5065,29 +5184,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
-    },
-    {
-      "id": "jooble_6c07e83a0828a3",
-      "title": "Sr. Network Unified Communication Engineer",
-      "company": "Peraton",
-      "location": "United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "",
-      "description": "...allies. Peraton operates at the critical... ...serves as a valued partner to essential... ...peraton.com to learn how we’re keeping people around the world... ...Collaboration (UC) Engineer to join our... ...VTC hardware and software codecs. Support... ...health savings account, short/long term...",
-      "url": "https://jooble.org/jdp/7572598774283886263",
-      "source": "Jooble",
-      "company_type": "unknown",
-      "industry": "Technology / Software",
-      "salary": "$86k - $138k",
-      "contact": null,
-      "skills": [],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-25T20:29:32.8930000",
-      "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_71acc1ec9dbd8f",
@@ -5109,7 +5206,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_9131ddb8a3c50c",
@@ -5336,7 +5433,7 @@
       "nationals_only": null,
       "posted": "2026-11-25",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_9269cd091ea53f",
@@ -5462,7 +5559,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T07:06:42.479Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_00352d976a686d",
@@ -5487,7 +5584,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:52:00.605Z",
       "first_seen": "2026-11-25T10:59:05.930696+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_0fb97f230e44d0",
@@ -5628,7 +5725,7 @@
       },
       "posted": null,
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_7ddce699107766",
@@ -5952,205 +6049,6 @@
       "last_seen": "2026-11-29T09:59:05.694842+00:00"
     },
     {
-      "id": "smartrecruiters_926c6d890d2a26",
-      "title": "Road/Civil Inspector",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Road/Civil Inspector is responsible for inspecting and monitoring roadworks and civil construction activities to ensure compliance with approved drawings, project specifications, quality requirements, and applicable authority standards. The role involves conducting site inspections, verifying construction methodology and workmanship, witnessing testing activities, monitoring contractor performance, and ensuring that all civil and road infrastructure works are completed safely, efficiently, and in accordance with project objectives. The Road/Civil Inspector works closely with the Resident Engineer, contractors, and project stakeholders to maintain construction quality and support the successful delivery of infrastructure projects. Conduct daily site inspections of road construction activities to ensure compliance with approved drawings, project specifications, method statements, and relevant RTA standards. Inspect earthworks, excavation, filling, grading, subgrade preparation, and embankment construction activities. Monitor the installation and compaction of subbase, road base, and other pavement layers in accordance with approved specifications. Inspect asphalt works, including tack coat, prime coat, asphalt laying, compaction, and finishing activities. Verify road alignments, levels, gradients, cross-sections, camber, and pavement thickness against approved drawings. Inspect installation of kerbstones, interlock paving, footpaths, road medians, tactile paving, and other associated road elements. Monitor road marking, traffic signs, road studs, and associated traffic safety installations. Inspect construction of access roads, service roads, junctions, roundabouts, and road tie-in connections. Witness field and laboratory testing, including field density tests, plate load tests, asphalt core tests, and other required quality tests. Ensure proper implementation of approved Inspection and Test Plans (ITPs), method statements, and QA/QC procedures. Verify that construction materials used in roadworks comply with approved material submittals and project specifications. Coordinate with the QA/QC Engineer, Senior Road Engineer, and other discipline inspectors to ensure proper execution of construction activities. Identify defective workmanship, construction deviations, and non-conforming works and report them to the Senior Road Engineer. Raise and review inspection requests and ensure corrective actions are implemented before approval of completed works. Monitor contractors' compliance with HSE requirements and approved traffic management plans during road construction activities. Coordinate with wet and dry utilities teams to ensure proper reinstatement of roads following utility installation and relocation works. Maintain daily inspection records, site diaries, photographs, and progress reports. Follow up on NCRs, site observations, and corrective actions to ensure timely closure. Monitor construction progress and report delays, site constraints, and technical issues to the Senior Road Engineer. Verify completed roadworks, as-built levels, testing records, and quality documentation prior to final inspection and handover. Bachelor's Degree or Diploma in Civil Engineering, Construction Engineering, or a related discipline. Minimum 7 &#xa0;years of experience in construction supervision and inspection of roads, highways, infrastructure, utilities, and civil works projects. Proven experience in roadworks including earthworks, excavation, embankment construction, subgrade preparation, subbase, road base, asphalt paving, kerbs, interlocks, and road markings. Strong knowledge of infrastructure construction practices, quality control procedures, and inspection requirements. Experience inspecting stormwater drainage, utility corridors, culverts, retaining walls, concrete structures, and associated civil works. Familiarity with Dubai Municipality (DM), RTA, and other relevant UAE authority standards and specifications. Ability to inspect exc …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163386640-road-civil-inspector",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "qa/qc",
-        "quality control",
-        "civil",
-        "construction",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:25:26.605Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_187fdfef77add7",
-      "title": "Utilities Inspector (Dry)",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "​​​​​​​Utilities Inspector (Dry) is responsible for inspecting and monitoring the construction, installation, testing, and commissioning of dry utility infrastructure works to ensure compliance with approved drawings, project specifications, QA/QC requirements, and applicable authority standards. The role involves conducting field inspections for electrical power networks, street lighting, telecommunications, fiber optic systems, and associated utility infrastructure, while verifying workmanship, materials, testing activities, and HSE compliance. The Utilities Inspector (Dry) coordinates closely with contractors, utility authorities, and project teams to ensure the timely and successful delivery of dry utility works in accordance with project objectives and regulatory requirements. Conduct daily site inspections of dry utility construction activities, including electrical power networks, street lighting, telecommunications, and fiber optic infrastructure. Ensure all dry utility works are executed in accordance with approved shop drawings, project specifications, method statements, and relevant authority standards. Inspect excavation, trench preparation, duct installation, duct bank construction, bedding, concrete encasement, backfilling, and reinstatement activities. Inspect installation of electrical ducts, HDPE ducts, cable protection systems, cable chambers, manholes, handholes, and draw pits. Monitor installation of LV, MV, and HV cable networks, ensuring compliance with approved drawings and installation procedures. Inspect installation of street lighting foundations, lighting poles, feeder pillars, distribution panels, and associated electrical infrastructure. Monitor telecommunications and fiber optic infrastructure, including duct networks, chambers, cable pulling, and associated accessories. Verify utility alignments, levels, depths, clearances, and crossing details against approved drawings and authority requirements. Ensure proper protection, diversion, and relocation of existing underground services during construction activities. Inspect cable pulling, jointing, termination, and installation activities in coordination with relevant specialists and utility authorities. Ensure proper installation of warning tapes, marker tiles, protective slabs, cable identification, and other utility protection systems. Coordinate with DEWA, Etisalat, du, and other relevant utility authorities for inspections, testing, and approvals. Raise and review inspection requests and coordinate with the QA/QC Engineer and Senior Dry Utilities Engineer for necessary inspections and approvals. Identify defective workmanship, deviations from approved drawings, and non-compliant construction activities and report them to the Senior Dry Utilities Engineer. Verify that only approved materials are used and ensure compliance with project specifications and approved material submittals. Ensure implementation of approved Inspection and Test Plans (ITPs), method statements, and project QA/QC procedures. Monitor contractors' compliance with HSE requirements, particularly during excavation, cable installation, and lifting activities. Coordinate with wet utilities, roadworks, and other infrastructure teams to resolve utility clashes and construction interface issues. Maintain daily inspection records, site diaries, photographs, and progress reports. Follow up on NCRs, site observations, and corrective actions to ensure timely closure. Verify completed installations, as-built drawings, testing records, and commissioning documentation prior to handover. Assist in snagging, testing, commissioning, and final handover of dry utility networks to the Client and relevant authorities. Bachelor's Degree or Diploma in Electrical Engineering, Electronics Engineering, Civil Engineering, or a related discipline. Minimum 7 &#xa0;years of experience in the inspection and supervision of dry utility infrastructure projects. Proven experience in electrical distribution netw …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163387389-utilities-inspector-dry-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "qa/qc",
-        "electrical",
-        "civil",
-        "telecommunications",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:22:52.053Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_333dc059d4b847",
-      "title": "Utilities Inspector (Wet)",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "​​​​​​​Utilities Inspector (Wet) is responsible for inspecting and monitoring the construction, installation, testing, and commissioning of wet utility infrastructure works to ensure compliance with approved drawings, project specifications, quality standards, and applicable authority requirements. The role involves conducting site inspections for water, sewerage, stormwater, irrigation, pumping stations, and related utility networks, verifying workmanship and materials, witnessing testing activities, and coordinating with contractors and project stakeholders to ensure the successful delivery of utility works in accordance with project objectives and contractual requirements. Conduct daily site inspections of wet utility construction activities, including water supply, sewerage, stormwater drainage, irrigation, and TSE networks. Ensure all wet utility works are executed in accordance with approved shop drawings, project specifications, method statements, and relevant authority standards. Inspect excavation, trench preparation, shoring, dewatering, bedding, pipe laying, jointing, backfilling, and reinstatement activities. Inspect the installation of HDPE, GRP, DI, and other approved pipelines, ensuring compliance with approved material specifications and installation procedures. Verify pipeline alignment, levels, gradients, invert levels, and manhole locations against approved drawings. Inspect the construction of manholes, valve chambers, catchpits, gully connections, inspection chambers, and other associated structures. Ensure proper installation of pipe fittings, valves, thrust blocks, air valves, washout arrangements, and other pipeline accessories. Monitor pipe connections, jointing procedures, and interface connections with existing utility networks. Verify that existing underground utilities are properly identified and protected during excavation and construction activities. Witness pressure testing, leakage testing, CCTV inspections, flushing, disinfection, and other required testing activities. Raise inspection requests and coordinate with the QA/QC Engineer and relevant discipline engineers for inspections and approvals. Identify defective workmanship, deviations from approved drawings, and non-compliant construction activities and report them to the Senior Wet Utilities Engineer. Monitor material compliance and ensure only approved materials are incorporated into the works. Ensure proper implementation of approved Inspection and Test Plans (ITPs), method statements, and project QA/QC procedures. Monitor contractors' compliance with HSE requirements, particularly during excavation, confined-space activities, and lifting operations. Coordinate with roadworks, dry utilities, and other infrastructure teams to avoid clashes and resolve construction interface issues. Maintain daily inspection records, site diaries, photographs, and progress reports. Follow up on NCRs, site observations, and corrective actions to ensure timely closure. Verify as-built measurements, completed utility installations, and final testing records prior to handover. Assist in snagging, commissioning, and final handover of wet utility networks to the Client and relevant authorities. &#xa0; Bachelor's Degree or Diploma in Civil Engineering, Mechanical Engineering, Construction Engineering, or a related discipline. Minimum 7&#xa0;years of experience in the inspection and supervision of wet utility infrastructure projects. Experience in water supply, sewerage, stormwater drainage, irrigation networks, pumping stations, rising mains, and gravity pipelines. Strong knowledge of utility construction standards, specifications, inspection procedures, and authority requirements. Experience inspecting installation of HDPE, GRP, DI (Ductile Iron), uPVC, and RC pipelines , chambers, manholes, valves, fittings, and associated structures. Familiarity with Dubai Municipality, DEWA, RTA, and other relevant authority standards and regulations. Experience reviewing sh …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163386477-utilities-inspector-wet-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "valves",
-        "qa/qc",
-        "civil",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:19:39.565Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_fb24f74474e00c",
-      "title": "Material QA-QC Inspector",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "​​​​​​​Material QA/QC Inspector is responsible for inspecting, testing, and verifying construction materials used in infrastructure and utility projects to ensure compliance with approved material submittals, project specifications, quality standards, and applicable authority requirements. The role involves conducting material inspections, reviewing test reports and certifications, monitoring material storage and traceability, identifying non-conforming materials, and coordinating with project teams to ensure only approved materials are incorporated into the works. The Material QA/QC Inspector plays a key role in maintaining quality assurance and quality control standards throughout the construction lifecycle. Conduct inspections of construction materials delivered to site to ensure compliance with approved material submittals, project specifications, and relevant authority standards. Inspect materials used in roadworks, wet utilities, dry utilities, drainage, sewerage, and other infrastructure construction activities. Verify material inspection requests (MIRs) and ensure all materials are inspected and approved prior to installation or incorporation into the works. Check material identification, manufacturer details, technical datasheets, conformity certificates, test certificates, and delivery documentation. Inspect construction materials, including cement, concrete, reinforcement steel, aggregates, asphalt, road base, subbase, soil, HDPE, GRP, DI pipes, valves, fittings, cables, and other infrastructure materials. Ensure delivered materials comply with approved samples, specifications, dimensions, grades, and required technical standards. Verify proper storage, handling, transportation, and protection of materials at site to prevent damage, deterioration, or contamination. Coordinate with the QA/QC Engineer, Material Engineer, discipline engineers, and contractors regarding material inspections and approvals. Witness sampling and laboratory testing of construction materials in accordance with approved Inspection and Test Plans (ITPs). Verify material test reports and certificates to ensure compliance with specified quality requirements. Identify damaged, defective, expired, or non-conforming materials and recommend rejection or replacement in accordance with project procedures. Monitor the traceability and proper identification of approved materials throughout the construction process. Ensure materials are procured from approved manufacturers and suppliers in accordance with project requirements. Maintain accurate records of material inspections, approvals, test reports, rejected materials, and related documentation. Report material quality issues and non-compliances to the QA/QC Engineer and Resident Engineer for necessary corrective action. Ensure compliance with project QA/QC procedures, HSE requirements, and applicable authority standards. Participate in material audits, site inspections, and quality meetings as required. Prepare daily material inspection reports and maintain updated material inspection registers. Ensure proper documentation and records are maintained for project completion and final handover. &#xa0; Diploma or Bachelor's Degree in Civil Engineering, Construction Engineering, Materials Engineering, or a related discipline. Minimum 7 &#xa0;years of experience in QA/QC inspection of construction materials on infrastructure, roads, utilities, sewerage, drainage, water, wastewater, or industrial projects. Strong knowledge of construction materials including concrete, reinforcement steel, aggregates, asphalt, road base, subbase, soil, HDPE, GRP, ductile iron (DI) pipes, valves, fittings, and utility materials. Experience reviewing Material Inspection Requests (MIRs), material submittals, test certificates, manufacturer certificates, and compliance documentation. Familiarity with project specifications, Inspection and Test Plans (ITPs), method statements, and quality management systems. Experience witnessing  …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163386949-material-qa-qc-inspector",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "valves",
-        "qa/qc",
-        "quality control",
-        "civil",
-        "construction",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:18:00.096Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_7ab264f8c72576",
-      "title": "Safety, Health & Environment Specialist I",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "• Under direct supervision, performs basic and routine duties in a wide range of environmental, health and safety disciplines to achieve compliance with the ES&H standards along with federal and state regulatory requirements.&#xa0; • Assists in the development, implementation and maintenance of safety and health programs, systems and procedures.&#xa0; • Assists in monitoring hazards and diseases that could be present in the work area.&#xa0; • Works with others to investigate accidents, injuries and complaints concerning hazards in the workplace.&#xa0; • Participates in recommending improvement in processes, design, procedures and equipment to minimize hazards.&#xa0; • Participates in employee training, emergency preparedness and assures the quality of programs. Bachelor's Degree or Diploma in Occupational Health & Safety, Environmental Science, Engineering, or a related field. Minimum 7&#xa0;years of experience in construction, infrastructure, utilities, or industrial projects. Professional certification such as NEBOSH IGC , IOSH Managing Safely , or equivalent. Good knowledge of UAE HSE regulations, OSHA principles, and industry best practices. Experience in conducting site safety inspections, risk assessments, and toolbox talks. Ability to investigate incidents, identify root causes, and recommend corrective actions. Familiarity with permit-to-work systems, emergency response procedures, and safety management systems. Strong communication, reporting, and interpersonal skills. Proficiency in Microsoft Office applications and preparation of HSE reports. Ability to work effectively with contractors, consultants, and project teams to achieve HSE objectives. &#xa0; &#xa0;",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163386194-safety-health-environment-specialist-i",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction",
-        "hse",
-        "nebosh",
-        "iosh"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:10:42.852Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_c4953717963540",
-      "title": "Safety, Health & Environment Specialist II",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Under general supervision, the Safety Officer is responsible for implementing and monitoring health, safety, and environmental (HSE) programs to ensure compliance with company policies, project requirements, and applicable regulatory standards. The role involves identifying workplace hazards, promoting a safe working environment, conducting inspections, supporting incident investigations, and assisting in the development and maintenance of safety management systems. The Safety Officer works closely with project teams to prevent accidents, reduce risks, and foster a strong safety culture across all operations. • Under general supervision performs technical work in a wide range of environmental, health and safety disciplines to achieve compliance with ES&H standards along with federal and state regulatory requirements.&#xa0; • Exhibits knowledge and applies the fundamental concepts, practices and procedures of their environmental specialty.&#xa0; • Assists in the development, implementation and maintenance of safety and health programs, systems and procedures.&#xa0; • Monitors and prevents hazards and diseases that could be found in the work area.&#xa0; • Investigates accidents, injuries, and complaints concerning hazards in the workplace. Bachelor's Degree or Diploma in Occupational Health & Safety, Environmental Science, Engineering, or a related field. Minimum 10&#xa0;years of experience in construction, infrastructure, utilities, or industrial projects. Professional certification such as NEBOSH IGC , IOSH Managing Safely , or equivalent. Good knowledge of UAE HSE regulations, OSHA principles, and industry best practices. Experience in conducting site safety inspections, risk assessments, and toolbox talks. Ability to investigate incidents, identify root causes, and recommend corrective actions. Familiarity with permit-to-work systems, emergency response procedures, and safety management systems. Strong communication, reporting, and interpersonal skills. Proficiency in Microsoft Office applications and preparation of HSE reports. Ability to work effectively with contractors, consultants, and project teams to achieve HSE objectives.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163386089-safety-health-environment-specialist-ii",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction",
-        "hse",
-        "nebosh",
-        "iosh",
-        "safety officer"
-      ],
-      "seniority": "Senior",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:07:44.330Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "smartrecruiters_2bebb526260662",
-      "title": "Manager - QA/QC",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We are seeking an experienced Senior Manager - QA/QC Manager&#xa0; to join a large infrastructure project. In this role, you will oversee all quality assurance and quality control functions for our infrastructure operations, ensuring that all projects, processes, and deliverables meet the highest standards of excellence. You will lead a team of QA/QC professionals, drive continuous improvement initiatives, and maintain compliance with industry regulations and organizational standards. Develop, implement, and manage comprehensive QA/QC policies, procedures, and protocols for infrastructure projects Lead and mentor a team of QA/QC specialists, providing guidance, training, and performance feedback Conduct thorough inspections, audits, and testing of infrastructure components to ensure compliance with specifications and standards Analyze quality data and metrics to identify trends, root causes, and opportunities for process improvement Prepare detailed quality reports and documentation for stakeholder review and regulatory compliance Collaborate with project managers, engineers, and contractors to establish quality benchmarks and acceptance criteria Implement corrective and preventive actions (CAPA) to address quality issues and prevent recurrence Manage vendor and supplier quality assessments to ensure consistent delivery of materials and services Optimize QA/QC processes to enhance efficiency while maintaining rigorous quality standards Stay current with industry best practices, emerging technologies, and regulatory requirements in infrastructure quality management Coordinate with relevant departments to ensure seamless integration of quality standards across all operational phases Minimum 20 years of professional experience in QA/QC management, preferably in infrastructure or construction sectors Proven expertise in quality assurance methodologies, standards, and best practices Strong analytical and problem-solving skills with the ability to interpret complex data and metrics Demonstrated experience in process improvement, optimization, and continuous enhancement initiatives Proficiency in root cause analysis and corrective/preventive action (CAPA) implementation Excellent organizational and project management skills with the ability to manage multiple priorities Strong leadership and team management capabilities Knowledge of relevant industry standards, regulations, and compliance requirements Proficiency in quality management systems and documentation practices Experience with testing protocols, inspection procedures, and quality control tools Strong written and verbal communication skills with the ability to prepare comprehensive reports Preferred: ISO 9001, ISO 14001, or similar quality management certifications Preferred: Six Sigma, Lean, or other process improvement methodologies Preferred: Experience with quality management software and data analysis tools Preferred: Budget management and vendor management experience",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163280211-manager-qa-qc-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "qa/qc",
-        "quality control",
-        "project management",
-        "construction"
-      ],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-23T17:09:10.958Z",
-      "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
       "id": "adecco_80fabc3e175985",
       "title": "Chief Financial Officer (CFO) – Operational Leasing (Electric Motorcycles)",
       "company": "Adecco Middle East (agency)",
@@ -6170,7 +6068,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_4a41a5c2a322d9",
@@ -6192,7 +6090,7 @@
       "nationals_only": null,
       "posted": "2026-11-24T11:42:19Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_78ccb04faca3be",
@@ -6214,7 +6112,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:45:22.285Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_a3d7b42ed79ec4",
@@ -6236,7 +6134,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:41.82Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_7f428c45f8bf59",
@@ -6258,7 +6156,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:31:00.076Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -6280,7 +6178,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_83eee0683fc926",
@@ -6357,7 +6255,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T09:34:30.568Z",
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "smartrecruiters_0dedbab857a9d0",
@@ -6451,7 +6349,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:21:32.359Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_841d5cdaeff015",
@@ -6473,7 +6371,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T13:31:48.757Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_bff735be84a835",
@@ -6495,7 +6393,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:26:38.855Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_68ca16a2d83a65",
@@ -6517,7 +6415,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:28.144Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_71d1ecda383ba1",
@@ -6539,7 +6437,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:24:36.248Z",
       "first_seen": "2026-11-21T09:20:50.455579+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_e6b69c2105d6af",
@@ -6644,7 +6542,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_b0fbf9402b192f",
@@ -6903,7 +6801,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_496dd74bf874c6",
@@ -6977,7 +6875,7 @@
       "nationals_only": null,
       "posted": "2026-12-07T05:44:38.395Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_e026bf8a08e950",
@@ -7031,38 +6929,6 @@
       "last_seen": "2026-11-29T09:59:05.694842+00:00"
     },
     {
-      "id": "smartrecruiters_f484677eb59ca1",
-      "title": "Land Surveyor",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "​​​​​​​Land Surveyor is responsible for performing and verifying all surveying activities related to infrastructure, road, utility, and civil construction projects. The role involves conducting topographic, control, setting-out, and as-built surveys; establishing survey control networks; verifying construction alignments and levels; and ensuring that all works are executed in accordance with approved drawings, project specifications, and applicable authority requirements. The Land Surveyor works closely with engineers, inspectors, and contractors to provide accurate survey data that supports the successful delivery of construction projects. Conduct site surveys and setting-out activities for roads, wet utilities, dry utilities, drainage, sewerage, and other infrastructure works. Establish and verify project control points, benchmarks, reference levels, and coordinates in accordance with approved survey control data. Carry out topographical surveys, existing ground level surveys, and detailed site measurements to support construction activities. Perform setting-out of road alignments, centerlines, boundaries, profiles, gradients, and cross-sections in accordance with approved drawings. Establish and verify coordinates, invert levels, pipe alignments, manhole locations, and chamber positions for wet utility networks. Carry out setting-out and level checks for foundations, retaining walls, culverts, bridges, and other structural elements. Verify horizontal and vertical alignments, elevations, slopes, and dimensions of completed construction works against approved drawings. Conduct as-built surveys for completed roads, utility networks, structures, and associated infrastructure installations. Operate and maintain surveying equipment, including Total Station, GPS/GNSS, Auto Level, Digital Level, and other relevant survey instruments. Ensure surveying equipment is properly calibrated and maintained, with valid calibration certificates. Review construction drawings, survey data, coordinates, and levels to identify discrepancies before setting-out activities. Coordinate with the Resident Engineer, Site Engineers, Inspectors, and Contractor's survey team to ensure accurate execution of construction works. Monitor contractors' surveying activities and verify setting-out information prior to commencement of critical construction activities. Prepare survey reports, level records, coordinate schedules, cross-sections, and measurement data for review and approval. Maintain accurate records of survey control points, benchmarks, field measurements, and completed survey activities. Identify discrepancies between site conditions and approved drawings and report them to the relevant discipline engineers. Support quantity verification and measurement of completed works through accurate site surveys. Ensure all surveying activities comply with project specifications, approved survey procedures, and relevant RTA standards. Assist in road level verification, utility alignment checks, and coordination of existing underground services. Ensure accurate preparation and submission of as-built drawings and survey documentation for project completion and final handover. &#xa0; Diploma or Bachelor's Degree in Surveying Engineering, Geomatics, Civil Engineering, or a related discipline. Minimum 7 years of experience in land surveying for infrastructure, roads, utilities, sewerage, drainage, water, or civil construction projects. Proficient in the use of modern surveying equipment, including Total Stations, GPS/GNSS systems, Digital Levels, and Data Collectors . Strong knowledge of survey principles, coordinate systems, geodetic control, and construction surveying techniques. Experience in establishing and maintaining survey control points, benchmarks, and horizontal and vertical control networks. Ability to perform topographic surveys, boundary surveys, route surveys, setting-out surveys, and as-built surveys. Experience verifying alignments, elevations, pro …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163387709-land-surveyor",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "structural",
-        "construction",
-        "pipeline",
-        "electrical",
-        "autocad",
-        "qa/qc",
-        "hse",
-        "commissioning"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:26:19.929Z",
-      "first_seen": "2026-11-11T09:00:16.739903+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
       "id": "workday_5839da55de1cac",
       "title": "Service Analyst (UAE Nationals Only) - DUBAI",
       "company": "Citi",
@@ -7085,7 +6951,7 @@
       },
       "posted": null,
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_6ba7f3da54173d",
@@ -7132,7 +6998,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:29:09.325Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_2b0c08d55b1610",
@@ -7154,7 +7020,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:31:30.654Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_960ec18868c2eb",
@@ -7176,7 +7042,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:17:07.859Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_0fe98b1b571ee4",
@@ -7198,7 +7064,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -7220,7 +7086,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:24:45.637Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_3c4097a5edd510",
@@ -7244,7 +7110,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T13:40:22.731Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_6378567f2ad911",
@@ -7288,7 +7154,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -7334,7 +7200,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_95ee2c1794aad3",
@@ -7356,7 +7222,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:26.937Z",
       "first_seen": "2026-11-07T08:29:46.769209+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_12c4a7414a9b60",
@@ -7365,7 +7231,7 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200&#43; countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. Title and Summary Director, East Arabia Division Lead – Security Solutions Director, East Arabia Division Lead – Security Solutions Title and Summary Mastercard’s Security Solutions Organization (SSO) in Eastern Europe, Middle East & Africa (EEMEA) protects and grows the payments ecosystem through world-class fraud, cyber, identity, disputes and compliance solutions. It is part of the Mastercard Services organization. Working closely with its key stakeholders, the Division Lead is accountable for the Security Solutions divisional P&L, leading across every lever and cross functional team that generates revenue. As the key common person across the cross functional teams, the Division Lead oversees the market and client specific initiatives to help optimize existing revenue, converting whitespace, and tailoring our solutions to local realities. The Division Lead reports into the EEMEA Security Solutions product organisation and is a member of the SSO leadership team. In parallel, they act as the Division President’s single point of accountability for everything Security Solutions — performance, plan, escalations, client commitments and investment asks — and are expected to operate as a de facto member of the division leadership team. Role • Own the divisional Security Solutions P&L and strategy: revenue plan, budget landing and multi-year growth targets across network and sellable revenue • Serve as the single accountable SSO owner for the division, building trusted relationships with division leadership, product, sales, and synergy teams • With key stakeholders, build and execute the divisional plan, including translating regional product strategy into market-specific execution, and accelerate time-to-revenue • Feed structured market intelligence back into the regional product and commercialization teams to shape roadmap, pricing and go-to-market • Represent SSO externally in vendor relationships and different buying centers. Act as voice of customer for the division • Represent the division in regional business reviews, QBRs and budget cycles with a clear, data-backed narrative All About You • Proven P&L or commercial ownership at scale, ideally in payments, security or enterprise technology • Credibility with senior client stakeholders and internal sales leadership, and able to lead cross-functional teams without direct reporting lines • Strong commercial and analytical judgement — pricing, revenue drivers, penetration and forecasting • Deep market knowledge of the relevant division, including regulatory and competitive dynamics • Comfort operating in matrixed, fast-moving environments with a bias to execution Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Director--East-Arabia-Division-Lead---Security-Solutions_R-294321",
       "source": "Workday:Mastercard",
       "company_type": "employer",
@@ -7376,9 +7242,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": null,
+      "posted": "2026-12-11",
       "first_seen": "2026-11-06T09:01:35.772476+00:00",
-      "last_seen": "2026-12-17T08:09:50.224020+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "greenhouse_24fa326ce9af76",
@@ -7422,40 +7288,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T11:52:12.244Z",
       "first_seen": "2026-11-05T09:09:40.360829+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
-    },
-    {
-      "id": "smartrecruiters_78aa6bc5d9da5b",
-      "title": "Structural Inspector",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "​​​​​​​Structural Inspector is responsible for inspecting and monitoring structural construction activities to ensure compliance with approved drawings, project specifications, quality standards, and applicable authority requirements. The role involves conducting site inspections of reinforced concrete, structural steel, foundations, and associated structural works; verifying construction methods and workmanship; witnessing testing activities; and ensuring that all structural elements are constructed in accordance with approved designs and engineering standards. The Structural Inspector works closely with the Resident Engineer, Structural Engineer, contractors, and QA/QC teams to maintain the integrity, safety, and quality of project structures. Conduct daily site inspections of structural construction activities to ensure compliance with approved drawings, project specifications, method statements, and relevant authority standards. Inspect structural works, including bridges, culverts, retaining walls, underpasses, foundations, reinforced concrete structures, and associated infrastructure elements. Inspect reinforcement steel installation, including bar diameter, spacing, lap lengths, anchorage, cover, and fixing arrangements prior to concrete casting. Inspect formwork and scaffolding to ensure proper alignment, dimensions, stability, and compliance with approved drawings. Monitor concrete pouring, placing, compaction, vibration, and curing activities to ensure compliance with approved procedures. Verify structural dimensions, levels, elevations, and alignment against approved shop drawings and design requirements. Inspect installation of embedded items, anchor bolts, waterstops, construction joints, and other structural accessories. Monitor structural steel installation, including fabrication, erection, welding, bolting, and protective coating activities. Inspect waterproofing applications and protection systems for foundations, retaining walls, culverts, and other underground structures. Witness concrete sampling, slump tests, temperature checks, cube sampling, and other required material testing activities. Ensure all structural materials used on site are approved and comply with project specifications and material submittals. Review inspection requests and coordinate with the QA/QC Engineer and Structural Engineer for necessary inspections and approvals. Ensure structural construction activities are carried out in accordance with approved method statements, Inspection and Test Plans (ITPs), and quality procedures. Identify defective workmanship, construction deviations, and non-conforming works and report them to the Structural Engineer. Monitor contractors' compliance with HSE requirements, particularly during formwork, scaffolding, lifting, and concrete operations. Coordinate with civil, mechanical, electrical, and other discipline inspectors to resolve construction interface issues. Maintain daily inspection records, site diaries, photographs, and progress reports. Follow up on NCRs, site observations, and corrective actions to ensure timely closure. Verify completed structural works, testing records, and as-built documentation prior to final inspection and handover. Bachelor's Degree or Diploma in Civil Engineering, Structural Engineering, or a related discipline. Minimum 7 years of experience in inspection and supervision of structural construction works on infrastructure, buildings, industrial, utility, or civil engineering projects. Strong knowledge of reinforced concrete, structural steel, foundations, retaining walls, culverts, chambers, pumping stations, and other structural components. Experience inspecting excavation, piling, shoring, foundations, formwork, reinforcement works, concrete placement, curing, and structural steel erection. Ability to review and inspect reinforcement detailing, embedded items, anchor bolts, inserts, construction joints, and concrete finishing works. Familiarity with structural draw …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000163387755-structural-inspector",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "qa/qc",
-        "electrical",
-        "civil",
-        "structural",
-        "scaffolding",
-        "welding",
-        "fabrication",
-        "construction",
-        "hse",
-        "quality control"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-24T06:28:30.765Z",
-      "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_09caa5cfd71715",
@@ -7477,7 +7310,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:36:48.523Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_f8810c21cf0591",
@@ -7499,7 +7332,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T14:48:52.536Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_84a04a7c8bc199",
@@ -7521,7 +7354,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:10.068Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_0bc12509e51b43",
@@ -7543,7 +7376,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:36:49.925Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_1db0f752adfb9f",
@@ -7565,7 +7398,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:35:21.588Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_1398f568e8321d",
@@ -7592,7 +7425,7 @@
       },
       "posted": "2026-03-13",
       "first_seen": "2026-11-03T09:10:14.286766+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_640f75067c0ea4",
@@ -7665,7 +7498,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:42:58.977Z",
       "first_seen": "2026-11-01T08:53:52.695571+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_5de7927110e78d",
@@ -7687,7 +7520,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_dbf9fc6277f610",
@@ -7711,7 +7544,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -7733,7 +7566,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_b6e9888780d049",
@@ -7804,7 +7637,7 @@
       },
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_fde0bf49e9a6e4",
@@ -7826,7 +7659,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -7848,7 +7681,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -7870,7 +7703,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -7892,7 +7725,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -7914,7 +7747,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_444807c659c9b8",
@@ -7938,7 +7771,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:20.827Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_7a51bc6352a766",
@@ -7960,7 +7793,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:43.378Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_6d8705d8a2768a",
@@ -7982,7 +7815,7 @@
       "nationals_only": null,
       "posted": "2026-11-25T06:53:28.319Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_079f018ee93405",
@@ -8004,7 +7837,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_6a3db137ed1e29",
@@ -8077,7 +7910,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_6cd3522abba369",
@@ -8123,7 +7956,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -8145,7 +7978,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -8154,23 +7987,25 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200&#43; countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. Title and Summary Global Markets Summer Internship 2027 - Product Management intern & Sales Analyst Intern - Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program? Mastercard's internship program offers more than hands-on work. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. Global Markets This Internship is part of the Global Markets business unit and serves as a core pipeline into the Graduate Programme the following year, which features two curated rotations across specialised career tracks. Internship roles are therefore aligned with these tracks, offering early exposure to the skills and experiences that will be further developed during the graduate journey. Please specify if you have a preferred function as part of your application or if you are open to all. This information will be leveraged to best match applicants to the most suitable role. Career Track 1. Sales and Business Development As part of our Sales and Business Development track, you can expect to focus on strategic sales planning and consultative and solution selling. These teams provide: Product expertise and help leverage Mastercard integrated solutions to drive sales and revenue goals Is responsible for setting sales strategies as it relates to products that are aligned with geographical strategy and help identify and close sales leads Market intelligence to product developers and managers to support design, development and implementation efforts Career Track 2. Product Management and Solutions As part of our Product Management and Solutions track, you can expect to focus on user experience, product performance and ongoing management, customer needs and insights and architecting solutions. These teams provide: The overall coordination, status reporting, financials, schedules and stability of project-oriented work efforts, ensuring that project goals and objectives are met within agreed time, scope and resource requirements Detailed project plans and manages all implementation processes within budget constraints What you’ll do As an intern, you'll benefit from: Mentorship and coaching from experienced professionals and leaders Networking opportunities with fellow interns, employees, and senior leaders Professional development experiences focused on career growth and skill-building Exposure to innovative technologies and global business challenges Volunteer, community engagement, and team-building activities What we’re looking for: Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between December 2027 to July 2028. Available to work full-time for 10- 12 weeks starting on June 2027 Passion: Actively seeks responsibility and takes pride in delivering the highest quality results and recommendations to our clients. Proven record of leadership in a work setting and/or through extracurricular activities. Rapid Growth: Eagerness to learn quickly, both through Mastercard's structured training curriculum and organic development opportunities. Communication: Ability to communicate complex ideas effectively. Excellent written and verbal communication skills. Corporate Security Responsibility All activities involving …",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Global-Markets-Summer-Internship-2027---Product-Management-intern---Sales-Analyst-Intern---Dubai--UAE--UAE-Nationals-Preferred-_R-287598-2",
       "source": "Workday:Mastercard",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [],
+      "skills": [
+        "pipeline"
+      ],
       "seniority": "Junior",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "preferred"
       },
-      "posted": null,
+      "posted": "2026-12-11",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-17T08:09:50.224020+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_20cbe2d22e0580",
@@ -8179,7 +8014,7 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "About Mastercard Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200&#43; countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. Title and Summary Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program? Mastercard's internship program offers more than hands-on work. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. It provides an opportunity to build skills, expand your network, and make a meaningful impact while working on projects that support business priorities. Product Management As a Product Management Intern, you will be assigned to a business unit where you will learn, develop new skills, and gain valuable on the job experience. You will have the chance to gain an understanding of how Mastercard develops business cases for new product opportunities, develops scalable customer-centric products, and sees those projects through to go-to-market. We are looking for passionate and talented interns who share our vision for developing scalable customer-centric products with agility and excellence. What you’ll do As an intern, you'll benefit from: Mentorship and coaching from experienced professionals and leaders Networking opportunities with fellow interns, employees, and senior leaders Professional development experiences focused on career growth and skill-building Exposure to innovative technologies and global business challenges Volunteer, community engagement, and team-building activities What we’re looking for: Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between Dec 2027 to July 2028. Available to work full-time for 10-12 weeks starting June 2027 Strong verbal and written communication skills Flexible, adaptive and a strong collaborator Well planned, organized and structured to manage time and work effectively Corporate Security Responsibility All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: Abide by Mastercard’s security policies and practices; Ensure the confidentiality and integrity of the information being accessed; Report any suspected information security violation or breach, and Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Product-Management-Intern--Summer-2027---Dubai--UAE--UAE-Nationals-Preferred-_R-287599-1",
       "source": "Workday:Mastercard",
       "company_type": "employer",
@@ -8193,9 +8028,9 @@
         "country": "United Arab Emirates",
         "level": "preferred"
       },
-      "posted": null,
+      "posted": "2026-12-11",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-17T08:09:50.224020+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_d55b75155ff3f9",
@@ -8204,23 +8039,20 @@
       "location": "Dubai, United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "Sells the company’s products, systems and/or services via telephone or electronic means to customers in assigned territory, industry, or accounts. Must close the sale on products, systems and/or services. May generate prospective customers through cold calling and may qualify and follow up with sales leads. Sales can be made through multi-channel, inbound and/or outbound sales activities. Focuses on acquiring new customers and retaining and growing an existing installed base of customers. Minimal business travel or work outside office required. Requires application of in-depth technical knowledge of products, systems and services (may include contract documentation). May be responsible for large, diverse, complex territories and/or products. This role is not overlay to the field sales force, and these incumbents carry their own quota that is distinct from the field sales force. Keeps up-to-date knowledge of the industry, as well as the competitive posture of the company, and prepares activity and forecast reports as requested. Has thorough knowledge of company products, systems and services. May direct customers to website or other company resources for information. May act as sole sales representative for assigned territory, industry, accounts, and/or products. May establish and maintain relationships with channel partners. Represents the company to the customer and the customer to the company in all sales-oriented activities. If selling maintenance/service/license contracts, match to the Inside Sales/Telemarketing - Contract Renewal set of jobs. This is an individual contributor role. Job Description What you get from this role: Our Inside Sales teams partner with Field Sales to bring Splunk solutions to the most transformative companies in the world. A career at Splunk means challenging yourself and your customers to reach higher - and to have fun doing it. We are seeking a dynamic, early career professional to join our fast-growing team. There is a defined growth path for successful Inside Sales Representatives to be promoted throughout the sales organisation and other similar roles and marketing functions. What your day-to-day responsibilities look like: In this role, you will showcase the ability to focus on an organisation’s initiatives, challenges, pain points and partner with Splunk Field Sales to bring value to those organisations through our sales process. You will: Create pipeline for your territory using demand generation and prospecting tools Find new opportunities and quickly develop rapport with new clients- Partners Explore & identify new opportunities in new accounts and/or buying centers Work closely with Splunk Partners to generate opportunities on shared prospect / customer account Own the full sales cycle on qualifying opportunities — discovery, presentation, negotiation, and close Research and present business intelligence about customers and prospects Generate business opportunities through professional networking and cold calling Travel occasionally for training and/or meetings In order to be successful in this role, we are looking for someone who has: What you get from this role: Our Inside Sales teams partner with Field Sales to bring Splunk solutions to the most transformative companies in the world. A career at Splunk means challenging yourself and your customers to reach higher - and to have fun doing it. We are seeking a dynamic, early career professional to join our fast-growing team. There is a defined growth path for successful Inside Sales Representatives to be promoted throughout the sales organisation and other similar roles and marketing functions. What your day-to-day responsibilities look like: In this role, you will showcase the ability to focus on an organisation’s initiatives, challenges, pain points and partner with Splunk Field Sales to bring value to those organisations through our sales process. You will: Create pipeline for your territory using demand generation and prospecting t …",
+      "description": "",
       "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Dubai-United-Arab-Emirates/Virtual-Sales-Account-Executive_2026205-1",
       "source": "Workday:Cisco",
       "company_type": "employer",
       "industry": "Technology / Software",
       "salary": null,
       "contact": null,
-      "skills": [
-        "pipeline",
-        "contracts"
-      ],
+      "skills": [],
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-10-05",
+      "posted": null,
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-09T14:26:13.604380+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "adecco_203ad7940f91e8",
@@ -8242,7 +8074,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:25:09.873Z",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_b56af1b01b5bd3",
@@ -8314,7 +8146,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:00.66Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -8336,7 +8168,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_ce001c9350e305",
@@ -8358,7 +8190,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -8380,7 +8212,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -8427,7 +8259,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -8526,7 +8358,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_0d5d75bf1a6c92",
@@ -8573,7 +8405,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_ba1a315062178c",
@@ -8626,7 +8458,7 @@
       },
       "posted": null,
       "first_seen": "2026-09-09T07:11:30.035851+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_462bd958a27613",
@@ -8648,7 +8480,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -8670,7 +8502,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-29T08:45:00.667472+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_83df1a560ba2d1",
@@ -8692,7 +8524,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -8714,7 +8546,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -8736,7 +8568,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_766dbed08a52d4",
@@ -8758,7 +8590,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -8780,7 +8612,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -8802,7 +8634,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -8824,7 +8656,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -8846,7 +8678,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -8868,7 +8700,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "lever_af277b157a8110",
@@ -8890,7 +8722,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -8914,7 +8746,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -8936,7 +8768,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_a2a575b9312b53",
@@ -8958,7 +8790,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -8982,7 +8814,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -9029,28 +8861,6 @@
       "last_seen": "2026-12-10T16:31:37.440836+00:00"
     },
     {
-      "id": "nadia global_189e58db4441f1",
-      "title": "Retail Operations & Logistics Executive",
-      "company": "NADIA Global (agency)",
-      "location": "Dubai, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Listed via NADIA Global recruitment agency. Full JD & apply via the link.",
-      "url": "https://www.nadia-me.com/job/apply/607",
-      "source": "NADIA Global",
-      "company_type": "agency",
-      "industry": "Other",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": null,
-      "first_seen": "2026-07-30T05:12:41.407004+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
       "id": "workday_90277ec37be5c1",
       "title": "Controls Execution Manager (UAE Nationals only) - DUBAI",
       "company": "Citi",
@@ -9078,50 +8888,6 @@
       "last_seen": "2026-12-13T15:41:31.362550+00:00"
     },
     {
-      "id": "nadia global_77248eb9cffdd1",
-      "title": "Business Development Manager",
-      "company": "NADIA Global (agency)",
-      "location": "Sharjah, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Sharjah",
-      "description": "Listed via NADIA Global recruitment agency. Full JD & apply via the link.",
-      "url": "https://www.nadia-me.com/job/apply/586",
-      "source": "NADIA Global",
-      "company_type": "agency",
-      "industry": "Other",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": null,
-      "first_seen": "2026-07-28T05:18:32.378387+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
-      "id": "nadia global_9d28c5dd099a08",
-      "title": "E-Commerce Assistant",
-      "company": "NADIA Global (agency)",
-      "location": "Dubai, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Listed via NADIA Global recruitment agency. Full JD & apply via the link.",
-      "url": "https://www.nadia-me.com/job/apply/594",
-      "source": "NADIA Global",
-      "company_type": "agency",
-      "industry": "Other",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": null,
-      "first_seen": "2026-07-22T05:23:22.740680+00:00",
-      "last_seen": "2026-11-28T09:55:55.515947+00:00"
-    },
-    {
       "id": "workday_bbd8f955fa8617",
       "title": "KYC Operations Analyst (UAE Nationals Only) - DUBAI",
       "company": "Citi",
@@ -9144,7 +8910,7 @@
       },
       "posted": null,
       "first_seen": "2026-07-17T05:17:37.069139+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_03a6e5f8299469",
@@ -9172,7 +8938,7 @@
       },
       "posted": "2026-03-10",
       "first_seen": "2026-06-30T06:16:28.416198+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_8900de8dfaf0da",
@@ -9199,7 +8965,7 @@
       },
       "posted": "2026-12-07",
       "first_seen": "2026-06-04T06:46:48.564591+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_0ac40216fc0c64",
@@ -9224,7 +8990,7 @@
       "nationals_only": null,
       "posted": "2026-10-15",
       "first_seen": "2026-06-01T07:25:53.508134+00:00",
-      "last_seen": "2026-12-18T07:52:13.837752+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "jooble_c599368f77c64b",
@@ -9246,7 +9012,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-19T07:34:05.711332+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_974901cd5b0a51",
@@ -9273,7 +9039,7 @@
       },
       "posted": "2026-03-03",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_a81ffc2a760d08",
@@ -9298,7 +9064,7 @@
       },
       "posted": "2026-11-03",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_533e141f6ae318",
@@ -9322,7 +9088,7 @@
       "nationals_only": null,
       "posted": "2026-03-31",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_5c87f40917af87",
@@ -9349,7 +9115,7 @@
       },
       "posted": "2025-01-16",
       "first_seen": "2026-05-31T20:44:17.034244+00:00",
-      "last_seen": "2026-12-13T15:41:31.362550+00:00"
+      "last_seen": "2026-12-20T07:44:09.997741+00:00"
     },
     {
       "id": "workday_540531d44b0712",
