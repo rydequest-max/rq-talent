@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T08:43:00.531835+00:00",
-  "count": 339,
-  "shutdown_count": 53,
+  "generated_at": "2026-12-26T08:18:28.442291+00:00",
+  "count": 341,
+  "shutdown_count": 54,
   "by_country": {
-    "United Arab Emirates": 339
+    "United Arab Emirates": 341
   },
   "by_industry": {
-    "Construction / Infrastructure": 168,
+    "Construction / Infrastructure": 169,
     "Financial Services / Fintech": 47,
     "Other": 27,
     "Other service activities": 17,
@@ -17,8 +17,8 @@
     "Financial and insurance activities": 6,
     "Construction": 5,
     "Hospitality / Tourism": 5,
+    "Public administration and defence; compulsory social security": 4,
     "Transportation and storage": 3,
-    "Public administration and defence; compulsory social security": 3,
     "Healthcare / Pharma": 2,
     "Education": 1,
     "Wholesale and retail trade; repair of motor vehicles and motorcycles": 1,
@@ -28,7 +28,7 @@
   "sources": [
     "Jooble (6)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (3)",
+    "Workday (2)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -37,6 +37,55 @@
     "RSS (0)"
   ],
   "jobs": [
+    {
+      "id": "smartrecruiters_54e881e30c6751",
+      "title": "Inspector - Civil (Roads / Infrastructure)",
+      "company": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "Job Description Job Summary AECOM is seeking an experienced Civil Inspector for a major Roads and Infrastructure project located in Dubai. The role involves both inspection and the supervision of roads and infrastructure works of the project. To ensure that the activities are being executed in accordance with the project specification. Job Duties Be familiar with the project’s contract documents, detailed drawings, specifications, and health and safety measures together with any associated updates. Ensure the contractor/s compliance with the standards and specifications of the contract documents. Maintain records of the contractor human and equipment daily resources. Undertake all site supervision and inspections when required or instructed by the Resident Engineer (RE) or the Assistant Resident Engineer (ARE). Liaise and daily follow up with the contractor. This is to ensure the contractor is managing its resources, health and safety, and equipment needs on the site. Prepare daily report to the RE or ARE. This includes works orders, materials delivery, and daily inspections program. Follow up and implement any site instructions made by the RE and ARE. Apply and implement all quality controls and quality procedures of the site.&#xa0; Prepare any site measurements and surveying checks needed by the RE or ARE for pipes alignments and levels. Co-ordinate and co-operate with client project manager during their site inspections in the presence of the RE or ARE. &#xa0;Monitor contractor QA/QC activities and maintain relevant records. Assist the ARE and RE in the preparation of any correspondences in compliance with the contract documents and site requirements. Where site problems are found, work with the RE or ARE to resolve them promptly. Monitor the start-up, commissioning and handover of the site works. Including maintaining records of the project milestones. Maintain records of materials tests performed and executed works. Audit inspections for conformity to contract documents and contractor submitted plans. &#xa0; Qualification Bachelor’s Degree or Diploma in Civil Engineering RTA Approval is preferred &#xa0; Experience Minimum 5 years of experience within similar projects, with minimum 3 years in UAE. UAE experience is preferred Relevant experience in comparable infrastructure & roads projects&#xa0; &#xa0;",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000168972369-inspector-civil-roads-infrastructure-",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "qa/qc",
+        "quality control",
+        "civil",
+        "commissioning"
+      ],
+      "seniority": "Mid",
+      "shutdown": true,
+      "nationals_only": null,
+      "posted": "2026-12-25T09:33:06.819Z",
+      "first_seen": "2026-12-26T08:18:28.442291+00:00",
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
+    },
+    {
+      "id": "adecco_3682cb4a318aef",
+      "title": "Manufacturing Engineer",
+      "company": "Adecco Middle East (agency)",
+      "location": "Al Ain",
+      "country": "United Arab Emirates",
+      "city": "Al Ain",
+      "description": "Manufacturing Engineer. Engineering and Manufacturing Full time Temporary. Location: Al Ain. Listed via Adecco Middle East recruitment agency — full JD & apply via the link.",
+      "url": "https://foeurope.my.salesforce-sites.com/jobboard/JobRegister?JobId=a1hSa000004AsCvIAK",
+      "source": "Adecco",
+      "company_type": "agency",
+      "industry": "Public administration and defence; compulsory social security",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-09-30T23:02:10.933Z",
+      "first_seen": "2026-12-26T08:18:28.442291+00:00",
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
+    },
     {
       "id": "workday_e0331c6f9735dd",
       "title": "SRC Technician",
@@ -81,7 +130,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T07:47:01.409Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_36524ba5e62d93",
@@ -107,7 +156,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T07:27:16.960Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_efa0facfde0b51",
@@ -135,7 +184,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T09:16:17.943Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_4b0bca62dff1d4",
@@ -161,7 +210,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T09:10:19.288Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_8dc9ba40acf395",
@@ -178,21 +227,21 @@
       "salary": null,
       "contact": null,
       "skills": [
-        "qa/qc",
+        "quality control",
         "civil",
         "structural",
         "construction",
-        "commissioning",
         "hse",
         "autocad",
-        "quality control"
+        "qa/qc",
+        "commissioning"
       ],
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": null,
       "posted": "2026-12-16T06:44:15.722Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_1e5b3350d431d5",
@@ -214,7 +263,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_29c0a78b53b206",
@@ -236,7 +285,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_3bdd1ad2c7d193",
@@ -260,7 +309,7 @@
       "nationals_only": null,
       "posted": "2026-07-31T23:02:10.956Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_5fc5de6113c83a",
@@ -282,7 +331,7 @@
       "nationals_only": null,
       "posted": "2026-07-31T23:02:05.714Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_cd42138d9d3391",
@@ -304,7 +353,7 @@
       "nationals_only": null,
       "posted": "2026-08-31T23:01:44.736Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_2e7efbf6433a80",
@@ -326,7 +375,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T12:31:27.049Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_00b75a7f774150",
@@ -353,7 +402,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T06:47:05.546Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_2b3ecce89798ff",
@@ -382,7 +431,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T04:27:34.625Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_f713113c34e7ef",
@@ -411,7 +460,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T15:03:18.207Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_c8f354d6649278",
@@ -440,7 +489,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:13:03.236Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_57a70ca08d06bf",
@@ -462,7 +511,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:10:23.859Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_7ef94b57407e44",
@@ -486,7 +535,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T12:35:45.964Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_e4643e7edcd0d9",
@@ -511,7 +560,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T10:34:39.883Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_b97a98dc11cd04",
@@ -539,7 +588,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T08:59:58.182Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_45fc103758b378",
@@ -561,7 +610,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T09:42:14.006Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_746d159ca4e2d5",
@@ -583,7 +632,7 @@
       "nationals_only": null,
       "posted": "2026-11-07T12:15:22.509Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_290d1c1a1bbd4c",
@@ -605,7 +654,7 @@
       "nationals_only": null,
       "posted": "2026-11-07T13:58:45.081Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_cdcac418c4e989",
@@ -627,7 +676,7 @@
       "nationals_only": null,
       "posted": "2026-11-18T11:32:39.953Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_f51cddf0515e1c",
@@ -649,7 +698,7 @@
       "nationals_only": null,
       "posted": "2026-04-10T06:56:03Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_982a8842a72800",
@@ -671,7 +720,7 @@
       "nationals_only": null,
       "posted": "2026-06-24T23:00:18Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_97a89e1119e194",
@@ -706,7 +755,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T19:20:46.720Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_2de1fe9c3cac88",
@@ -757,7 +806,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T12:45:26.052Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_7634b845f16c39",
@@ -785,7 +834,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T12:10:24.722Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_42139b72249788",
@@ -814,7 +863,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T10:50:31.593Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_efb26ba3552f5d",
@@ -836,7 +885,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T10:03:15.16Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_617e1f181d5d21",
@@ -880,7 +929,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T05:46:54.760Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_2b7114c785ca26",
@@ -909,7 +958,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T05:33:26.777Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_09a1e49fe5ac2d",
@@ -966,7 +1015,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T11:44:09.359Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_0e1c8d4a7d57d3",
@@ -992,7 +1041,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T10:46:52.116Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_7f4b733d73ff7c",
@@ -1017,7 +1066,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T10:51:54.495Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_6ddcd4f0959788",
@@ -1073,7 +1122,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T09:40:49.692Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_4e1b9bf13f7748",
@@ -1097,7 +1146,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T11:25:53.872Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_92585f1831437d",
@@ -1205,7 +1254,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T07:25:29.577Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_87559fb7790774",
@@ -1254,7 +1303,7 @@
       "nationals_only": null,
       "posted": "2026-06-01T10:47:24Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_3c23827714f983",
@@ -1276,7 +1325,7 @@
       "nationals_only": null,
       "posted": "2026-06-02T11:13:12Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_5479644fa94fb2",
@@ -1298,7 +1347,7 @@
       "nationals_only": null,
       "posted": "2026-06-24T05:36:14Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_575b7c8af38ab5",
@@ -1320,7 +1369,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_1d438e0e3bff61",
@@ -1342,7 +1391,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_98a9fdac5ee883",
@@ -1366,7 +1415,7 @@
       "nationals_only": null,
       "posted": "2026-07-12T23:01:08.543Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_b4ec8c6b5daf18",
@@ -1390,7 +1439,7 @@
       "nationals_only": null,
       "posted": "2026-08-31T23:00:39.466Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_527223a744e9c4",
@@ -1412,7 +1461,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T05:53:48.487Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_40cc2e4c737b5e",
@@ -1500,10 +1549,9 @@
       "salary": null,
       "contact": null,
       "skills": [
-        "pipeline",
-        "construction",
         "qa/qc",
         "civil",
+        "construction",
         "autocad"
       ],
       "seniority": "Mid",
@@ -1511,7 +1559,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T13:14:26.980Z",
       "first_seen": "2026-12-20T07:44:09.997741+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_22d85ffd54f0e1",
@@ -1536,7 +1584,7 @@
       "nationals_only": null,
       "posted": "2026-04-07T07:45:21Z",
       "first_seen": "2026-12-20T07:44:09.997741+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "jooble_fe811c1540d00a",
@@ -1556,9 +1604,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-12-25T00:00:00.0000000",
+      "posted": "2026-12-26T00:00:00.0000000",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_539effd7b99c1f",
@@ -1665,7 +1713,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:22:35.021Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_340e1f9eca5f31",
@@ -1687,7 +1735,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T07:00:40.986Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_8146f85c499780",
@@ -1713,7 +1761,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T13:19:25.274Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_b46d17a4565e7d",
@@ -1735,7 +1783,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:15:44.851Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_bb7cc6b696c01c",
@@ -1833,7 +1881,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T13:02:17.296Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_45b1841423e424",
@@ -1855,7 +1903,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T11:14:37.510Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_5e865c8429e39f",
@@ -2068,7 +2116,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:06.31Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_b1075978cf5aba",
@@ -2090,7 +2138,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:00:56.259Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_885d8af6e8dcf6",
@@ -2193,7 +2241,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-14T16:59:25.573775+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_7f83b10a51bd85",
@@ -2519,7 +2567,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_73fb9c7b1c1b13",
@@ -2543,7 +2591,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T07:00:39.721Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_86d7760affee35",
@@ -3283,7 +3331,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:55:33.757Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_85ca1d5094c827",
@@ -3543,7 +3591,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:07:56.419Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_5f6670342b1a46",
@@ -3565,7 +3613,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_c987d1d46b6d5a",
@@ -3582,21 +3630,20 @@
       "salary": null,
       "contact": null,
       "skills": [
-        "quality control",
-        "civil",
-        "construction",
-        "autocad",
         "pipeline",
         "electrical",
+        "civil",
         "structural",
-        "telecommunications"
+        "telecommunications",
+        "construction",
+        "autocad"
       ],
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": null,
       "posted": "2026-12-24T10:40:08.754Z",
       "first_seen": "2026-12-08T12:55:49.563270+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_58ca3afe913dde",
@@ -4212,7 +4259,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T06:12:22.758Z",
       "first_seen": "2026-12-08T12:55:49.563270+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_57d340a079b89f",
@@ -4382,7 +4429,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T06:46:11.2030000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "jooble_bd96b954ef5a69",
@@ -4404,7 +4451,7 @@
       "nationals_only": null,
       "posted": "2026-11-16T05:15:12.3200000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_8cb5296e3c9d86",
@@ -4482,7 +4529,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T06:58:12.0770000",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_2bb8af409383a3",
@@ -5001,7 +5048,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T08:15:11.107Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "smartrecruiters_fce66960f0fe66",
@@ -5533,7 +5580,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -5555,7 +5602,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -5577,7 +5624,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_e39fd7f0fdddb2",
@@ -5621,7 +5668,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -5667,7 +5714,7 @@
       "nationals_only": null,
       "posted": "2026-11-29T08:35:01.167Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "jooble_9e13ad2f83ea9a",
@@ -5711,7 +5758,7 @@
       "nationals_only": null,
       "posted": "2026-10-04T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_dbb73395ada88b",
@@ -5755,7 +5802,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -5777,7 +5824,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -5799,7 +5846,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T10:58:04.731Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_9a8ab4170e3daf",
@@ -5821,7 +5868,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_7bfe5210a33a3c",
@@ -5853,7 +5900,7 @@
       "nationals_only": null,
       "posted": "2026-11-27",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_533c48d60e6a9a",
@@ -5877,7 +5924,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:28.456Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_bf17442a92d6e6",
@@ -5901,7 +5948,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:32:03.639Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_d736563f1a4757",
@@ -5923,7 +5970,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_71acc1ec9dbd8f",
@@ -6198,7 +6245,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:31:00.076Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -6463,7 +6510,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_a5413e557979a6",
@@ -6555,7 +6602,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_3c989a4217dea6",
@@ -6579,7 +6626,7 @@
       "nationals_only": null,
       "posted": "2026-12-07T05:44:38.395Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_5839da55de1cac",
@@ -6673,7 +6720,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:31:30.654Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_960ec18868c2eb",
@@ -6717,7 +6764,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -6785,7 +6832,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -6831,7 +6878,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_95ee2c1794aad3",
@@ -6853,7 +6900,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:26.937Z",
       "first_seen": "2026-11-07T08:29:46.769209+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_12c4a7414a9b60",
@@ -6985,7 +7032,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:37:10.068Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_0bc12509e51b43",
@@ -7007,7 +7054,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:36:49.925Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_1db0f752adfb9f",
@@ -7029,7 +7076,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:35:21.588Z",
       "first_seen": "2026-11-04T08:46:33.755420+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_1398f568e8321d",
@@ -7098,7 +7145,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_dbf9fc6277f610",
@@ -7122,7 +7169,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -7144,7 +7191,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "jooble_b6e9888780d049",
@@ -7237,7 +7284,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -7259,7 +7306,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -7281,7 +7328,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -7303,7 +7350,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -7325,7 +7372,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_444807c659c9b8",
@@ -7349,7 +7396,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:20.827Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_7a51bc6352a766",
@@ -7371,7 +7418,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:13:43.378Z",
       "first_seen": "2026-10-19T07:28:00.755851+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "adecco_6d8705d8a2768a",
@@ -7415,7 +7462,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_dd63261211fc58",
@@ -7439,7 +7486,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "greenhouse_49871af9dacca0",
@@ -7463,7 +7510,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -7485,7 +7532,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -7603,7 +7650,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:00.66Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -7625,7 +7672,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_ce001c9350e305",
@@ -7647,7 +7694,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -7669,7 +7716,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -7716,7 +7763,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -7815,7 +7862,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_3aa7ee86ff2047",
@@ -7837,7 +7884,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_b3525642bcc43a",
@@ -7884,7 +7931,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -7928,7 +7975,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -7950,7 +7997,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -7994,7 +8041,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -8016,7 +8063,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -8038,7 +8085,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -8060,7 +8107,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -8082,7 +8129,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -8104,7 +8151,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "lever_af277b157a8110",
@@ -8126,7 +8173,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -8150,7 +8197,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -8172,7 +8219,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_a2a575b9312b53",
@@ -8194,7 +8241,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -8218,7 +8265,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -8389,7 +8436,7 @@
       "nationals_only": null,
       "posted": "2026-10-15",
       "first_seen": "2026-06-01T07:25:53.508134+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "jooble_c599368f77c64b",
@@ -8411,7 +8458,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-26T08:18:28.442291+00:00"
     },
     {
       "id": "workday_974901cd5b0a51",
