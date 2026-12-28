@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T08:24:47.540242+00:00",
-  "count": 353,
-  "shutdown_count": 55,
+  "generated_at": "2026-12-28T09:28:57.425654+00:00",
+  "count": 350,
+  "shutdown_count": 54,
   "by_country": {
-    "United Arab Emirates": 353
+    "United Arab Emirates": 350
   },
   "by_industry": {
-    "Construction / Infrastructure": 171,
+    "Construction / Infrastructure": 168,
     "Financial Services / Fintech": 49,
     "Other": 27,
     "Other service activities": 19,
@@ -26,9 +26,9 @@
     "Accommodation and food service activities": 1
   },
   "sources": [
-    "Jooble (5)",
+    "Jooble (6)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (7)",
+    "Workday (3)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -37,6 +37,83 @@
     "RSS (0)"
   ],
   "jobs": [
+    {
+      "id": "smartrecruiters_9bed2a4d251441",
+      "title": "Electrical Design - Dry Utilities",
+      "company": "AECOM",
+      "location": "Abu Dhabi, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Abu Dhabi",
+      "description": "Job Summary We are seeking an experienced Electrical Infrastructure Design Engineer experienced in design consultancy, particularly in infrastructure and land development projects across the UAE and KSA. The candidate should have strong technical expertise in dry utilities design, electrical distribution networks, street lighting, and telecommunications infrastructure. Key Responsibilities Design and coordinate electrical infrastructure networks for land development projects, including primary substations, HV corridors, distribution substations, package unit substations, feeder pillars, service turrets, MV networks (up to 33kV), and LV networks. Develop dry utility infrastructure designs from concept master planning through detailed design stages. Undertake utility corridor space proofing, Right of Way (ROW) assessments, and utility coordination with wet utilities, roads, transportation, landscaping, and other infrastructure disciplines. Perform electrical network calculations, load assessments, cable sizing, voltage drop calculations, and prepare technical reports. Design telecommunications infrastructure networks, including duct routes, manholes, and coordination for GSM coverage requirements. Prepare street lighting designs for various road classifications and ROWs, including lighting calculations, Single Line Diagrams (SLDs), load schedules, and landscape lighting branch wiring. Develop electrical infrastructure designs using Civil 3D and ensure compliance with project specifications and authority requirements. Coordinate with multidisciplinary teams, clients, contractors, and relevant authorities to ensure timely and accurate project delivery. Explore digital design solutions, innovative technologies, and workflow improvements to enhance design efficiency and manage deliverables across multiple projects. Ensure all designs comply with applicable UAE and KSA authority standards, guidelines, and regulations. 4–5 years of relevant experience in electrical infrastructure design within an engineering design consultancy. Experience working on infrastructure and land development projects. Strong knowledge of UAE and KSA authority requirements, standards, and regulations. Proven experience in electrical network calculations, utility coordination, and detailed design development.",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169092399-electrical-design-dry-utilities-",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "electrical",
+        "civil",
+        "telecommunications"
+      ],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-28T09:24:48.481Z",
+      "first_seen": "2026-12-28T09:28:57.425654+00:00",
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+    },
+    {
+      "id": "smartrecruiters_2c42bb348380fe",
+      "title": "Safety Advisor - Construction Supervision",
+      "company": "AECOM",
+      "location": "Abu Dhabi, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Abu Dhabi",
+      "description": "We are seeking a detail-oriented and professional Safety Advisor to join our construction supervision team in Abu Dhabi, United Arab Emirates. In this role, you will be responsible for developing, implementing, and monitoring comprehensive safety programs across construction sites. You will work closely with project management teams to ensure all operations comply with UAE labor regulations, international safety standards, and company policies. The successful candidate will demonstrate strong analytical skills and the ability to make decisive safety interventions to protect our workforce and maintain operational excellence. Conduct thorough hazard identification and risk assessments on active construction sites to identify potential safety hazards and vulnerabilities Develop and implement site-specific safety plans, procedures, and protocols aligned with UAE construction regulations and international best practices Perform regular safety inspections and audits to ensure compliance with all applicable safety standards and regulatory requirements Investigate safety incidents, near-misses, and accidents; document findings and recommend corrective and preventive actions Provide safety training and orientation programs to construction workers, supervisors, and management personnel Maintain detailed safety records, incident reports, and compliance documentation in accordance with regulatory requirements Monitor and analyze safety metrics, trends, and performance indicators to identify areas for improvement Collaborate with project managers and site supervisors to address safety concerns and implement corrective measures promptly Conduct toolbox talks and safety briefings to reinforce safety awareness and best practices on site Ensure proper use and maintenance of personal protective equipment (PPE) and safety equipment across all work areas Liaise with regulatory authorities and external safety consultants as needed to maintain compliance Prepare comprehensive safety reports and recommendations for management review Minimum 7 years of professional experience in safety, health, and environment management within the construction industry In-depth knowledge of UAE labor laws, safety regulations, and construction industry standards Proven expertise in hazard identification, risk assessment, and mitigation strategy development Strong proficiency in incident investigation, root cause analysis, and corrective action implementation Demonstrated ability to develop and deliver effective safety training programs Proficiency with safety management software and digital tools for data analysis and reporting",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169046239-safety-advisor-construction-supervision",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "project management",
+        "construction",
+        "aws"
+      ],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-27T16:07:17.489Z",
+      "first_seen": "2026-12-28T09:28:57.425654+00:00",
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+    },
+    {
+      "id": "smartrecruiters_3586473e56095a",
+      "title": "Senior Engineer - Sustainability",
+      "company": "AECOM",
+      "location": "Abu Dhabi, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Abu Dhabi",
+      "description": "We are seeking a dedicated and knowledgeable Sustainability Engineer to join our team. The successful candidate will be responsible for coordinating with local authorities, contributing to ESG reporting, and developing sustainability plans. This role requires a strong understanding of Estidama and LEED requirements, as well as excellent communication and coordination skills. Key Responsibilities: Regularly meet with ADM and EAD Authorities to coordinate required actions according to local guidelines and ensure their implementation on site. Contribute to the company’s ESG reporting and develop plans to minimize GHG emissions and carbon footprint. Manage and prepare sustainability plans, including sustainability implementation strategies and procurement plans. Implement all Estidama/LEED design requirements during the construction stage through material submittals and shop drawings. Serve as the Environmental and Sustainability representative during weekly progress meetings with clients and authorities. Manage and prepare all Estidama/LEED construction audit reports for submission to authorities. Provide monthly/weekly reports to clients on all related Estidama/LEED compliances and trackers. Coordinate fully with all project traders, stakeholders, and subcontractors to ensure full compliance with the project’s contractual environmental and sustainability rating system. Bachelor’s degree in Environmental Engineering, Sustainability, or a related field. Proven experience in sustainability engineering, with a focus on Estidama and LEED requirements. Strong understanding of ESG reporting and sustainability planning. Excellent communication and coordination skills. Ability to work collaboratively with various stakeholders and authorities. Proficiency in sustainability software and tools. Preferred Skills: Certification in LEED AP, Estidama, or similar sustainability credentials. Experience in managing sustainability projects in the construction industry. Strong analytical and problem-solving skills.",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169040849-senior-engineer-sustainability",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "procurement",
+        "construction"
+      ],
+      "seniority": "Senior",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-27T09:15:29.203Z",
+      "first_seen": "2026-12-28T09:28:57.425654+00:00",
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+    },
     {
       "id": "workday_e8777b8cfc9813",
       "title": "Manager, Solution Engineering and Presales, Loyalty & Personalization",
@@ -108,7 +185,7 @@
       "nationals_only": null,
       "posted": "2026-12-26T16:48:13.311Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_80cebddf3bfee9",
@@ -140,7 +217,7 @@
       "nationals_only": null,
       "posted": "2026-12-26T16:15:45.080Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_8238d757fa28d9",
@@ -162,7 +239,7 @@
       "nationals_only": null,
       "posted": "2026-10-31T23:02:29.29Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_b297dc22e19160",
@@ -184,7 +261,7 @@
       "nationals_only": null,
       "posted": "2026-11-03T12:24:37.642Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_969f633d5ae473",
@@ -208,7 +285,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T07:32:16.827Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_7aed749de84dc1",
@@ -232,7 +309,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T08:38:58.326Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_bac92299e49689",
@@ -254,7 +331,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T09:11:28.861Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_b68339eb28aa0f",
@@ -276,7 +353,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T13:07:57.577Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_14783c772c1506",
@@ -298,7 +375,7 @@
       "nationals_only": null,
       "posted": "2026-11-05T09:19:44.574Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_a406f9de376db6",
@@ -322,7 +399,7 @@
       "nationals_only": null,
       "posted": "2026-11-06T23:00:25.003Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_54e881e30c6751",
@@ -349,7 +426,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T09:33:06.819Z",
       "first_seen": "2026-12-26T08:18:28.442291+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_3682cb4a318aef",
@@ -371,7 +448,7 @@
       "nationals_only": null,
       "posted": "2026-09-30T23:02:10.933Z",
       "first_seen": "2026-12-26T08:18:28.442291+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_e0331c6f9735dd",
@@ -393,7 +470,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-25T08:43:00.531835+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_26e2ffa3419e90",
@@ -417,7 +494,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T07:47:01.409Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_36524ba5e62d93",
@@ -443,7 +520,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T07:27:16.960Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_efa0facfde0b51",
@@ -471,7 +548,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T09:16:17.943Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_4b0bca62dff1d4",
@@ -497,7 +574,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T09:10:19.288Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_8dc9ba40acf395",
@@ -528,7 +605,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T06:44:15.722Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_1e5b3350d431d5",
@@ -550,7 +627,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_29c0a78b53b206",
@@ -572,7 +649,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_3bdd1ad2c7d193",
@@ -596,7 +673,7 @@
       "nationals_only": null,
       "posted": "2026-07-31T23:02:10.956Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_5fc5de6113c83a",
@@ -618,7 +695,7 @@
       "nationals_only": null,
       "posted": "2026-07-31T23:02:05.714Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_cd42138d9d3391",
@@ -640,7 +717,7 @@
       "nationals_only": null,
       "posted": "2026-08-31T23:01:44.736Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_2e7efbf6433a80",
@@ -662,7 +739,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T12:31:27.049Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_00b75a7f774150",
@@ -689,7 +766,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T06:47:05.546Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_2b3ecce89798ff",
@@ -718,7 +795,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T04:27:34.625Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_f713113c34e7ef",
@@ -747,7 +824,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T15:03:18.207Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_c8f354d6649278",
@@ -776,7 +853,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:13:03.236Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_57a70ca08d06bf",
@@ -798,7 +875,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:10:23.859Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_7ef94b57407e44",
@@ -822,7 +899,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T12:35:45.964Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_e4643e7edcd0d9",
@@ -847,7 +924,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T10:34:39.883Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_b97a98dc11cd04",
@@ -875,7 +952,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T08:59:58.182Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_45fc103758b378",
@@ -897,7 +974,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T09:42:14.006Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_746d159ca4e2d5",
@@ -919,7 +996,7 @@
       "nationals_only": null,
       "posted": "2026-11-07T12:15:22.509Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_290d1c1a1bbd4c",
@@ -941,7 +1018,7 @@
       "nationals_only": null,
       "posted": "2026-11-07T13:58:45.081Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_cdcac418c4e989",
@@ -963,7 +1040,7 @@
       "nationals_only": null,
       "posted": "2026-11-18T11:32:39.953Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_f51cddf0515e1c",
@@ -985,7 +1062,7 @@
       "nationals_only": null,
       "posted": "2026-04-10T06:56:03Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_982a8842a72800",
@@ -1007,7 +1084,7 @@
       "nationals_only": null,
       "posted": "2026-06-24T23:00:18Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_97a89e1119e194",
@@ -1042,7 +1119,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T19:20:46.720Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_2de1fe9c3cac88",
@@ -1093,7 +1170,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T12:45:26.052Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_7634b845f16c39",
@@ -1121,7 +1198,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T12:10:24.722Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_42139b72249788",
@@ -1172,7 +1249,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T10:03:15.16Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_617e1f181d5d21",
@@ -1216,7 +1293,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T05:46:54.760Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_2b7114c785ca26",
@@ -1302,7 +1379,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T11:44:09.359Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_0e1c8d4a7d57d3",
@@ -1328,7 +1405,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T10:46:52.116Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_7f4b733d73ff7c",
@@ -1353,7 +1430,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T10:51:54.495Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_6ddcd4f0959788",
@@ -1409,7 +1486,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T09:40:49.692Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_4e1b9bf13f7748",
@@ -1433,7 +1510,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T11:25:53.872Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_92585f1831437d",
@@ -1541,7 +1618,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T07:25:29.577Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_87559fb7790774",
@@ -1590,7 +1667,7 @@
       "nationals_only": null,
       "posted": "2026-06-01T10:47:24Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_3c23827714f983",
@@ -1612,7 +1689,7 @@
       "nationals_only": null,
       "posted": "2026-06-02T11:13:12Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_5479644fa94fb2",
@@ -1634,7 +1711,7 @@
       "nationals_only": null,
       "posted": "2026-06-24T05:36:14Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_575b7c8af38ab5",
@@ -1656,7 +1733,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_1d438e0e3bff61",
@@ -1678,7 +1755,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_98a9fdac5ee883",
@@ -1702,7 +1779,7 @@
       "nationals_only": null,
       "posted": "2026-07-12T23:01:08.543Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_b4ec8c6b5daf18",
@@ -1726,7 +1803,7 @@
       "nationals_only": null,
       "posted": "2026-08-31T23:00:39.466Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_527223a744e9c4",
@@ -1748,7 +1825,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T05:53:48.487Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_40cc2e4c737b5e",
@@ -1846,7 +1923,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T13:14:26.980Z",
       "first_seen": "2026-12-20T07:44:09.997741+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_22d85ffd54f0e1",
@@ -1871,7 +1948,7 @@
       "nationals_only": null,
       "posted": "2026-04-07T07:45:21Z",
       "first_seen": "2026-12-20T07:44:09.997741+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "jooble_fe811c1540d00a",
@@ -1891,9 +1968,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-12-27T00:00:00.0000000",
+      "posted": "2026-12-28T00:00:00.0000000",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_539effd7b99c1f",
@@ -2000,7 +2077,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:22:35.021Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_340e1f9eca5f31",
@@ -2022,7 +2099,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T07:00:40.986Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_8146f85c499780",
@@ -2048,7 +2125,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T13:19:25.274Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_b46d17a4565e7d",
@@ -2070,7 +2147,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:15:44.851Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_bb7cc6b696c01c",
@@ -2168,7 +2245,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T13:02:17.296Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_45b1841423e424",
@@ -2190,7 +2267,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T11:14:37.510Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_5e865c8429e39f",
@@ -2403,7 +2480,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:06.31Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_b1075978cf5aba",
@@ -2425,7 +2502,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:00:56.259Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_885d8af6e8dcf6",
@@ -2528,7 +2605,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-14T16:59:25.573775+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_7f83b10a51bd85",
@@ -2854,7 +2931,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_73fb9c7b1c1b13",
@@ -2878,7 +2955,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T07:00:39.721Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_86d7760affee35",
@@ -3618,7 +3695,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:55:33.757Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_85ca1d5094c827",
@@ -3878,7 +3955,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:07:56.419Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_5f6670342b1a46",
@@ -3900,7 +3977,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_c987d1d46b6d5a",
@@ -3930,7 +4007,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T10:40:08.754Z",
       "first_seen": "2026-12-08T12:55:49.563270+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_58ca3afe913dde",
@@ -4546,7 +4623,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T06:12:22.758Z",
       "first_seen": "2026-12-08T12:55:49.563270+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_57d340a079b89f",
@@ -4716,7 +4793,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T06:46:11.2030000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "jooble_bd96b954ef5a69",
@@ -4738,7 +4815,7 @@
       "nationals_only": null,
       "posted": "2026-11-16T05:15:12.3200000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_8cb5296e3c9d86",
@@ -4816,7 +4893,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T06:58:12.0770000",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "smartrecruiters_2bb8af409383a3",
@@ -4924,89 +5001,6 @@
       "last_seen": "2026-12-08T12:55:49.563270+00:00"
     },
     {
-      "id": "smartrecruiters_46c26918ab5371",
-      "title": "HSE Inspector (TBM Tunnels) – Rail Project",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "The HSE Inspector will form part of the Consultant / PMC supervision team on a large-scale rail infrastructure project that includes TBM tunnelling works. The role is responsible for monitoring the Contractor's health, safety and environmental performance on site, with a focus on tunnelling and underground works, and for ensuring that all activities are carried out in accordance with the approved HSE plans, project requirements and applicable regulations. Key Responsibilities Carry out daily HSE inspections of the Contractor's site activities, including TBM tunnels, launch and reception shafts, cross passages, segment yards, laydown areas and site welfare facilities. Monitor tunnelling-specific HSE controls, including tunnel ventilation, gas monitoring, emergency refuge chambers, self-rescuers, tunnel access control (tag-in / tag-out), fire prevention, lighting and communication systems. Monitor HSE controls for high-risk activities, including segment handling and lifting, work in confined spaces, work at height in shafts, hot works, electrical works, rail-bound and plant movements, and work near live roads and utilities. Review the Contractor's HSE submissions, including HSE plans, method statements, risk assessments, lifting plans, permits to work and emergency response plans, and provide comments in line with project requirements. Check that permits to work are in place and that their conditions are followed on site. Monitor the condition and certification of plant, lifting equipment, scaffolding and temporary works. Monitor environmental controls, including dust, noise and vibration, waste and spoil management, dewatering discharge, slurry handling and protection of the surrounding area. Observe and review the Contractor's emergency drills, including tunnel rescue and evacuation drills. Identify unsafe acts and conditions, raise HSE observations and non-conformances, and follow up on corrective actions through to close-out. Take part in incident investigations and support the review of root causes and corrective actions. Attend HSE meetings and toolbox talks, and check that the Contractor's HSE induction and training records are kept up to date. Maintain accurate daily HSE inspection reports, observation logs, photographs and records, and contribute to weekly and monthly HSE reporting. Coordinate with the Contractor, construction supervision team, and authorities on HSE matters. Key Qualifications and Experience Recognised HSE qualification, such as NEBOSH International General Certificate (IGC) or equivalent. Local authority HSE approval or registration in the UAE is an advantage. A minimum of 5 years of relevant HSE experience in construction, including prior experience on TBM tunnelling projects. Experience on large-scale rail or metro construction projects. Experience working with Consultants, PMCs or supervision teams is preferred. GCC / UAE project experience is an advantage. Diploma or Bachelor's degree in Occupational Health and Safety, Engineering, Environmental Science or a related discipline.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165215338-hse-inspector-tbm-tunnels-rail-project",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "scaffolding",
-        "construction",
-        "hse",
-        "nebosh",
-        "confined space"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T11:02:09.895Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-06T10:00:42.041208+00:00"
-    },
-    {
-      "id": "smartrecruiters_e0aa4afa5747a9",
-      "title": "Inspector - TBM Tunnels (Rail project)",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "The Inspector – TBM Tunnels will form part of the Consultant / PMC supervision team on a large-scale rail infrastructure project. The role is responsible for the day-to-day inspection of bored tunnel works carried out by the Contractor using Tunnel Boring Machines (TBMs), including segment production, ring build, grouting and associated works, and for ensuring that all works are built in accordance with the approved drawings, specifications, survey controls and project quality requirements. Key Responsibilities Inspect TBM launch and reception works, including launch and reception shafts or boxes, thrust frames, launch seals, soft eyes and ground treatment at break-in and break-out. Carry out daily inspections of TBM tunnelling operations and the segmental lining, including ring build, segment placement, bolting, gaskets and packers. Check tunnel alignment, ring build tolerances, ovality, step and lipping, and report deviations from the approved alignment. Inspect segments for defects such as cracks, chipping, spalling, damaged gaskets and leaks, and record and follow up repairs. Monitor annulus grouting, including grout mix, pressures and volumes, and secondary grouting where required. Review TBM operating records (such as face or earth pressure, thrust, torque, advance rate, grout volumes, excavated material and conditioning) and report deviations from approved parameters. Inspect segment production at the precast yard where required, including moulds, reinforcement cages, concrete, curing, demoulding, storage and transport to site. Inspect cross passages, sumps and other openings, including temporary supports, excavation, waterproofing and lining works. Inspect tunnel invert works, walkways, cable brackets, embedded items and other secondary works. Review instrumentation and monitoring data (such as ground settlement, building and utility monitoring, groundwater levels and tunnel convergence) and report any readings that approach trigger levels. Review and respond to the Contractor's Inspection Requests (IRs) and Material Inspection Requests (MIRs) in line with the approved Inspection and Test Plans (ITPs). Witness material sampling and testing (segment concrete, grout, gaskets and similar) and check that results meet specification requirements. Identify non-conforming work at an early stage, raise Site Observations and Non-Conformance Reports (NCRs), and follow up on corrective actions through to close-out. Maintain accurate daily inspection reports, ring build records, shift logs, photographs and inspection records. Record and verify site quantities to support interim payment and valuation processes. Coordinate with the Contractor, design team, survey team, utility authorities and other project disciplines to resolve site issues. Comply with and promote the project's health, safety and environmental requirements on site, with particular attention to working in tunnels and confined spaces. Key Qualifications and Experience A minimum of 5 years of relevant experience in site inspection or construction supervision of TBM tunnelling works, preferably on metro, rail or utility tunnel projects. A proven track record of working on large-scale rail construction projects. Experience working with Consultants, PMCs or supervision teams is preferred. GCC / UAE project experience is an advantage. Diploma or Bachelor's degree in Civil Engineering or a related discipline.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165214319-inspector-tbm-tunnels-rail-project-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "instrumentation",
-        "civil",
-        "construction",
-        "confined space"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T10:56:30.981Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-06T10:00:42.041208+00:00"
-    },
-    {
-      "id": "smartrecruiters_2489cf2a230fea",
-      "title": "Site Engineer - TBM Tunnels (Rail project)",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "The Site Engineer - Tunnels – PMC is responsible for supervising and inspecting underground construction and NATM and TBM tunnels works on behalf of the Client/PMC, ensuring compliance with design, quality, safety, and schedule requirements. The role includes monitoring contractor performance, inspecting works, reporting issues, coordinating with stakeholders, and maintaining project documentation. The Engineer will lead a team of Inspectors in the supervision of the works. &#xa0; Key Deliverables Leading tunnels inspectors Daily site progress reporting and photos and inputs into Weekly and Monthly progress reporting and presentations Work Inspection requests review and inspection reports Material inspection and approval tracking Quality and HSE observation reports Non-conformance reports and closure follow-up Snag list and de-snagging reports Handover and closeout inspection records Experience in Site Surveying for major civils works KPIs Timely completion of daily and weekly site reports and Weekly and Monthly progress reporting and presentations Percentage of inspections completed as planned Response time for site issues and contractor queries Accuracy and completeness of documentation Effectiveness in monitoring contractor compliance Contribution to maintaining project quality and schedule targets Successful management of inspector teams Requirements Demonstrated experience in his field, with not less than five (5) years’ experience. UAE Driving license. TBM Tunneling experience is required&#xa0; The Professional shall have a university degree in Civil or Structural Engineering",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165209224-site-engineer-tbm-tunnels-rail-project-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "structural",
-        "construction",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T10:33:11.018Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-06T10:00:42.041208+00:00"
-    },
-    {
       "id": "smartrecruiters_1a1e9c526fa661",
       "title": "Mechanical Inspector (Site)",
       "company": "AECOM",
@@ -5033,57 +5027,6 @@
       "posted": "2026-12-04T09:59:58.644Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
       "last_seen": "2026-12-08T12:55:49.563270+00:00"
-    },
-    {
-      "id": "smartrecruiters_2468c41c42cf2e",
-      "title": "Inspector - Bridges (Rail project)",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "The Inspector – Bridges will form part of the Consultant / PMC supervision team on a large-scale rail infrastructure project. The role is responsible for the day-to-day inspection of rail bridges, road-over-rail and rail-over-road bridges, underpasses and associated structures carried out by the Contractor, and for ensuring that all works are built in accordance with the approved drawings, specifications, survey controls and project quality requirements. Key Responsibilities Carry out daily site inspections of bridge works, including piling, pile caps, foundations, abutments, wing walls, piers, pier caps and approach slabs. Inspect superstructure works, including precast or cast-in-situ beams and girders, deck slabs, diaphragms, parapets and post-tensioning where applicable. Inspect the installation of bearings, expansion joints, drainage, deck waterproofing and surfacing. Witness and record post-tensioning, stressing and grouting operations, and check results against approved stressing records. Inspect the casting, storage, handling, transport and lifting of precast elements, and check lifting operations against approved lifting plans. Inspect formwork, falsework, reinforcement, embedded items and preparation works before concrete pours, and witness concrete placement, compaction and curing. Monitor temporary works, falsework and traffic diversions against approved method statements and temporary works designs. Inspect approach embankments, transition zones, slope protection, scour protection and backfilling behind abutments. Check line, level, alignment, camber and dimensions of works against approved drawings and survey control, and verify the Contractor's setting-out where required. Review and respond to the Contractor's Inspection Requests (IRs) and Material Inspection Requests (MIRs) in line with the approved Inspection and Test Plans (ITPs). Witness material sampling and testing (pile integrity and load tests, soil compaction, concrete cubes, slump, grout and similar) and check that results meet specification requirements. Inspect incoming materials on site, including bearings, joints, strands and precast elements, and confirm they match approved material submittals. Identify non-conforming work at an early stage, raise Site Observations and Non-Conformance Reports (NCRs), and follow up on corrective actions through to close-out. Maintain accurate daily inspection reports, site diaries, photographs and inspection records. Record and verify site quantities to support interim payment and valuation processes. Coordinate with the Contractor, design team, survey team, road and utility authorities and other project disciplines to resolve site issues. Comply with and promote the project's health, safety and environmental requirements on site, with particular attention to work at height, lifting operations and work near live roads. Key Qualifications and Experience A minimum of 5 years of relevant experience in site inspection or construction supervision of bridges, viaducts or other major structures. A proven track record of working on large-scale rail construction projects. Experience working with Consultants, PMCs or supervision teams is preferred. GCC / UAE project experience is an advantage. Diploma or Bachelor's degree in Civil Engineering or a related discipline.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165207439-inspector-bridges-rail-project-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T10:27:32.144Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-06T10:00:42.041208+00:00"
-    },
-    {
-      "id": "smartrecruiters_e926c09cf057c2",
-      "title": "Inspector – Tunnels and Cut & Cover (Rail project)",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "The Inspector – Tunnels and Cut & Cover will form part of the Consultant / PMC supervision team on a large-scale rail infrastructure project. The role is responsible for the day-to-day inspection of bored tunnels, cut and cover structures and associated underground works carried out by the Contractor, and for ensuring that all works are built in accordance with the approved drawings, specifications, survey controls and project quality requirements. Key Responsibilities Carry out daily site inspections of tunnelling works, including TBM launch and reception, segmental lining ring build, annulus grouting, cross passages, shafts and portals. Inspect mined or sprayed concrete lining (NATM / SEM) works where applicable, including excavation sequence, ground support, shotcrete and rock bolts. Check tunnel alignment, ring build tolerances, ovality, step and lipping, and record defects such as cracks, chipping and leaks in segments. Carry out daily site inspections of cut and cover works, including retaining walls (diaphragm walls, secant or contiguous piles, sheet piles), excavation, strutting and anchoring, base slabs, walls, roof slabs and backfilling. Inspect formwork, reinforcement, waterstops, embedded items and preparation works before concrete pours, and witness concrete placement, compaction and curing. Inspect waterproofing systems, joint treatment, secondary linings and protection works. Monitor excavation sequences, temporary works and dewatering against approved method statements and temporary works designs. Review instrumentation and monitoring data (such as ground settlement, building and utility monitoring, wall deflection, convergence, groundwater levels and strut loads) and report any readings that approach trigger levels. Review TBM operating records (such as face pressure, grout volumes and excavated material) and report deviations from approved parameters. Check line, level, alignment and dimensions of works against approved drawings and survey control, and verify the Contractor's setting-out where required. Review and respond to the Contractor's Inspection Requests (IRs) and Material Inspection Requests (MIRs) in line with the approved Inspection and Test Plans (ITPs). Witness material sampling and testing (concrete cubes, slump, grout, shotcrete, segments and similar) and check that results meet specification requirements. Identify non-conforming work at an early stage, raise Site Observations and Non-Conformance Reports (NCRs), and follow up on corrective actions through to close-out. Maintain accurate daily inspection reports, site diaries, photographs and inspection records. Record and verify site quantities to support interim payment and valuation processes. Coordinate with the Contractor, design team, survey team, utility authorities and other project disciplines to resolve site issues. Comply with and promote the project's health, safety and environmental requirements on site, with particular attention to underground works and deep excavations. Key Qualifications and Experience A minimum of 5 years of relevant experience in site inspection or construction supervision of tunnels and cut and cover works, preferably on metro, rail or other transportation and utility tunnel projects. A proven track record of working on large-scale rail construction projects. Experience working with Consultants, PMCs or supervision teams is preferred. GCC / UAE project experience is an advantage. Diploma or Bachelor's degree in Civil Engineering or a related discipline.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165201738-inspector-tunnels-and-cut-cover-rail-project-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "instrumentation",
-        "civil",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T10:06:16.940Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-06T10:00:42.041208+00:00"
     },
     {
       "id": "smartrecruiters_7fb4f493d77996",
@@ -5560,32 +5503,6 @@
       "last_seen": "2026-12-07T11:08:16.301232+00:00"
     },
     {
-      "id": "smartrecruiters_37ae30752785cd",
-      "title": "Senior Engineer - Electrical",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "Review the Electrical Shop drawings, material submittals, pre-qualifications, and technical calculations alongside method statements, ITPs, and Quality Checklists for acceptance. Ensure that the quality of all Electrical works carried out at the project site is as per the client's requirements and in compliance with the project quality plan (QPP) & Inspection Test Plan (ITP). Overseeing the construction process using technical expertise and management skills. Conduct all required FATs and SATs per applicable standards and manufacturer’s instructions. Conduct the Testing and Commissioning phase in line with the project specification manufacturer’s instructions. Monitor and control the day-to-day activities of the Electrical Engineers & inspectors i.e., site work inspection as well as inspection of the materials delivered in the Contractor’s store. Issuing Site Observation & Potential NCR when the specification or procedural requirements are not met/violating the compliance of the requirements with Project Technical requirements. Check documentation complies with design criteria, IFC, Shop Drawings /Client/ and standards. Attending weekly quality meetings with the construction team, raising the site quality issues, trying to mitigate them, and warning the hazard to overcome the quality issues. Pushing the contractor to close the open WIR, MIR, and site observation by taking corrective action. Drawing review and advice RA/ PM on the constructability. Meet with the Client and contractor where required and attend site visits to clarify ambiguities and queries to facilitate a smooth construction process. Provide directions to the site construction supervision team on plans, procedures, and priorities so efforts of Construction. Resolve any technical problem faced during the project construction stages. Minimum 15 years demonstrable experience in the&#xa0;all aspects of supervision and project administration&#xa0;related to large-scale projects within Middle East in the consulting industry. Bachelor Degree in Electrical&#xa0;Engineering or equivalent.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164951829-senior-engineer-electrical-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "construction",
-        "commissioning"
-      ],
-      "seniority": "Senior",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T04:54:10.422Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-06T10:00:42.041208+00:00"
-    },
-    {
       "id": "smartrecruiters_cb1c11b7a71f52",
       "title": "Engineer - Mechanical - Water & Wastewater إماراتيين (خلاصة القيد)",
       "company": "AECOM",
@@ -5867,7 +5784,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -5889,7 +5806,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -5911,7 +5828,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_e39fd7f0fdddb2",
@@ -5955,7 +5872,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -6001,7 +5918,7 @@
       "nationals_only": null,
       "posted": "2026-11-29T08:35:01.167Z",
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "jooble_9e13ad2f83ea9a",
@@ -6045,7 +5962,7 @@
       "nationals_only": null,
       "posted": "2026-10-04T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-26T08:18:28.442291+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_dbb73395ada88b",
@@ -6089,7 +6006,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -6111,7 +6028,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -6155,7 +6072,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_7bfe5210a33a3c",
@@ -6187,7 +6104,7 @@
       "nationals_only": null,
       "posted": "2026-11-27",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_533c48d60e6a9a",
@@ -6257,7 +6174,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-26T08:18:28.442291+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_71acc1ec9dbd8f",
@@ -6510,7 +6427,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:41.82Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-23T08:27:38.642767+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_7f428c45f8bf59",
@@ -6532,7 +6449,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:31:00.076Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -6797,7 +6714,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_a5413e557979a6",
@@ -6889,7 +6806,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_3c989a4217dea6",
@@ -6913,7 +6830,7 @@
       "nationals_only": null,
       "posted": "2026-12-07T05:44:38.395Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_5839da55de1cac",
@@ -7051,7 +6968,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -7119,7 +7036,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -7141,7 +7058,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T09:13:47.237Z",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "greenhouse_574263ca6e88fd",
@@ -7165,7 +7082,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_95ee2c1794aad3",
@@ -7432,7 +7349,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_dbf9fc6277f610",
@@ -7456,7 +7373,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -7478,7 +7395,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "jooble_b6e9888780d049",
@@ -7571,7 +7488,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -7593,7 +7510,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -7615,7 +7532,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -7637,7 +7554,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -7659,7 +7576,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "adecco_444807c659c9b8",
@@ -7749,7 +7666,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_dd63261211fc58",
@@ -7773,7 +7690,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "greenhouse_49871af9dacca0",
@@ -7797,7 +7714,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -7819,7 +7736,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -7935,7 +7852,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:00.66Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -7957,7 +7874,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_ce001c9350e305",
@@ -7979,7 +7896,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -8001,7 +7918,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -8048,7 +7965,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -8147,7 +8064,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_3aa7ee86ff2047",
@@ -8169,7 +8086,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_b3525642bcc43a",
@@ -8216,7 +8133,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -8260,7 +8177,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -8282,7 +8199,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -8326,7 +8243,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -8348,7 +8265,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -8370,7 +8287,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -8392,7 +8309,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -8414,7 +8331,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -8436,7 +8353,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "lever_af277b157a8110",
@@ -8458,7 +8375,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -8482,7 +8399,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -8504,7 +8421,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_a2a575b9312b53",
@@ -8526,7 +8443,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -8550,7 +8467,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -8721,7 +8638,7 @@
       "nationals_only": null,
       "posted": "2026-10-15",
       "first_seen": "2026-06-01T07:25:53.508134+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "jooble_c599368f77c64b",
@@ -8743,7 +8660,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-27T08:24:47.540242+00:00"
+      "last_seen": "2026-12-28T09:28:57.425654+00:00"
     },
     {
       "id": "workday_974901cd5b0a51",
