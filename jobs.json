@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T09:28:57.425654+00:00",
-  "count": 350,
-  "shutdown_count": 54,
+  "generated_at": "2026-12-29T09:14:07.515395+00:00",
+  "count": 341,
+  "shutdown_count": 46,
   "by_country": {
-    "United Arab Emirates": 350
+    "United Arab Emirates": 341
   },
   "by_industry": {
-    "Construction / Infrastructure": 168,
-    "Financial Services / Fintech": 49,
+    "Construction / Infrastructure": 159,
+    "Financial Services / Fintech": 50,
     "Other": 27,
     "Other service activities": 19,
     "Technology / Software": 16,
@@ -20,15 +20,15 @@
     "Transportation and storage": 4,
     "Public administration and defence; compulsory social security": 4,
     "Real estate activities": 2,
-    "Healthcare / Pharma": 2,
     "Education": 1,
     "Wholesale and retail trade; repair of motor vehicles and motorcycles": 1,
+    "Healthcare / Pharma": 1,
     "Accommodation and food service activities": 1
   },
   "sources": [
     "Jooble (6)",
     "Careerjet (skipped: no CAREERJET_API_KEY)",
-    "Workday (3)",
+    "Workday (23)",
     "SmartRecruiters (50)",
     "NADIA (40)",
     "Adecco (50)",
@@ -37,6 +37,258 @@
     "RSS (0)"
   ],
   "jobs": [
+    {
+      "id": "workday_22635c9f393b06",
+      "title": "Corporate Banking Analyst - C11 - DUBAI",
+      "company": "Citi",
+      "location": "Dubai United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Corporate-Banking-Analyst---C11---DUBAI_261008784",
+      "source": "Workday:Citi",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": null,
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "workday_58285a399f9cdf",
+      "title": "Compliance AML Analyst - DUBAI",
+      "company": "Citi",
+      "location": "Dubai United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Compliance-AML-Analyst---DUBAI_261015767",
+      "source": "Workday:Citi",
+      "company_type": "employer",
+      "industry": "Financial Services / Fintech",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": null,
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "workday_f3f15131eab68d",
+      "title": "Marketing Manager",
+      "company": "Cisco",
+      "location": "Dubai, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Dubai-United-Arab-Emirates/Marketing-Manager_2033676",
+      "source": "Workday:Cisco",
+      "company_type": "employer",
+      "industry": "Technology / Software",
+      "salary": null,
+      "contact": null,
+      "skills": [],
+      "seniority": "Lead",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": null,
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_564c650c627bd2",
+      "title": "Senior Quantity Surveyor",
+      "company": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "Specialized in Post-Contract Cost Consultancy services, ideal candidate will have experience in mid/large-scale luxury residential, commercial, hospitality projects. &#xa0; Able to support the client across the portfolio of projects Experience in managing a team of professionals delivering post-contract cost management and consultancy, including payment certifications, management and assessment of variations, claim avoidance, budget tracking, cost reporting, risk management, negotiations and final account. Manages projects and resources according to the requirements of the project and acts as primary point of contact for clients on small & medium size projects. Accountable for a variety of deliverables throughout the lifecycle of multiple projects, generally within an end market sector. Accountable for briefing the team on project scopes to ensure roles and responsibilities are understood. Manages the resources across a large or several smaller projects, all within the established budgets. Accountable for the production and delivery of a variety of deliverables across all Funder Advisory services. Manages quality control and ensures all procedures are complied with. Assist in benchmarking, data collection, internal reporting. Supervises and mentors more junior members of staff to enable their development, assisting with the graduate development programme where appropriate. Monitors and manages the performance of direct reports. &#xa0; Bachelor's Degree in Quantity Surveying, Engineering or other Construction related field. Chartered RICS Membership (MRICS) 8-10 years post graduate experience 4-5 years in the Middle East",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169200854-senior-quantity-surveyor-",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "quality control",
+        "construction"
+      ],
+      "seniority": "Senior",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-29T08:47:20.820Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_3f265e0a446155",
+      "title": "Engineer - Planning",
+      "company": "AECOM",
+      "location": "Al Ain, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Al Ain",
+      "description": "• Works with the company financial and cornerstone systems and processes. &#xa0; • Applies financial terminology, measures, financial data analysis concepts and principles in assignments. • Recognizes processes/project actions that may lead to project financial impact. • Develops and maintains WBS for small projects.&#xa0; • Assists in the use of drawings and specifications in the establishment of project baseline data.&#xa0; • Begins basic analysis of cost and schedule variances. • Develops knowledge of accounting principles. &#xa0;&#xa0; • Assists in assembling data for trending and forecasting. • Understands progress/performance data and associated concepts and principles. Participates in the collection of progress data and review of performance trends. • Familiar with earned value, scope control and change management concepts, principles and methodologies.&#xa0; • Collects data and produces an initial analysis on manpower, labor hour, and labor cost requirements versus budget limitations.&#xa0; • Collects and analyzes data for tracking actual cost to funding limitations.&#xa0; • Provides support to tracking purchase order and subcontract commitments and expenditures. • Familiar with the concepts and principles of project revenue and cost. • Exposure to basic scheduling and cost baseline fundamentals, concepts and principles. • Introduced to performance management and cost/schedule integration concepts and principles. • Develops knowledge of scope control and change management. • Supports project reporting process as required. &#xa0; • May participate in project cost review meetings. Bachelor’s Degree in Civil Engineering, Construction Management, Project Management, or a related discipline. Relevant minimum 7 years of experience in planning and scheduling for infrastructure and construction projects. Strong knowledge of Primavera P6 and Microsoft Excel. Good understanding of baseline programmes, schedule updates, critical path analysis, resource loading, progress measurement, and delay analysis. Experience in reviewing Contractor programmes and progress reports. Experience with EOT, delay analysis, recovery programmes, and time impact analysis is preferred. UAE infrastructure project experience is an advantage. Strong analytical, communication, coordination, and reporting skills. Ability to work effectively with multidisciplinary project teams and Contractors",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169192689--engineer-planning",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "civil",
+        "primavera",
+        "p6",
+        "project management",
+        "construction"
+      ],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-29T06:46:16.032Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_20433273f46432",
+      "title": "Digital BIM Lead - Architecture",
+      "company": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "We are seeking an experienced and detail-oriented Digital BIM Lead - Architecture to join our growing team in Dubai, United Arab Emirates. In this pivotal role, you will lead the digital transformation of our architectural projects by managing Building Information Modeling (BIM) processes, coordinating cross-functional teams, and establishing best practices for digital workflows. You will be responsible for ensuring the seamless integration of BIM technology across all project phases while maintaining the highest standards of quality and precision. Lead and oversee all BIM modeling activities, ensuring compliance with organizational standards and industry protocols (ISO 19650) Develop, implement, and refine BIM strategies and workflows to enhance project efficiency and collaboration Manage and mentor a team of BIM specialists and modelers, providing technical guidance and performance feedback Coordinate with architects, engineers, contractors, and other stakeholders to ensure effective communication and data exchange Create and maintain comprehensive BIM documentation, standards, and best practice guidelines Analyze project requirements and customize BIM solutions to meet specific client and organizational needs Monitor project timelines and deliverables, identifying risks and implementing corrective actions Conduct quality assurance reviews of BIM models and documentation to ensure accuracy and completeness Stay current with emerging BIM technologies, software updates, and industry advancements Facilitate training and onboarding programs for team members on BIM tools and processes Collaborate with IT and other departments to optimize digital infrastructure and tools Present BIM strategies and project outcomes to senior management and clients 5+ years of professional experience in BIM modeling and architectural design 2+ years of demonstrated leadership or supervisory experience in a BIM or architectural environment Advanced proficiency in BIM software platforms such as Revit, ArchiCAD, or equivalent modeling tools Strong expertise in 3D modeling, visualization, and technical documentation Comprehensive knowledge of BIM standards, protocols, and best practices Proven experience managing complex architectural projects from concept through delivery Excellent analytical and problem-solving skills with strong attention to detail Demonstrated ability to lead, mentor, and develop high-performing teams Strong organizational and project management capabilities Exceptional communication and interpersonal skills with the ability to collaborate across disciplines Experience with construction documentation and coordination workflows Proficiency in digital project management and collaboration platforms Knowledge of multidisciplinary coordination and clash detection processes Preferred: Experience with Navisworks, Dynamo, or other advanced BIM tools Preferred: Familiarity with sustainable design practices and green building standards Preferred: Experience working on large-scale or complex architectural projects in the Middle East region",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169189159-digital-bim-lead-architecture",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "project management",
+        "construction"
+      ],
+      "seniority": "Lead",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-29T05:34:28.280Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_0e50b6e4e1acf4",
+      "title": "Senior Structural Engineer",
+      "company": "AECOM",
+      "location": "Abu Dhabi, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Abu Dhabi",
+      "description": "We are seeking an experienced Senior Structural Engineer to join our dynamic team in Abu Dhabi, United Arab Emirates. In this pivotal role, you will lead the design and delivery of complex structural engineering projects while fostering innovation and technical excellence. You will work collaboratively with multidisciplinary teams, clients, and stakeholders to develop safe, robust, and forward-thinking structural solutions that meet the highest standards of quality and compliance. This is an excellent opportunity to make a meaningful impact on Abu Dhabi's built environment while advancing your professional expertise in a highly regulated and dynamic market. Design and analyze complex structural systems for buildings and infrastructure projects, utilizing advanced modeling techniques and industry-leading software tools Conduct comprehensive structural assessments, including seismic analysis, dynamic modeling, and finite element analysis to ensure safety and performance Prepare detailed technical calculations, design documentation, and engineering reports in accordance with UAE, international, and project-specific standards Collaborate effectively with architects, engineers, contractors, and other stakeholders to deliver integrated and coordinated engineering solutions Ensure all designs comply with relevant UAE building codes, international structural standards, and regulatory requirements Lead quality assurance reviews and contribute to continuous improvement initiatives across projects Mentor junior engineers and support team development through knowledge sharing and technical guidance Manage client relationships and stakeholder communications, providing transparent updates and technical justifications Evaluate innovative design approaches and emerging technologies to enhance project delivery and structural performance Support project planning, scheduling, and resource allocation to ensure efficient and timely project completion &#xa0; Bachelor's degree in Civil Engineering or Structural Engineering; Master's degree is highly valued Minimum 15&#xa0;years of professional experience in structural engineering, with demonstrated expertise in complex building design and analysis Proficiency in structural engineering software such as ETABS, SpaceGass, RAPT, and Finite Element Analysis (FEA) packages Strong knowledge of UAE building codes, international structural design standards, and seismic design principles Proven experience working on large-scale, complex projects within regulated or safety-critical environments",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169112234-senior-structural-engineer",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "civil",
+        "structural"
+      ],
+      "seniority": "Senior",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-28T13:07:49.454Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_234eef8f15cbb9",
+      "title": "Senior Road Engineer",
+      "company": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "The Senior Road Engineer is responsible for overseeing the design review, construction supervision, and delivery of road and highway infrastructure projects. The role ensures that all roadworks are executed in compliance with approved drawings, contract specifications, local authority requirements, quality standards, and health and safety regulations. The Senior Road Engineer coordinates with clients, contractors, utility authorities, and project stakeholders to ensure the successful completion of road infrastructure projects. Lead and manage the supervision of road construction and infrastructure works, ensuring compliance with approved drawings, project specifications, contractual requirements, and relevant authority standards. Provide technical guidance and support to road engineers, civil inspectors, and other supervision team members. Review and assess road design drawings, shop drawings, technical submissions, and construction methodologies. Supervise and monitor road construction activities, including earthworks, subgrade preparation, subbase, road base, asphalt paving, kerbstone installation, footpaths, interlock paving, and road markings. Review and verify road alignments, horizontal and vertical profiles, levels, gradients, cross-sections, and pavement design details. Ensure proper execution of excavation, filling, grading, compaction, and embankment works in accordance with approved specifications. Monitor asphalt production, transportation, laying, compaction, and testing to ensure compliance with approved mix designs and quality requirements. Review method statements, material submittals, Inspection and Test Plans (ITPs), and other technical submissions related to roadworks. Coordinate with wet and dry utilities teams to resolve utility clashes, crossings, diversions, and interface issues affecting road construction. Review technical queries (RFIs), identify design discrepancies, and recommend appropriate engineering solutions. Monitor field and laboratory testing, including soil compaction, field density, plate load tests, asphalt core testing, and other required pavement tests. Ensure compliance with project QA/QC procedures, HSE requirements, and applicable RTA standards and regulations. Identify construction defects, non-conformance reports (NCRs), and site observations and ensure timely corrective actions and closure. Monitor construction progress against the approved programme and coordinate with the Planning Engineer to address delays and construction constraints. Coordinate with the Contractor, Resident Engineer, Client, and relevant authorities to resolve technical and construction-related issues. Review inspection requests, material inspection requests, and quality documentation to ensure compliance with project requirements. Prepare technical reports, progress updates, site observations, and recommendations for submission to the Resident Engineer and Client. Ensure proper coordination of roadworks with street lighting, signage, road marking, traffic signals, drainage, and other associated infrastructure. Monitor completion of road testing, snagging, reinstatement, and final handover activities in accordance with project requirements. &#xa0; Bachelor's degree in Civil Engineering or a related engineering discipline. Minimum 10–15 years of experience in road and highway engineering, design, and/or construction supervision. Proven experience in major infrastructure, urban development, and transportation projects. Strong experience in: Road and highway construction Pavement design and rehabilitation Intersections and junction improvements Traffic management and temporary traffic diversions Road safety and transportation infrastructure Utility corridor coordination Thorough knowledge of road construction materials, pavement systems, and construction methodologies. Experience working with local authorities such as RTA, Dubai Municipality, and other relevant government agencies . Familiarity with international …",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169108625-senior-road-engineer",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "qa/qc",
+        "civil",
+        "construction",
+        "hse"
+      ],
+      "seniority": "Senior",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-28T12:23:57.143Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_b8bffc10729ff4",
+      "title": "Utilities Inspector (Dry)",
+      "company": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Dubai",
+      "description": "Utilities Inspector (Dry) is responsible for inspecting and monitoring the construction, installation, testing, and commissioning of dry utility infrastructure works to ensure compliance with approved drawings, project specifications, QA/QC requirements, and applicable authority standards. The role involves conducting field inspections for electrical power networks, street lighting, telecommunications, fiber optic systems, and associated utility infrastructure, while verifying workmanship, materials, testing activities, and HSE compliance. The Utilities Inspector (Dry) coordinates closely with contractors, utility authorities, and project teams to ensure the timely and successful delivery of dry utility works in accordance with project objectives and regulatory requirements. Conduct daily site inspections of dry utility construction activities, including electrical power networks, street lighting, telecommunications, and fiber optic infrastructure. Ensure all dry utility works are executed in accordance with approved shop drawings, project specifications, method statements, and relevant authority standards. Inspect excavation, trench preparation, duct installation, duct bank construction, bedding, concrete encasement, backfilling, and reinstatement activities. Inspect installation of electrical ducts, HDPE ducts, cable protection systems, cable chambers, manholes, handholes, and draw pits. Monitor installation of LV, MV, and HV cable networks, ensuring compliance with approved drawings and installation procedures. Inspect installation of street lighting foundations, lighting poles, feeder pillars, distribution panels, and associated electrical infrastructure. Monitor telecommunications and fiber optic infrastructure, including duct networks, chambers, cable pulling, and associated accessories. Verify utility alignments, levels, depths, clearances, and crossing details against approved drawings and authority requirements. Ensure proper protection, diversion, and relocation of existing underground services during construction activities. Inspect cable pulling, jointing, termination, and installation activities in coordination with relevant specialists and utility authorities. Ensure proper installation of warning tapes, marker tiles, protective slabs, cable identification, and other utility protection systems. Coordinate with DEWA, Etisalat, du, and other relevant utility authorities for inspections, testing, and approvals. Raise and review inspection requests and coordinate with the QA/QC Engineer and Senior Dry Utilities Engineer for necessary inspections and approvals. Identify defective workmanship, deviations from approved drawings, and non-compliant construction activities and report them to the Senior Dry Utilities Engineer. Verify that only approved materials are used and ensure compliance with project specifications and approved material submittals. Ensure implementation of approved Inspection and Test Plans (ITPs), method statements, and project QA/QC procedures. Monitor contractors' compliance with HSE requirements, particularly during excavation, cable installation, and lifting activities. Coordinate with wet utilities, roadworks, and other infrastructure teams to resolve utility clashes and construction interface issues. Maintain daily inspection records, site diaries, photographs, and progress reports. Follow up on NCRs, site observations, and corrective actions to ensure timely closure. Verify completed installations, as-built drawings, testing records, and commissioning documentation prior to handover. Assist in snagging, testing, commissioning, and final handover of dry utility networks to the Client and relevant authorities. Bachelor's Degree or Diploma in Electrical Engineering, Electronics Engineering, Civil Engineering, or a related discipline. Minimum 7 &#xa0;years of experience in the inspection and supervision of dry utility infrastructure projects. Proven experience in electrical distribution networks, s …",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169105629-utilities-inspector-dry-",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "qa/qc",
+        "electrical",
+        "civil",
+        "telecommunications",
+        "construction",
+        "commissioning",
+        "hse"
+      ],
+      "seniority": "Mid",
+      "shutdown": true,
+      "nationals_only": null,
+      "posted": "2026-12-28T11:44:33.853Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
+    {
+      "id": "smartrecruiters_565b2f1e8aa5c5",
+      "title": "Inspector - Material",
+      "company": "AECOM",
+      "location": "Al Ain, UAE, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "city": "Al Ain",
+      "description": "ob Description Summary The Material Inspector is responsible for inspecting, verifying, and monitoring all construction materials delivered to and used on a large-scale infrastructure project, ensuring compliance with approved material submittals, project specifications, drawings, applicable standards, and authority requirements. The role supports the Material Engineer and QA/QC Team in maintaining effective material quality control throughout construction. Key Responsibilities Inspect incoming construction materials and verify compliance with approved material submittals, specifications, BOQ requirements, and approved manufacturers/suppliers . Review delivery notes, certificates of conformity, test certificates, batch numbers, manufacturing dates, and other supporting documentation. Inspect materials including aggregates, soil, asphalt, concrete, reinforcement, pipes, fittings, manholes, chambers, precast products, waterproofing materials, road materials, and utility components . Coordinate sampling and required laboratory and field testing in accordance with approved ITPs and project specifications. Witness material testing and maintain accurate records of sampling, test results, approvals, and rejected materials. Ensure materials are properly stored, handled, protected, and preserved to prevent damage or deterioration. Verify that only approved materials are incorporated into permanent works. Raise observations and report non-conforming, damaged, expired, or unapproved materials to the Material Engineer/QA/QC Engineer. Monitor corrective actions and ensure rejected materials are properly identified, segregated, and removed from site where required. Coordinate with contractors, suppliers, laboratories, discipline inspectors, Material Engineers, and QA/QC personnel. Maintain and update Material Inspection Request (MIR) records, material registers, test reports, and supporting quality documentation . Support factory inspections, material sampling, trial mixes, mock-ups, and other quality verification activities as required. Assist in closing material-related NCRs and authority/client comments. Support project audits and ensure complete traceability of materials from approval and delivery through installation and final handover.",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000169105149-inspector-material",
+      "source": "SmartRecruiters:AECOM",
+      "company_type": "employer",
+      "industry": "Construction / Infrastructure",
+      "salary": null,
+      "contact": null,
+      "skills": [
+        "qa/qc",
+        "quality control",
+        "construction"
+      ],
+      "seniority": "Mid",
+      "shutdown": false,
+      "nationals_only": null,
+      "posted": "2026-12-28T11:39:23.604Z",
+      "first_seen": "2026-12-29T09:14:07.515395+00:00",
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
+    },
     {
       "id": "smartrecruiters_9bed2a4d251441",
       "title": "Electrical Design - Dry Utilities",
@@ -61,7 +313,7 @@
       "nationals_only": null,
       "posted": "2026-12-28T09:24:48.481Z",
       "first_seen": "2026-12-28T09:28:57.425654+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_2c42bb348380fe",
@@ -87,7 +339,7 @@
       "nationals_only": null,
       "posted": "2026-12-27T16:07:17.489Z",
       "first_seen": "2026-12-28T09:28:57.425654+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_3586473e56095a",
@@ -112,7 +364,7 @@
       "nationals_only": null,
       "posted": "2026-12-27T09:15:29.203Z",
       "first_seen": "2026-12-28T09:28:57.425654+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_e8777b8cfc9813",
@@ -185,7 +437,7 @@
       "nationals_only": null,
       "posted": "2026-12-26T16:48:13.311Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_80cebddf3bfee9",
@@ -217,7 +469,7 @@
       "nationals_only": null,
       "posted": "2026-12-26T16:15:45.080Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_8238d757fa28d9",
@@ -239,7 +491,7 @@
       "nationals_only": null,
       "posted": "2026-10-31T23:02:29.29Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_b297dc22e19160",
@@ -261,7 +513,7 @@
       "nationals_only": null,
       "posted": "2026-11-03T12:24:37.642Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_969f633d5ae473",
@@ -285,7 +537,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T07:32:16.827Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_7aed749de84dc1",
@@ -309,7 +561,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T08:38:58.326Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_bac92299e49689",
@@ -331,7 +583,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T09:11:28.861Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_b68339eb28aa0f",
@@ -353,7 +605,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T13:07:57.577Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_14783c772c1506",
@@ -375,7 +627,7 @@
       "nationals_only": null,
       "posted": "2026-11-05T09:19:44.574Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_a406f9de376db6",
@@ -399,7 +651,7 @@
       "nationals_only": null,
       "posted": "2026-11-06T23:00:25.003Z",
       "first_seen": "2026-12-27T08:24:47.540242+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_54e881e30c6751",
@@ -426,7 +678,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T09:33:06.819Z",
       "first_seen": "2026-12-26T08:18:28.442291+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_3682cb4a318aef",
@@ -448,7 +700,7 @@
       "nationals_only": null,
       "posted": "2026-09-30T23:02:10.933Z",
       "first_seen": "2026-12-26T08:18:28.442291+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_e0331c6f9735dd",
@@ -520,7 +772,7 @@
       "nationals_only": null,
       "posted": "2026-12-25T07:27:16.960Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_efa0facfde0b51",
@@ -548,7 +800,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T09:16:17.943Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_4b0bca62dff1d4",
@@ -574,7 +826,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T09:10:19.288Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_8dc9ba40acf395",
@@ -627,7 +879,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_29c0a78b53b206",
@@ -649,7 +901,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_3bdd1ad2c7d193",
@@ -673,7 +925,7 @@
       "nationals_only": null,
       "posted": "2026-07-31T23:02:10.956Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_5fc5de6113c83a",
@@ -695,7 +947,7 @@
       "nationals_only": null,
       "posted": "2026-07-31T23:02:05.714Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_cd42138d9d3391",
@@ -717,7 +969,7 @@
       "nationals_only": null,
       "posted": "2026-08-31T23:01:44.736Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_2e7efbf6433a80",
@@ -739,7 +991,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T12:31:27.049Z",
       "first_seen": "2026-12-25T08:43:00.531835+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_00b75a7f774150",
@@ -766,7 +1018,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T06:47:05.546Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_2b3ecce89798ff",
@@ -795,7 +1047,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T04:27:34.625Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_f713113c34e7ef",
@@ -824,7 +1076,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T15:03:18.207Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_c8f354d6649278",
@@ -853,7 +1105,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:13:03.236Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_57a70ca08d06bf",
@@ -875,7 +1127,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:10:23.859Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_7ef94b57407e44",
@@ -899,7 +1151,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T12:35:45.964Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_e4643e7edcd0d9",
@@ -924,7 +1176,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T10:34:39.883Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_b97a98dc11cd04",
@@ -974,7 +1226,7 @@
       "nationals_only": null,
       "posted": "2026-11-04T09:42:14.006Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_746d159ca4e2d5",
@@ -996,7 +1248,7 @@
       "nationals_only": null,
       "posted": "2026-11-07T12:15:22.509Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_290d1c1a1bbd4c",
@@ -1018,7 +1270,7 @@
       "nationals_only": null,
       "posted": "2026-11-07T13:58:45.081Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_cdcac418c4e989",
@@ -1040,7 +1292,7 @@
       "nationals_only": null,
       "posted": "2026-11-18T11:32:39.953Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_f51cddf0515e1c",
@@ -1062,7 +1314,7 @@
       "nationals_only": null,
       "posted": "2026-04-10T06:56:03Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_982a8842a72800",
@@ -1084,7 +1336,7 @@
       "nationals_only": null,
       "posted": "2026-06-24T23:00:18Z",
       "first_seen": "2026-12-24T08:26:42.653098+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_97a89e1119e194",
@@ -1119,7 +1371,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T19:20:46.720Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_2de1fe9c3cac88",
@@ -1198,7 +1450,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T12:10:24.722Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_42139b72249788",
@@ -1249,7 +1501,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T10:03:15.16Z",
       "first_seen": "2026-12-23T08:27:38.642767+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_617e1f181d5d21",
@@ -1293,7 +1545,7 @@
       "nationals_only": null,
       "posted": "2026-12-22T05:46:54.760Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_2b7114c785ca26",
@@ -1379,7 +1631,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T11:44:09.359Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_0e1c8d4a7d57d3",
@@ -1405,7 +1657,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T10:46:52.116Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_7f4b733d73ff7c",
@@ -1430,7 +1682,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T10:51:54.495Z",
       "first_seen": "2026-12-22T08:35:08.621348+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_6ddcd4f0959788",
@@ -1519,7 +1771,7 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "The KYC Operation is an AML/KYC support and control function responsible for the due diligence, approval of the KYC Record and associated documentation in partnership with relationship Management and Compliance. The candidate will have a direct responsibility to conduct research for company information from both internal and external sources, documenting specifics required to satisfy regulations. There are differing requirements depending on where the account is being opened. There is a constant need for KYC Record review as there are periodic renewals of the required due diligence carried out based on the risk of the client. The BSU owns the end-to-end KYC process from creation/renewal to approval of the KYC Record and supporting local country appendices Key Responsibilities: Create the KYC Record in the KYC system sourcing information from internal and external sources by the agreed deadline Proactively interact with relationship management teams and compliance to update system with information until final approval of KYC Record Review information from internal and external sources for company news (Firm website, Regulatory websites, Company website, Dun & Bradstreet, Google etc.) Validate the information within the KYC Record and CIP document to ensure completeness and accurate (Company/Entity Formation documents, Ownership, Management, etc.) Complete KYC Record incorporating local regulatory requirements / Global BSU Standards and policies Take responsibility for KYC Record and associated documentation completion from initiation to approval Maintain BSU tool current and be able to demonstrate work carried out Report workflow progress to supervisor Ensure KYC workflow tool is kept up to date, ensuring all mandatory fields, status and commentary reflect an accurate representation of the status at all times Meet agreed daily targets for KYC Record review and completion within agreed Service Level Agreement timeframes Update workflow database regularly throughout the day Highlight any discrepancies to Senior Case Managers, Control Team and Section Managers Escalate any negative news and high-risk cases to RM/PAM/AML Compliance department Assist in departmental projects as required Lead the remediation activity if any Assist in departmental projects as required Act as SME within the team and support new joiners Manage makers team in absence of TL Additional Job Description Communication / Reporting Manage upward communication – Huddle updates, escalations, issues/ concerns etc. Track and report time log (CMs and Case Researcher) on a daily basis Monitor operational metrics required for management level reporting Accurate time tracking in the PTS system Knowledge/Experience: 1 – 2 years’ experience in banking, finance, or law Experience in control/risk or Compliance (AML/KYC) function (an advantage) Knowledge and experience of the technologies and processes used in Citi (an advantage) Knowledge of European Union regulatory KYC/AML requirements Flexible enough to work as per Business timings. ACAMS certified (an advantage) Qualifications: University degree preferably in Business/Finance, Math, Economics, Engineering, Optimization, or Law Skills: Strong Negotiations skills Proficient use of Microsoft Applications (Word, Excel, Access, PPT) Excellent written and verbal communication skills. Other languages an advantage like French/German/Arabic Proficient use of Citi KYC applications (an advantage) Customer Services orientated Ability to develop strong professional relationships Strong research skills Accuracy and strong attention to detail Ability to multitask and prioritize Ability to work well under pressure and tight time frames MIS and metrics and efficiency analysis skills Pro-active, flexible, have good organizational skills and must be team player. Ability to work in a dynamic environment. ------------------------------------------------------ Job Family Group: Operations - Services ----------------------------------------- …",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/KYC-Operations-Analyst-1--Citi-Commercial-Bank--UAE-Nationals-Only-_26993228",
       "source": "Workday:Citi",
       "company_type": "employer",
@@ -1533,9 +1785,9 @@
         "country": "United Arab Emirates",
         "level": "only"
       },
-      "posted": null,
+      "posted": "2026-12-14",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_5142b698fb5e64",
@@ -1618,7 +1870,7 @@
       "nationals_only": null,
       "posted": "2026-12-21T07:25:29.577Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_87559fb7790774",
@@ -1667,7 +1919,7 @@
       "nationals_only": null,
       "posted": "2026-06-01T10:47:24Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_3c23827714f983",
@@ -1689,7 +1941,7 @@
       "nationals_only": null,
       "posted": "2026-06-02T11:13:12Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_5479644fa94fb2",
@@ -1711,7 +1963,7 @@
       "nationals_only": null,
       "posted": "2026-06-24T05:36:14Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_575b7c8af38ab5",
@@ -1733,7 +1985,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_1d438e0e3bff61",
@@ -1755,7 +2007,7 @@
       "nationals_only": null,
       "posted": "2026-07-01T11:44:39Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_98a9fdac5ee883",
@@ -1779,7 +2031,7 @@
       "nationals_only": null,
       "posted": "2026-07-12T23:01:08.543Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_b4ec8c6b5daf18",
@@ -1803,7 +2055,7 @@
       "nationals_only": null,
       "posted": "2026-08-31T23:00:39.466Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_527223a744e9c4",
@@ -1825,7 +2077,7 @@
       "nationals_only": null,
       "posted": "2026-09-28T05:53:48.487Z",
       "first_seen": "2026-12-21T08:33:09.196259+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_40cc2e4c737b5e",
@@ -1923,7 +2175,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T13:14:26.980Z",
       "first_seen": "2026-12-20T07:44:09.997741+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_22d85ffd54f0e1",
@@ -1948,7 +2200,7 @@
       "nationals_only": null,
       "posted": "2026-04-07T07:45:21Z",
       "first_seen": "2026-12-20T07:44:09.997741+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "jooble_fe811c1540d00a",
@@ -1968,9 +2220,9 @@
       "seniority": "Lead",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-12-28T00:00:00.0000000",
+      "posted": "2026-12-29T00:00:00.0000000",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_539effd7b99c1f",
@@ -2077,7 +2329,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:22:35.021Z",
       "first_seen": "2026-12-19T07:34:05.711332+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_340e1f9eca5f31",
@@ -2099,7 +2351,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T07:00:40.986Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_8146f85c499780",
@@ -2125,7 +2377,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T13:19:25.274Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_b46d17a4565e7d",
@@ -2147,7 +2399,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:15:44.851Z",
       "first_seen": "2026-12-18T07:52:13.837752+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_bb7cc6b696c01c",
@@ -2245,7 +2497,7 @@
       "nationals_only": null,
       "posted": "2026-12-16T13:02:17.296Z",
       "first_seen": "2026-12-16T13:15:53.450415+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_45b1841423e424",
@@ -2480,7 +2732,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:06.31Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_b1075978cf5aba",
@@ -2502,7 +2754,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:00:56.259Z",
       "first_seen": "2026-12-15T21:20:28.510829+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_885d8af6e8dcf6",
@@ -2605,7 +2857,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-14T16:59:25.573775+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_7f83b10a51bd85",
@@ -2931,7 +3183,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_73fb9c7b1c1b13",
@@ -2955,7 +3207,7 @@
       "nationals_only": null,
       "posted": "2026-12-11T07:00:39.721Z",
       "first_seen": "2026-12-11T17:46:43.002721+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_86d7760affee35",
@@ -3695,7 +3947,7 @@
       "nationals_only": null,
       "posted": "2026-12-18T13:55:33.757Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_85ca1d5094c827",
@@ -3955,7 +4207,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T13:07:56.419Z",
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_5f6670342b1a46",
@@ -3977,7 +4229,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-12-09T14:26:13.604380+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_c987d1d46b6d5a",
@@ -4007,7 +4259,7 @@
       "nationals_only": null,
       "posted": "2026-12-24T10:40:08.754Z",
       "first_seen": "2026-12-08T12:55:49.563270+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_58ca3afe913dde",
@@ -4623,7 +4875,7 @@
       "nationals_only": null,
       "posted": "2026-12-23T06:12:22.758Z",
       "first_seen": "2026-12-08T12:55:49.563270+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_57d340a079b89f",
@@ -4793,7 +5045,7 @@
       "nationals_only": null,
       "posted": "2026-11-26T06:46:11.2030000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "jooble_bd96b954ef5a69",
@@ -4815,7 +5067,7 @@
       "nationals_only": null,
       "posted": "2026-11-16T05:15:12.3200000",
       "first_seen": "2026-12-07T11:08:16.301232+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_8cb5296e3c9d86",
@@ -4893,7 +5145,7 @@
       "nationals_only": null,
       "posted": "2026-12-04T06:58:12.0770000",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "smartrecruiters_2bb8af409383a3",
@@ -5174,86 +5426,6 @@
       "last_seen": "2026-12-08T12:55:49.563270+00:00"
     },
     {
-      "id": "smartrecruiters_279e1070f9d05c",
-      "title": "Material inspector",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Conduct material inspections at construction sites, storage facilities, batching plants, and manufacturing facilities to ensure compliance with approved project specifications and RTA requirements. Inspect construction materials delivered to site, including cement, concrete, reinforcement steel, aggregates, asphalt, pipes, waterproofing materials, geotextiles, and other infrastructure-related materials. Verify that delivered materials comply with approved material submittals, technical specifications, and relevant international standards. Check material identification, manufacturer details, batch numbers, delivery notes, certificates of conformity, and test certificates. Ensure materials are sourced from approved manufacturers and suppliers. Witness and monitor sampling and testing of construction materials in accordance with approved Inspection and Test Plans (ITPs). Coordinate with approved testing laboratories and contractors to ensure all required material testing is carried out. Monitor concrete sampling, slump tests, temperature checks, and concrete cube sampling during concrete pouring activities. Inspect asphalt materials, aggregates, soil, and other road construction materials to ensure compliance with project requirements. Verify material storage, handling, and preservation procedures to prevent damage, deterioration, or contamination. Raise and review material Inspection Requests (IRs) and maintain proper inspection records. Identify non-conforming or defective materials and report them to the Material Engineer for appropriate action. Ensure rejected materials are properly identified, segregated, and removed from the construction site. Monitor compliance with approved material testing frequencies and acceptance criteria. Coordinate with contractors, site engineers, QA/QC personnel, and suppliers regarding material inspection activities. Maintain records of material inspections, sampling, laboratory test results, approvals, and non-conformance reports. Ensure compliance with project quality requirements, HSE procedures, and environmental standards. Prepare daily material inspection reports and highlight material-related concerns to the Material Engineer. Assist the Material Engineer in verifying material compliance and maintaining project quality documentation. Bachelor's degree or Diploma in Civil Engineering, Materials Engineering or a related discipline. Minimum 5–8 years of relevant material inspection and testing experience. Previous experience in rail, metro, roads, bridges or major infrastructure projects. Experience working with engineering consultancies and construction supervision teams. Strong knowledge of construction materials, including concrete, asphalt, aggregates, soil, reinforcement steel and backfilling materials. Experience conducting and witnessing field and laboratory material testing. Knowledge of material sampling, testing procedures and acceptance criteria. Experience reviewing material submittals, Material Inspection Requests (MIRs), test reports and compliance certificates. Familiarity with Inspection and Test Plans (ITPs), NCRs and QA/QC procedures. Knowledge of ASTM, AASHTO, BS, RTA standards and UAE authority requirements. Ability to identify non-compliant materials and monitor corrective actions. Strong technical, documentation, coordination and reporting skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165190040-material-inspector",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "qa/qc",
-        "civil",
-        "construction",
-        "hse",
-        "commissioning",
-        "quality control"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T09:05:04.323Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_107a228aecdcd2",
-      "title": "Design Coordinator - Viaduct (Rail project)",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "The Design Coordinator – Viaducts will coordinate the design development and delivery of viaduct and elevated structures, ensuring alignment with project requirements, technical standards and stakeholder expectations. Key Responsibilities Coordinate multidisciplinary design inputs for viaducts and elevated structures, including foundations, piers, pier caps, bearings, superstructure decks, expansion joints and parapets. Manage design interfaces between civil, structural, geotechnical, track, systems and MEP disciplines, including interfaces with stations, at-grade sections and existing roads and utilities. Review design submissions for compliance with project specifications and applicable standards. Support value engineering and constructability reviews, including the choice of construction method (such as precast segmental, span-by-span or cast-in-situ) and its effect on the design. Track design progress and ensure timely delivery against programme milestones. Coordinate design responses to comments from the client, independent checker and relevant authorities. Liaise with contractors, consultants and internal teams to resolve design issues. Support risk identification and mitigation during the design phase. Maintain design registers, interface registers and records of design changes. Experience A minimum of 10 years of experience in viaduct or bridge design coordination, or a related field. Experience on large-scale infrastructure or rail projects is advantageous.&#xa0; Bachelor's degree in Civil or Structural Engineering.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165187984-design-coordinator-viaduct-rail-project-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "structural",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T08:51:39.619Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_21bdab47eb86e7",
-      "title": "Civil Inspector (Rail Project)",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "The Civil Inspector will form part of the Consultant / PMC supervision team on a large-scale rail infrastructure project. The role is responsible for the day-to-day inspection of civil, structural and tunnel works carried out by the Contractor, and for ensuring that all works are built in accordance with the approved drawings, specifications, survey controls and project quality requirements. Key Responsibilities Carry out daily site inspections of civil works, including earthworks, embankments, excavation, backfilling, foundations, piling, concrete works, structures, bridges, viaducts, tunnels, drainage and utility works. Inspect formwork, reinforcement, embedded items and preparation works before concrete pours, and witness concrete placement, compaction and curing. Check line, level, alignment and dimensions of works against approved drawings and survey control, and verify the Contractor's setting-out where required. Review and respond to the Contractor's Inspection Requests (IRs) and Material Inspection Requests (MIRs) in line with the approved Inspection and Test Plans (ITPs). Witness material sampling and testing (soil compaction, concrete cubes, slump, aggregates and similar) and check that results meet specification requirements. Inspect incoming materials on site and confirm they match approved material submittals. Identify non-conforming work at an early stage, raise Site Observations and Non-Conformance Reports (NCRs), and follow up on corrective actions through to close-out. Monitor the Contractor's compliance with approved method statements and report any deviations. Maintain accurate daily inspection reports, site diaries, photographs and inspection records. Record and verify site quantities to support interim payment and valuation processes. Coordinate with the Contractor, design team, survey team and other project disciplines to resolve site issues. Comply with and promote the project's health, safety and environmental requirements on site. Diploma or Bachelor's degree in Surveying, Geomatics, Civil Engineering or a related discipline.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165182685-civil-inspector-rail-project-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "structural"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-04T08:33:12.482Z",
-      "first_seen": "2026-12-05T10:20:33.684325+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
       "id": "smartrecruiters_fc8f965c7ad61e",
       "title": "Senior Advisor - Safety, Health & Environment",
       "company": "AECOM",
@@ -5279,260 +5451,6 @@
       "posted": "2026-12-18T08:15:11.107Z",
       "first_seen": "2026-12-05T10:20:33.684325+00:00",
       "last_seen": "2026-12-27T08:24:47.540242+00:00"
-    },
-    {
-      "id": "smartrecruiters_fce66960f0fe66",
-      "title": "Stakeholder Manager",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Develop and implement the Stakeholder Management and Communication Plan for rail infrastructure enabling works. Coordinate with RTA, Dubai Municipality, utility authorities, telecom operators, government agencies, and third-party stakeholders . Manage stakeholder interfaces related to utility relocation, infrastructure diversion, road works, and rail enabling activities . Coordinate NOCs, permits, authority approvals, access approvals, and utility shutdown requirements . Liaise with utility owners for HV/MV/LV cables, telecom/fiber-optic, water, sewerage, drainage, TSE, and other services . Manage coordination for utility identification, protection, diversion, relocation, cutover, testing, and commissioning . Maintain stakeholder registers, interface matrices, approval trackers, action logs, and communication records . Arrange and lead stakeholder meetings, technical workshops, coordination meetings, and site inspections . Identify stakeholder constraints, conflicts, and risks and develop timely mitigation and resolution strategies . Coordinate with design and construction teams to incorporate authority and stakeholder requirements into project deliverables. Follow up on outstanding NOCs, permits, technical comments, approvals, and stakeholder actions to prevent programme delays. Manage communication regarding traffic diversions, road closures, temporary access, utility shutdowns, and construction impacts . Resolve stakeholder issues and escalate critical matters affecting programme, cost, safety, or construction progress . Ensure all stakeholder commitments, approvals, and requirements are properly documented, tracked, and closed out . &#xa0; Bachelor’s degree in Civil Engineering, Project Management, Business Administration, or a related discipline. Minimum 10–15 years of relevant experience in stakeholder management and authority coordination. Previous experience in rail, metro, road, or major infrastructure projects is preferred. Strong experience liaising with government authorities, utility providers, contractors, consultants, and external stakeholders. In-depth knowledge of UAE authority requirements, particularly RTA, DEWA, Dubai Municipality, and relevant regulatory bodies. Experience in obtaining NOCs, permits, approvals, and authority clearances. Ability to develop and implement stakeholder engagement strategies and communication plans. Experience in managing stakeholder registers, tracking approvals, resolving conflicts, and mitigating stakeholder-related risks. Previous experience working with an engineering consultancy is preferred. Strong negotiation, communication, presentation, and relationship management skills. Proficiency in English; Arabic language skills are an advantage.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165130499-stakeholder-manager",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "civil",
-        "project management",
-        "construction",
-        "commissioning"
-      ],
-      "seniority": "Lead",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T21:20:06.164Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_a4a9101ad22091",
-      "title": "Scheduler Civil works",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Develop, maintain, and update detailed project schedules for civil works, roadworks, enabling works, and utility relocation activities. Prepare baseline programmes, detailed work schedules, and look-ahead programmes in accordance with project requirements. Coordinate with the Project Manager, Resident Engineer, engineers, and contractors to establish construction priorities and milestones. Plan and monitor activities related to site clearance, demolition, excavation, earthworks, road construction, and infrastructure works. Integrate wet and dry utility relocation activities into the overall construction programme. Coordinate schedules for water, sewerage, stormwater, irrigation, TSE, electrical, telecom, and street lighting diversions. Monitor planned versus actual progress and identify delays, critical activities, and potential programme slippages. Update project schedules using Primavera P6 or Microsoft Project, as required. Prepare weekly and monthly progress reports, S-curves, progress charts, and schedule performance reports. Develop two-week, three-week, and monthly look-ahead programmes to support site execution and resource planning. Identify critical path activities, programme constraints, and interfaces between civil works and utility relocation. Assess the impact of design changes, authority approvals, NOCs, utility clashes, and unforeseen site conditions on project schedules. Coordinate with stakeholders and utility authorities to incorporate approval timelines, shutdowns, and service diversion requirements into the programme. Review contractor baseline programmes, revised schedules, recovery programmes, and extension-of-time submissions. Analyse delays and recommend mitigation measures, resource adjustments, and recovery strategies. Monitor manpower, equipment, and material requirements against planned construction activities. Track procurement, material approvals, shop drawings, method statements, and other deliverables affecting construction progress. Conduct progress review meetings and follow up on outstanding activities and corrective actions. Maintain accurate progress records and validate reported achievements against actual site conditions. Ensure compliance with project reporting procedures, contractual milestones, and RTA programme requirements. Bachelor’s degree in Civil Engineering, Construction Management, or a related discipline. Minimum 7–10 years of relevant experience in project planning and scheduling of civil works. Previous experience in rail, metro, road, or major infrastructure projects is preferred. Advanced proficiency in Primavera P6 and MS Project. Strong experience in developing, reviewing, and updating baseline and detailed construction schedules. Experience in Critical Path Method (CPM), progress monitoring, delay analysis, and recovery schedules. Ability to review contractor schedules and assess construction sequencing, milestones, and resource allocation. Knowledge of Earned Value Management (EVM), S-curves, and project performance reporting. Familiarity with Extension of Time (EOT) claims and time impact analysis. Previous experience working with an engineering consultancy is preferred. Strong analytical, coordination, communication, and reporting skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165130259-scheduler-civil-works",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "civil",
-        "primavera",
-        "p6",
-        "scheduler",
-        "procurement",
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T21:17:31.506Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_0315e3c343290a",
-      "title": "Road Engineer",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Civil Engineer – Enabling Works / Utility Relocation – RTA Supervise and coordinate civil enabling works in accordance with approved drawings, specifications, and RTA requirements. Manage and coordinate relocation, diversion, protection, and reinstatement of existing utilities and services . Coordinate with RTA, utility authorities, service providers, contractors, and other stakeholders for service diversion works. Review utility survey information, existing as-built drawings, trial pit records, and site investigation reports. Coordinate wet utility relocations , including water, sewerage, stormwater, irrigation, and TSE networks. Coordinate dry utility relocations , including LV/MV electrical cables, telecom, street lighting, ducts, and associated infrastructure. Review shop drawings, method statements, material submissions, temporary works, and utility diversion proposals. Identify and resolve clashes between existing utilities, proposed infrastructure, and enabling works. Supervise excavation, trenching, utility protection, diversion, installation, testing, and reinstatement activities. Coordinate temporary connections, shutdowns, tie-ins, and commissioning of relocated services. Ensure adequate protection of existing live utilities during excavation and construction activities. Coordinate road opening, temporary access, traffic diversion, and reinstatement requirements with relevant authorities. Monitor utility relocation works to ensure compliance with approved RTA standards, specifications, and NOCs. Coordinate with surveyors to verify utility alignments, levels, coordinates, and clearances. Inspect completed utility works and ensure testing and commissioning are completed before final connections. Coordinate enabling works such as demolition, site clearance, temporary roads, access works, hoarding, and temporary drainage. Monitor construction progress and coordinate utility relocation activities with the overall project programme. Prepare and follow up RFIs, inspection requests, NCRs, technical queries, and site instructions. Identify construction risks, utility conflicts, and potential delays and recommend appropriate mitigation measures. Coordinate with contractors and stakeholders to resolve site constraints and maintain uninterrupted project progress. Ensure proper reinstatement of roads, pavements, kerbs, landscaping, and other affected infrastructure. Verify and maintain accurate records of relocated services and coordinate preparation of as-built drawings. Ensure compliance with RTA HSE requirements, approved traffic management plans, and safe working practices. Provide technical support to the Resident Engineer and project management team for utility and enabling works. Participate in coordination meetings, site inspections, authority meetings, and progress reviews with RTA and stakeholders. Bachelor's degree in Civil Engineering, Transportation Engineering or a related discipline. Minimum 10 years of relevant experience in road engineering and construction supervision. Previous experience on major road, highway, infrastructure or metro projects. Strong technical knowledge of road geometry, pavement design, earthworks and asphalt construction. Experience in road diversions, temporary traffic management and road reinstatement works. Experience reviewing IFC drawings, shop drawings, method statements, material submittals and ITPs. Strong understanding of road construction materials, compaction and pavement testing requirements. Familiarity with RTA, Dubai Municipality, AASHTO and relevant UAE road construction standards. Experience in road markings, signage, kerbs, footpaths and associated drainage works. Experience in resolving technical issues and interfaces between roads, utilities and rail infrastructure. Experience coordinating with contractors, consultants and government authorities. Previous experience working with an engineering consultancy is preferred. UAE project experience is highly preferred. Strong t …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165123183-road-engineer",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "civil",
-        "project management",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T20:36:21.587Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_e8b013d11c5d89",
-      "title": "Utility Engineer - Dry",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Manage and supervise dry utility diversion, relocation, protection, and reinstatement works associated infrastructure projects. Coordinate relocation of HV, MV and LV electrical cables , including associated substations and power infrastructure. Manage telecommunication, fiber-optic, ICT, ELV, CCTV, ITS, and traffic signal cable relocation works. Review existing utility records, as-built drawings, GIS data, survey information, and utility detection reports . Coordinate GPR surveys, trial pits, cable detection, and physical verification of existing underground services. Identify and resolve utility clashes and conflicts with rail structures, roads, foundations, drainage, and other infrastructure. Prepare and review utility diversion drawings, cable routes, profiles, duct layouts, and protection details . Coordinate with RTA, DEWA, telecom operators, utility providers, and other authorities for approvals and NOCs. Prepare and review method statements, ITPs, risk assessments, and construction procedures for dry utility works. Supervise installation of duct banks, cable trenches, chambers, draw pits, joint bays, and protective systems . Ensure proper protection of existing live cables using approved concrete encasement, protective slabs, cable tiles, and warning systems . Coordinate cable pulling, jointing, termination, testing, cutover, and commissioning activities. Manage planned shutdowns, isolations, temporary connections, and permanent cable tie-ins with relevant authorities. Ensure compliance with approved authority specifications, project requirements, safety standards, and approved drawings . Coordinate dry utility works with rail systems, signalling, SCADA, traction power, OLE/OCS, stations, and other railway interfaces . Monitor contractors' progress, resources, quality, and compliance with the approved construction programme . Investigate unforeseen and unidentified services and develop appropriate protection or diversion solutions. Review and coordinate testing and commissioning records , including electrical and fiber-optic cable testing. Maintain accurate records of relocated, abandoned, and newly installed services , including coordinates and cable schedules. Ensure completion of as-built drawings, GIS updates, authority approvals, handover documents, and final acceptance for all dry utility works. Bachelor's degree in Electrical Engineering or a related engineering discipline. Minimum 10 years of relevant experience in dry utilities engineering and construction supervision. Previous experience on major infrastructure, metro, rail or road projects. Strong technical knowledge of HV, MV, LV electrical networks, telecom, fiber-optic, ICT, ELV, ITS and street lighting systems. Experience in dry utility diversion, relocation, protection and reinstatement works. Experience reviewing IFC drawings, shop drawings, method statements, material submittals and ITPs. Strong understanding of cable routing, duct banks, cable trenches, chambers and utility separation requirements. Experience in electrical cable testing, fiber-optic testing and commissioning. Familiarity with DEWA, RTA and relevant UAE utility authority standards and regulations. Experience in resolving technical issues, utility clashes and multidisciplinary interfaces. Experience coordinating with contractors, consultants and utility authorities. Previous experience working with an engineering consultancy is preferred. UAE project experience is highly preferred. Strong technical, reporting, stakeholder management and coordination skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165123491-utility-engineer-dry",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "scada",
-        "construction",
-        "commissioning"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T20:34:02.600Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_8ba6fe5f4989c1",
-      "title": "Utility Engineer - Wet",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Supervise and coordinate wet utility relocation, diversion, protection, and installation works in accordance with RTA requirements. Coordinate with RTA, utility authorities, and relevant stakeholders for approvals, NOCs, inspections, and service connections. Manage relocation and diversion of water, sewerage, stormwater, irrigation, TSE, and drainage networks . Review IFC drawings, shop drawings, utility diversion proposals, method statements, and technical submissions. Verify existing utility locations through site surveys, trial pits, GPR investigations, and available as-built records. Identify and resolve clashes between existing/proposed wet utilities and roads, structures, dry utilities, and other infrastructure. Supervise excavation, trenching, pipe installation, bedding, manhole construction, backfilling, and reinstatement works. Ensure correct pipe alignment, levels, gradients, invert levels, connections, and clearances are maintained. Coordinate temporary bypasses, diversions, shutdowns, tie-ins, and connections to existing live networks. Ensure adequate protection of existing operational wet utilities during construction activities. Review contractor material submittals, ITPs, method statements, testing procedures, and shop drawings. Supervise pressure testing, leakage testing, CCTV inspection, flushing, disinfection, and other required utility testing. Coordinate inspections and approvals with relevant authorities prior to commissioning and service activation. Monitor construction progress and coordinate wet utility works with roadworks, dry utilities, structures, and landscaping. Ensure proper construction and installation of manholes, chambers, catch pits, gullies, valve chambers, and associated structures. Check hydraulic levels and ensure proposed connections are compatible with existing network levels and flow requirements. Review RFIs, inspection requests, NCRs, technical queries, and site instructions related to wet utilities. Monitor contractor performance, quality, resources, and progress against the approved project programme. Coordinate with surveyors to verify utility coordinates, levels, alignments, and final as-built information. Ensure proper reinstatement of roads, pavements, kerbs, landscaping, and other affected areas after utility works. Maintain accurate records of existing, relocated, and newly installed wet utilities. Identify construction risks and utility conflicts and recommend suitable mitigation measures. Ensure compliance with RTA standards, approved drawings, project specifications, authority requirements, and HSE procedures . Support the Resident Engineer in technical coordination, stakeholder meetings, site inspections, and resolution of utility-related issues. &#xa0; Bachelor's degree in Civil Engineering, Mechanical Engineering or a related engineering discipline. Minimum 10 years of relevant experience in wet utilities engineering and construction supervision. Previous experience on major infrastructure, metro, rail or road projects. Strong technical knowledge of potable water, sewerage, stormwater, irrigation and drainage networks. Experience in utility diversion, relocation, protection and reinstatement works. Experience reviewing IFC drawings, shop drawings, method statements, material submittals and ITPs. Strong understanding of hydraulic principles, pipeline installation and utility interfaces. Experience in hydrostatic pressure testing, leakage testing, flushing, disinfection and commissioning. Familiarity with DEWA, RTA, Dubai Municipality and relevant UAE authority standards. Experience in resolving technical issues and utility clashes. Previous experience working with an engineering consultancy is preferred. UAE project experience is highly preferred. Strong technical, reporting, stakeholder management and coordination skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165124584-utility-engineer-wet",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "civil",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T20:29:19.406Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_8d5458737b2bfd",
-      "title": "Utilities Inspector 1",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Inspect and supervise wet utility diversion, relocation, protection, and reinstatement works . Inspect installation of potable water, sewerage, stormwater, TSE, irrigation, and drainage networks . Verify works are carried out in accordance with approved IFC drawings, specifications, method statements, and ITPs . Check pipe materials, sizes, classes, fittings, manholes, chambers, catchpits, and associated components . Inspect trench excavation, formation, bedding, pipe laying, jointing, surround, and backfilling . Verify pipe alignment, levels, gradients, invert levels, and coordinates against approved drawings. Witness and inspect pressure testing, leakage testing, flushing, disinfection, and CCTV inspection as applicable. Inspect construction of manholes, chambers, catchpits, headwalls, and drainage structures . Monitor protection and support of existing live utilities during excavation and construction activities. Inspect utility crossings and interfaces with rail structures, roads, foundations, and other services. Coordinate with surveyors to verify line, level, coordinates, and as-built information . Raise and monitor WIRs, NCRs, observations, and site inspection reports as required. Ensure proper implementation of approved temporary bypasses, connections, and diversion arrangements . Inspect reinstatement works, including backfilling, compaction, road/pavement reinstatement, and surface finishes . Coordinate with contractors and utility authorities during inspection, testing, commissioning, and tie-in activities . Verify that approved materials are supported by material approvals, test certificates, and delivery documentation . Monitor site activities for compliance with HSE requirements , particularly excavation and work near existing utilities. Maintain accurate inspection records, photographs, test reports, and quality documentation . Verify completion of as-built surveys and drawings for relocated and newly installed utilities. Support final authority inspection, snagging, commissioning, and handover of wet utility works. Bachelor’s degree or Diploma in Civil Engineering or a related discipline. Minimum 7–10 years of relevant experience in wet utility inspection and infrastructure construction projects. Strong experience in utility diversion, relocation, protection, and reinstatement works. Hands-on experience with potable water, sewerage, stormwater, TSE, irrigation, and drainage networks. Previous experience in rail, metro, road, or major infrastructure projects is preferred. Good knowledge of UAE utility authority standards, including DEWA, Dubai Municipality, and RTA requirements. Experience in reviewing IFC drawings, method statements, ITPs, and material approvals. Sound knowledge of pipeline installation, pressure testing, leakage testing, and commissioning procedures. Familiarity with QA/QC procedures, WIRs, NCRs, and HSE requirements. Previous experience working with an engineering consultancy is preferred. Strong communication, coordination, and technical reporting skills.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165123573-utilities-inspector-1-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "qa/qc",
-        "civil",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T20:25:38.750Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_63e08f1046b476",
-      "title": "Utilities Inspector 2",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Inspect and supervise dry utility diversion, relocation, protection, and reinstatement works . Inspect installation and relocation of HV, MV, LV electrical cables, telecom, fiber-optic, ICT, ELV, CCTV, ITS, and street lighting networks . Verify works comply with approved IFC drawings, specifications, method statements, ITPs, and authority requirements . Inspect duct banks, cable trenches, draw pits, chambers, joint bays, sleeves, and cable protection systems . Verify cable routes, alignment, levels, coordinates, clearances, and separation distances from other utilities. Inspect cable laying, pulling, jointing, termination, and installation in accordance with approved requirements. Monitor excavation and ensure proper identification, protection, and support of existing live cables . Witness required electrical cable testing , including insulation resistance, continuity, sheath and other authority-specified tests. Witness fiber-optic testing , including OTDR and continuity testing where applicable. Inspect installation of protective slabs, concrete encasement, warning tapes, cable tiles, marker posts, and route identification systems . Verify construction of temporary and permanent cable diversions and tie-in arrangements . Coordinate inspections with DEWA, RTA, telecom operators, and other utility authorities . Check approved materials, cable specifications, ducts, chambers, fittings, and accessories before installation. Raise and monitor WIRs, NCRs, observations, and inspection reports for dry utility works. Coordinate with surveyors to verify as-built coordinates, cable routes, levels, and utility locations . Inspect interfaces with rail structures, roads, drainage, stations, signalling, SCADA, traction power, and OLE/OCS systems . Monitor contractor compliance with approved construction methodology, quality requirements, and HSE procedures . Inspect reinstatement of trenches, roads, pavements, and affected areas following completion of cable works. Verify completion of testing, commissioning, authority approvals, and snagging prior to handover. Maintain complete inspection records, test reports, photographs, as-built drawings, and handover documentation for dry utilities. Bachelor's degree or Diploma in Electrical Engineering or a related engineering discipline. Minimum 5–10 years of relevant experience in dry utility inspection and construction supervision. Previous experience on major infrastructure, metro, rail or road projects. Strong knowledge of electrical, telecom, ICT and street lighting infrastructure. Familiarity with DEWA, RTA and UAE utility authority standards and regulations. Experience reviewing IFC drawings, method statements, ITPs and material approvals. Experience in cable testing, commissioning and utility handover procedures. Previous experience working with an engineering consultancy is preferred. Strong inspection, documentation, reporting and coordination skills. UAE project experience is highly preferred.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165123568-utilities-inspector-2",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "scada",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-03T20:19:28.008Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_5a9dc6056233b0",
-      "title": "Architect",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "• Under general supervision, performs routine duties.&#xa0; • Displays knowledge and abilities to evaluate, select and apply standard engineering techniques, procedures and criteria to meet basic engineering and construction specifications.&#xa0; • Displays applications of sound professional judgment on details of work.&#xa0; • Independently performs walk-downs and inspections of installed commodities to assure conformance with specifications and design.&#xa0; • Performs quantity surveys for tracking and reporting.&#xa0; • May provide technical direction to drafters, technicians, and surveyors.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165010344-architect",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "construction"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-03T11:15:37.554Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_cb1c11b7a71f52",
-      "title": "Engineer - Mechanical - Water & Wastewater إماراتيين (خلاصة القيد)",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "We are seeking a motivated Mechanical Engineer to join our MEICA team and support the design and delivery of pumping stations, HVAC systems and associated water infrastructure projects. The successful candidate will work under the guidance of senior engineers and gain practical experience across different design stages, including concept, schematic, detailed design, tender documentation and IFC. The role will involve technical calculations, equipment selection, preparation of drawings and reports, interdisciplinary coordination, and compliance with relevant client and authority requirements. Key Responsibilities Develop an understanding of the mechanical design of potable water, firefighting, irrigation, sewage, stormwater and treated sewage effluent pumping stations. Assist senior engineers with mechanical calculations, equipment selection, equipment schedules, technical specifications and design reports. Sizing and selection of pumps, valves, pipework, pressure vessels, lifting equipment and other mechanical systems under appropriate supervision. Review hydraulic information, pump duties, system requirements and equipment operating conditions. Preparing pumping-station layouts, process flow diagrams, piping arrangements and mechanical schematics. Assist senior engineers with cooling-load calculations, ventilation calculations, duct sizing and the selection of HVAC equipment. Preparing design reports, equipment schedules, specifications, calculations and technical drawings. Coordinate with electrical, instrumentation, structural, architectural, BIM and other project disciplines. Reviewing supplier information, technical submissions and client comments. Participate in design meetings, technical workshops and site visits under the supervision of senior engineers. Apply relevant project requirements, engineering standards and company quality procedures. Complete assigned tasks under supervision and actively participate in training and professional development. &#xa0;&#xa0; Minimum Qualifications Understanding of fluid mechanics, hydraulics, pumps, piping systems and mechanical equipment. Basic knowledge of HVAC principles, including cooling-load calculations, air-conditioning, ventilation, ductwork and equipment selection. Familiarity with engineering drawings and technical documentation. Good written and verbal communication skills in English. Ability to work collaboratively within a multidisciplinary team. Good analytical, organisational and problem-solving skills. Willingness to learn and take responsibility for assigned tasks. Preferred Skills Basic knowledge of pumps, pumping-station design and water or wastewater infrastructure. Familiarity with HVAC design standards and guidance, including international standard requirements. Familiarity with software such as AutoCAD, Revit, Navisworks, Microsoft Excel, HAP or similar HVAC calculation software, and pump-selection tools. Awareness of BIM-based design and interdisciplinary coordination processes. Basic knowledge of relevant standards and authority requirements in the UAE or wider Middle East. Previous internship or academic project experience related to pumps, piping, HVAC, water infrastructure or mechanical building services. Interest in developing a long-term career in water infrastructure and MEICA engineering. Degree in Mechanical Engineering&#xa0;",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164489029-engineer-mechanical-water-wastewater-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "piping",
-        "pressure vessels",
-        "pumps",
-        "valves",
-        "instrumentation",
-        "electrical",
-        "structural",
-        "hvac",
-        "autocad"
-      ],
-      "seniority": "Mid",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-01T07:16:52.853Z",
-      "first_seen": "2026-12-04T02:56:32.511488+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
     },
     {
       "id": "smartrecruiters_15c6c8bff55830",
@@ -5606,32 +5524,7 @@
       },
       "posted": null,
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
-    },
-    {
-      "id": "workday_7822a778d93b90",
-      "title": "MEA Core Payments Product Manager, Vice President",
-      "company": "Citi",
-      "location": "Dubai United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Role Overview: The MEA Domestic Payments business is leading the transformation to deliver standardized, scalable, and next-generation payments infrastructure across our network of 26 markets. In the Middle East & Africa (MEA) region, the payment landscape is experiencing rapid digital acceleration, characterized by regulatory FMI modernization, Internal Platform Modernization, ISO 20022 adoption, rapidly growing client needs and open banking integrations. As the MEA Payments Core Payments Product Manager , you will be a strategic leader responsible for driving the product development lifecycle, market expansion, and commercialization of domestic payment solutions across the MEA footprint. Working across a dynamic multi-country matrix, you will define the regional product roadmap, partner with country market infrastructure operators, central banks, technology teams, operations, sales, and coverage partners to deploy resilient, market-leading solutions that solve complex treasury challenges for multinational corporations, financial institutions, and public sector clients. Key Responsibilities: Define and execute the end-to-end product strategy and roadmap for Core Domestic Payments- ACH and RTGS and Value-Added Services like Payroll, Tax, OBO across MEA markets. Monitor regulatory frameworks, central bank mandates, clearing FMI infrastructure evolutions (RTGS, ACH) and client trends across MEA, translating them into competitive product features and scalable commercial capabilities. Lead the end-to-end product lifecycle from opportunity assessment, Business case development and Business Requirement to technical scoping, testing oversight, operational readiness and market launch. Work with Global product and various stakeholder functions to scope and prioritize cluster and country product releases, balancing strategic business growth, regulatory compliance, client demand, and technology investments. Serve as the primary regional product champion and subject matter expert for MEA core Payments products, collaborating closely with Services heads, Sales, Corporate Banking, and Relationship Managers to drive pipeline growth, client adoption, and revenue targets. Lead internal and external training sessions, product commercialization campaigns, marketing collateral creation, and product release roadshows across MEA countries. Partner with Technology, Implementations, Client Operations, and Client Service teams to optimize end-to-end transaction processing and client onboarding experiences. Work with countries and risk partners to conduct rigorous controls reviews, PAP and capability grid attestations, transaction monitoring alignment, Sanctions/AML controls, and operational risk assessments. Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm’s reputation and safeguarding Citigroup, its clients, and assets by driving compliance with applicable laws, rules, and regulations, adhering to Policy, applying sound ethical judgment, and managing control issues with full transparency. Lead product commercialization campaigns, marketing collateral creation, and product release roadshows across MEA countries and be engaged with Sales to drive the agenda with Sales/banking and clients Drive the fee initiatives across MEA to enable revenue growth through Repricing and Champion that. Fee growth is critical for the Payments business esp from increasing the Client Wallet and Citi’s Market share. Job Qualifications: Knowledge, Experience & Skills: 6–10&#43; years of direct experience in transaction banking, cash management, or payments product management with proven track record in product development and delivery. In-depth understanding of the Middle East & Africa (MEA) payments ecosystem, clearing houses, domestic schemes, regulatory landscape, and central bank initiatives. Proven experience with Core Payments , ACH and RTGS FMIs, ISO 20022 messaging standards, APIs, and Open Banking framew …",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/MEA-Core-Payments-Product-Manager_261013154",
-      "source": "Workday:Citi",
-      "company_type": "employer",
-      "industry": "Financial Services / Fintech",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "aws"
-      ],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_ec1602a29298ec",
@@ -5656,115 +5549,6 @@
       "last_seen": "2026-12-21T08:33:09.196259+00:00"
     },
     {
-      "id": "smartrecruiters_ba9e052727e891",
-      "title": "Wet Utilities Inspector",
-      "company": "AECOM",
-      "location": "Abu Dhabi, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "We're looking for a Wet Utilities Inspector to join our infrastructure project team in Abu Dhabi, United Arab Emirates. In this role, you will play a critical part in ensuring the quality and compliance of wet utilities construction works. You will inspect and monitor all aspects of wet utilities installation, from pipeline laying to testing and commissioning, while maintaining meticulous documentation and fostering collaborative relationships with project stakeholders. Your analytical mindset, organizational skills, and commitment to excellence will be essential in delivering successful infrastructure projects. Inspect wet utilities construction works, including stormwater drainage, sewerage, potable water, and irrigation networks, ensuring full compliance with approved drawings and specifications Conduct thorough inspections of pipeline installations, manholes, catch basins, gullies, chambers, valves, fittings, and associated structures Verify pipeline alignment, levels, gradients, bedding, jointing, and installation quality in accordance with project requirements and approved documentation Monitor excavation, shoring, dewatering, pipe laying, backfilling, and compaction operations to ensure adherence to method statements and best practices Oversee pressure testing, leakage testing, CCTV inspections, and other required testing procedures in compliance with project specifications Inspect concrete works and precast elements associated with wet utilities networks Review and evaluate Inspection Requests (IRs), method statements, shop drawings, and material submittals for approval Verify that all materials delivered to site comply with approved submittals and meet project quality standards Monitor reinstatement works and coordinate effectively with roads, utilities, and other project teams to ensure seamless integration Identify defective or non-conforming works promptly and follow up on corrective actions with transparency and assertiveness Coordinate and communicate efficiently with the Resident Engineer, Assistant Resident Engineer, Contractor, surveyors, and other utility inspectors Maintain comprehensive inspection records, daily reports, testing documentation, and quality assurance files Support final inspections, testing, commissioning, and handover procedures for wet utilities networks Provide clear and detailed reporting on project progress, compliance status, and any issues requiring resolution **Required Education:** Diploma or Bachelor's Degree in Civil Engineering or related discipline **Required Skills and Competencies:** Proficiency in reading and interpreting construction drawings, specifications, method statements, and inspection procedures Excellent documentation and report-writing skills with meticulous attention to detail Solid understanding of testing methodologies (pressure testing, leakage testing, CCTV inspections) Effective communication, coordination, and organizational abilities Site safety awareness and commitment to health and safety compliance **Required Experience:** Minimum relevant experience in wet utilities inspection on infrastructure projects Demonstrated experience with pipeline installation, testing, and compaction operations Proven knowledge of stormwater drainage, sewerage, potable water, and irrigation network systems",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164527109-wet-utilities-inspector",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "pipeline",
-        "valves",
-        "civil",
-        "construction",
-        "commissioning",
-        "quality control"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-01T10:43:15.231Z",
-      "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_016d7ac3f52152",
-      "title": "Practice Director - Building Structures",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "AECOM is currently seeking a Practice Director - Structures, to join our Buildings Design practice in the UAE. The successful candidate will be responsible&#xa0;for leading the technical, commercial, and operational performance of the Structural Engineering Practice within the Building Design. The role combines senior project leadership on major building projects with responsibility for developing people, technical excellence, quality standards, and the strategic growth of the structural engineering discipline. As the discipline leader, you will be accountable for ensuring the Structural Engineering Practice delivers safe, innovative, sustainable, and commercially successful solutions while maintaining the highest standards of technical quality and professional excellence. Responsibilities: Project Delivery & Technical Leadership&#xa0; Project Leadership Act as Project Director, Design Director, Lead Structural Engineer, or Technical Director on major and complex building projects. Provide senior structural engineering leadership across all project phases from concept design through construction support. Lead multidisciplinary design teams in the delivery of high-profile developments. Ensure structural solutions align with project objectives, schedule, budget, sustainability targets, and construction methodology. Client Leadership Act as a trusted advisor to clients, developers, architects, contractors, and government stakeholders. Build and maintain long-term client relationships. Support business development, proposal preparation, interviews, and strategic pursuits. Promote the Structures Practice through industry engagement and thought leadership. Technical Governance Provide technical oversight and assurance across the portfolio of structural projects. Lead design reviews, independent technical checks, and risk management processes. Ensure compliance with applicable building codes, design standards, and company quality requirements. Drive consistency in engineering delivery methodologies, digital design, and technical innovation. Commercial Performance Accountable for project profitability and commercial outcomes on assigned projects. Support fee development, project forecasting, resource planning, and financial performance management. Monitor project risks, scope management, and contractual obligations. Identify and manage technical and commercial opportunities throughout project lifecycles. Innovation and Technical Excellence Drive adoption of advanced structural design methodologies and digital engineering tools. Promote sustainable, resilient, and innovative structural design solutions. Lead development of best practice guidance, technical standards, and engineering procedures. Practice Leadership & People Management &#xa0; Discipline Leadership Develop and implement the strategic plan for the Structural Engineering Practice. Establish annual business, capability, and growth objectives. Ensure alignment with Buildings business priorities and market sector strategies. Drive continuous improvement initiatives across the practice. People Leadership Lead, mentor, and develop Structural Directors, Associate Directors, Principal Engineers, Senior Engineers, and Graduate Engineers. Foster a culture of technical excellence, collaboration, accountability, and innovation. Conduct performance reviews and career development discussions. Support succession planning and leadership development initiatives. Resource Management Oversee workforce planning and utilisation across the structures team. Ensure appropriate technical capability and project resourcing. Support recruitment, retention, and talent acquisition strategies. Technical Capability Development Promote technical training, professional development, and knowledge sharing. Encourage professional registration and chartership attainment. Lead communities of practice and technical forums. Support development of future technical leaders. &#xa0; &#xa0; &#xa0; Bachelor's Degree in …",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164519180-practice-director-building-structures",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "structural",
-        "construction"
-      ],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-12-01T10:08:11.407Z",
-      "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_ce1319168e5e8a",
-      "title": "Graduate Engineer - Mechanical إماراتيين (خلاصة القيد)",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "• Builds analytic and design skills. • Conducts engineering design under the supervision of an experienced engineer. • Creates designs, calculations, sketches, diagrams, schematic drawings, and final working drawings under the supervision of an experienced engineer. • Collects and analyzes data under the supervision of an experienced engineer. • Uses computer software as a tool for solving basic engineering problems. • Performs work in accordance with agreed upon budget and schedule under supervision. UAE National with a family book Holds a bachelor's degree in Mechanical Engineering Graduated in 2024 or onwards Strong foundation in mechanical engineering principles and theory Proficiency with CAD software (such as AutoCAD, SolidWorks, or equivalent) Demonstrated analytical and problem-solving abilities Ability to create technical drawings, sketches, and schematic diagrams Strong attention to detail and commitment to accuracy in technical work Excellent written and verbal communication skills Ability to work collaboratively within a team environment Willingness to learn and develop professional engineering skills under mentorship &#xa0;",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164501619-graduate-engineer-mechanical-",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "autocad"
-      ],
-      "seniority": "Junior",
-      "shutdown": false,
-      "nationals_only": {
-        "country": "United Arab Emirates",
-        "level": "only"
-      },
-      "posted": "2026-12-01T08:41:41.524Z",
-      "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
-      "id": "smartrecruiters_e48b0daf451801",
-      "title": "Resident Engineer - Utilities/ Road",
-      "company": "AECOM",
-      "location": "Dubai, UAE, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "Lead and manage supervision of road, utilities, and infrastructure works in accordance with approved drawings, specifications, and project requirements. Provide strong technical leadership for relocation, diversion, protection, and installation of existing and proposed wet and dry utilities. Coordinate relocation of water, sewerage, stormwater, irrigation, TSE, and drainage networks. Supervise dry utility diversions, including electrical, telecom, street lighting, LV/MV cables, ducts, and associated infrastructure. Coordinate with utility authorities, service providers, contractors, and stakeholders for NOCs, approvals, shutdowns, and tie-in works. Review utility diversion proposals, shop drawings, method statements, and temporary works submissions. Verify existing utility locations through site investigations, trial pits, surveys, and available as-built information. Manage interfaces between road construction and existing/proposed utility networks to prevent service conflicts and damage. Supervise road works including earthworks, subgrade, pavement, kerbs, footpaths, road drainage, and associated infrastructure. Ensure utility works are executed in accordance with approved IFC drawings, specifications, authority requirements, and approved method statements. Monitor construction progress and coordinate sequencing of utility relocation works with the overall road construction programme. Review and resolve technical issues related to utility clashes, level conflicts, invert levels, clearances, and service crossings. Coordinate planned shutdowns, temporary connections, diversions, and commissioning of existing utility services. Ensure protection measures are implemented for existing live utilities during excavation and construction activities. Coordinate with survey teams to verify utility alignments, levels, coordinates, and final as-built information. Monitor quality, testing, inspection, and commissioning of relocated utilities before connection to existing networks. Lead coordination meetings with contractors, utility authorities, consultants, and other project stakeholders. Review inspection requests, material approvals, test reports, NCRs, RFIs, and technical submissions related to utilities and road works. Monitor HSE compliance, traffic management, excavation safety, and protection of public and existing infrastructure. Provide technical guidance to inspectors and site supervision teams and ensure timely resolution of construction issues. Review progress against the approved programme and report delays, risks, constraints, and required mitigation measures. Coordinate interfaces between wet utilities, dry utilities, structures, landscaping, street lighting, and road works. Ensure proper reinstatement of roads and existing infrastructure following completion of utility relocation works. Review contractor as-built drawings and ensure all relocated utilities are accurately recorded before project handover. Support the Project Manager/Resident Engineer team in stakeholder coordination, authority approvals, and successful project delivery. Qualifications – Resident Engineer Bachelor’s degree in Civil Engineering or a related engineering discipline. Minimum 15 years of relevant experience in construction supervision and infrastructure projects. Previous experience as a Resident Engineer on large-scale infrastructure, rail or metro projects. Strong knowledge of construction methodologies, contract administration and quality and safety standards. Experience in contractor management and stakeholder coordination. UAE infrastructure project experience, preferably with RTA. Excellent communication, leadership and problem-solving skills. Professional engineering certification or chartered status is preferred.",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164496049-resident-engineer-utilities-road",
-      "source": "SmartRecruiters:AECOM",
-      "company_type": "employer",
-      "industry": "Construction / Infrastructure",
-      "salary": null,
-      "contact": null,
-      "skills": [
-        "electrical",
-        "civil",
-        "construction",
-        "commissioning",
-        "hse"
-      ],
-      "seniority": "Mid",
-      "shutdown": true,
-      "nationals_only": null,
-      "posted": "2026-12-01T08:14:18.934Z",
-      "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
-    },
-    {
       "id": "adecco_f06a455bb680ea",
       "title": "Integration Manager - RBWM",
       "company": "Adecco Middle East (agency)",
@@ -5784,7 +5568,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:08.232Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_0bee51b4f6e217",
@@ -5806,7 +5590,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:41:15.859Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_30b5f1b6543c71",
@@ -5828,7 +5612,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:39:07.395Z",
       "first_seen": "2026-12-01T18:50:31.274906+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_e39fd7f0fdddb2",
@@ -5872,7 +5656,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-29T09:59:05.694842+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_2c780f222aad6b",
@@ -5962,7 +5746,7 @@
       "nationals_only": null,
       "posted": "2026-10-04T00:00:00.0000000",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_dbb73395ada88b",
@@ -6006,7 +5790,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_ea3eb7b551f16b",
@@ -6028,7 +5812,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_0b0a5194038c38",
@@ -6072,7 +5856,7 @@
       "nationals_only": null,
       "posted": "2026-11-30T13:46:54.429Z",
       "first_seen": "2026-11-28T09:55:55.515947+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_7bfe5210a33a3c",
@@ -6104,7 +5888,7 @@
       "nationals_only": null,
       "posted": "2026-11-27",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_533c48d60e6a9a",
@@ -6174,7 +5958,7 @@
       "nationals_only": null,
       "posted": "2026-11-27T06:14:20.727Z",
       "first_seen": "2026-11-27T10:38:48.850572+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_71acc1ec9dbd8f",
@@ -6196,7 +5980,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-26T10:35:07.394144+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_9131ddb8a3c50c",
@@ -6427,7 +6211,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T12:40:41.82Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_7f428c45f8bf59",
@@ -6449,7 +6233,7 @@
       "nationals_only": null,
       "posted": "2026-12-17T11:31:00.076Z",
       "first_seen": "2026-11-24T12:08:48.922981+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_e45418bbfd5c57",
@@ -6471,7 +6255,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-23T10:27:32.009074+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_c197a1665bd05d",
@@ -6714,7 +6498,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-20T09:49:16.807434+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_a5413e557979a6",
@@ -6806,7 +6590,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-13T09:14:43.658235+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_3c989a4217dea6",
@@ -6830,7 +6614,7 @@
       "nationals_only": null,
       "posted": "2026-12-07T05:44:38.395Z",
       "first_seen": "2026-11-12T09:27:35.198170+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_5839da55de1cac",
@@ -6855,7 +6639,7 @@
       },
       "posted": null,
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_6ba7f3da54173d",
@@ -6968,7 +6752,7 @@
       "nationals_only": null,
       "posted": "2026-11-20T11:46:16.511Z",
       "first_seen": "2026-11-10T09:26:13.286649+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_e37efe7762d31f",
@@ -7036,7 +6820,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_c1c8f03827c4ea",
@@ -7058,7 +6842,7 @@
       "nationals_only": null,
       "posted": "2026-11-19T09:13:47.237Z",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "greenhouse_574263ca6e88fd",
@@ -7082,7 +6866,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-11-09T09:22:23.421492+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_95ee2c1794aad3",
@@ -7305,7 +7089,7 @@
       },
       "posted": null,
       "first_seen": "2026-11-03T09:10:14.286766+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_f249d0fe25fd38",
@@ -7349,7 +7133,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-30T08:15:59.711958+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_dbf9fc6277f610",
@@ -7373,7 +7157,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_e087e19f25ccfa",
@@ -7395,7 +7179,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-28T08:02:14.251686+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "jooble_b6e9888780d049",
@@ -7466,7 +7250,7 @@
       },
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_fde0bf49e9a6e4",
@@ -7488,7 +7272,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_a95795b5e181fa",
@@ -7510,7 +7294,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_f0860183ca3e12",
@@ -7532,7 +7316,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_030f28e7b3eaf9",
@@ -7554,7 +7338,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_232c37e5a99325",
@@ -7576,7 +7360,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-20T07:18:37.503603+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_444807c659c9b8",
@@ -7666,7 +7450,7 @@
       "nationals_only": null,
       "posted": "2026-11-23T06:10:36.968Z",
       "first_seen": "2026-10-17T06:42:57.450627+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_dd63261211fc58",
@@ -7690,7 +7474,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-14T07:16:12.482081+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "greenhouse_49871af9dacca0",
@@ -7714,7 +7498,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-10T08:13:58.108102+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "greenhouse_032c40b2e45e11",
@@ -7736,7 +7520,7 @@
       "nationals_only": null,
       "posted": "2026-11-11T00:19:36-05:00",
       "first_seen": "2026-10-09T08:38:11.365757+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_2fb0cf90746570",
@@ -7808,7 +7592,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_203ad7940f91e8",
@@ -7828,9 +7612,9 @@
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-11-20T11:25:09.873Z",
+      "posted": "2026-12-28T23:00:13.844Z",
       "first_seen": "2026-10-06T08:43:41.891304+00:00",
-      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "adecco_0c7469a47172a3",
@@ -7852,7 +7636,7 @@
       "nationals_only": null,
       "posted": "2026-12-14T23:01:00.66Z",
       "first_seen": "2026-10-01T08:31:00.507323+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_3d879023b85a50",
@@ -7874,7 +7658,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-24T07:23:48.158981+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_ce001c9350e305",
@@ -7896,7 +7680,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_ee0d3598f7f528",
@@ -7918,7 +7702,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-23T07:31:13.184070+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_00985246a85c20",
@@ -7965,7 +7749,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-19T07:08:16.796516+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_f3cf58b664cae5",
@@ -7991,28 +7775,6 @@
       "posted": null,
       "first_seen": "2026-09-15T07:24:07.162600+00:00",
       "last_seen": "2026-12-13T15:41:31.362550+00:00"
-    },
-    {
-      "id": "greenhouse_c748c667d24d90",
-      "title": "Senior Strategy and Care Transformation Manager",
-      "company": "Careem",
-      "location": "Dubai, United Arab Emirates",
-      "country": "United Arab Emirates",
-      "city": "Dubai",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Careem is building the Everything App for the greater Middle East — making it easy to move around, order food and groceries, manage payments, and more. Our purpose is simple: to simplify and improve people’s lives and build an awesome organisation that inspires.</span><br><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Since 2012, Careem has enabled earnings for over 2.5 million Captains, simplified the lives of more than 70 million customers, and built a platform where the region’s best talent and entrepreneurs thrive. We operate in 70+ cities across 10 countries, from Morocco to Pakistan.</span></p> <p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\"><strong data-stringify-type=\"bold\"><em data-stringify-type=\"italic\">We’re now entering our next chapter — one powered by AI. We’re looking for AI talent: curious problem-solvers who know how to apply AI to build tools, automate workflows, and create real impact. Whether it’s streamlining operations, enhancing customer experience, or reimagining internal systems — we want people who can make Careem work smarter and move faster.</em></strong></span></p></div><p>This role sits at the intersection of Operations, Care, Product, and Finance — turning business priorities into structured programs, and using data and policy design to make customer experience consistent, efficient, and scalable across every market and business line we operate in.</p> <p>You'll act as an individual contributor with real strategic influence: owning recurring performance reviews with vertical and market leads, running the analysis that shapes product and commercial roadmaps, and leading the policy decisions that define how the business treats its customers when things go right — and when they don't.</p> <h3><strong>Key Responsibilities</strong></h3> <h4><strong>1. Performance Governance &amp; Business Reviews</strong></h4> <ul> <li> <p>Own the cadence of recurring performance reviews across multiple business lines — monthly and weekly reviews, goal check-ins, and steering updates — ensuring decks are current, owners are clear, and action items get tracked to closure.</p> </li> <li> <p>Partner with vertical, commercial, and finance leads to keep review formats, targets, and metrics consistent as the business evolves.</p> </li> <li> <p>Build a single, credible view of operational and customer experience performance that leadership can act on.<br><br></p> </li> </ul> <h4><strong>2. End-2-End Customer Experience Governance including ownership of L0 metrics</strong></h4> <ul> <li>Aligns Product, Operations, Care around shared journey-level priorities and drive consistent policy and quality of service.</li> <li>Leads experience reviews, journey mapping workshops, and gap-closure plans.</li> <li>Ensures policy, process, product, and communication remain consistent even as platforms evolve.</li> <li>Creates a unified view of customer experience performance across teams.</li> <li>Own CSAT and Contact Rate Careem-level L0 metrics for Care.</li> </ul> <h4><strong>3. Cohort-Led Customer Policy Design</strong></h4> <ul> <li>Lead the design and rollout of customer-facing policies — refunds, compensation, service-recovery thresholds — balancing customer experience against cost.</li> <li>Develop segment-led (cohort-based) policies that treat customers differently based on value and history, while keeping the system simple enough to operate at scale.</li> <li>Run the governance forums that keep policy application consistent across markets, and partner with legacy or market-specific teams to bring outlying markets onto a common framework over time.</li> </ul> <h4><strong>4. Contact Rate &amp; Product led Defect Reduction</strong></h4> <ul> <li>Own and publish a regular, company-wide contact rate report — tracking performance against target by business line, surfacing the to …",
-      "url": "https://boards.greenhouse.io/careem/jobs/8789147002?gh_jid=8789147002",
-      "source": "Greenhouse:Careem",
-      "company_type": "employer",
-      "industry": "Technology / Software",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-11-11T00:19:36-05:00",
-      "first_seen": "2026-09-15T07:24:07.162600+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
     },
     {
       "id": "workday_b31fdfd2672f0f",
@@ -8064,7 +7826,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-14T07:41:43.306024+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_3aa7ee86ff2047",
@@ -8086,7 +7848,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-12T06:59:01.132025+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_b3525642bcc43a",
@@ -8111,7 +7873,7 @@
       },
       "posted": null,
       "first_seen": "2026-09-09T07:11:30.035851+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_462bd958a27613",
@@ -8133,7 +7895,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-09-02T06:55:48.239515+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_c40c57c5bd2672",
@@ -8155,7 +7917,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-29T08:45:00.667472+00:00",
-      "last_seen": "2026-12-20T07:44:09.997741+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_83df1a560ba2d1",
@@ -8177,7 +7939,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-27T12:28:16.914679+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_c11993eadb0bbf",
@@ -8199,7 +7961,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-26T03:08:02.529733+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_a5c1b1bb384e0f",
@@ -8221,7 +7983,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_766dbed08a52d4",
@@ -8243,7 +8005,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_e9a913c36bc008",
@@ -8265,7 +8027,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_813eeb7a43342b",
@@ -8287,7 +8049,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_c0e57b6f0c1668",
@@ -8309,7 +8071,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_53db029847a594",
@@ -8331,7 +8093,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_424c4fd2592327",
@@ -8353,7 +8115,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-22T02:57:01.236021+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "lever_af277b157a8110",
@@ -8375,7 +8137,7 @@
       "nationals_only": null,
       "posted": "2026-08-19T09:20:20.297000+00:00",
       "first_seen": "2026-08-20T02:59:48.277457+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_a50c277738c42b",
@@ -8399,7 +8161,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_85fb7755a4a609",
@@ -8421,7 +8183,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-18T02:58:04.969253+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_a2a575b9312b53",
@@ -8443,7 +8205,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_42b264b9e100aa",
@@ -8467,7 +8229,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-08-08T03:29:42.597132+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "nadia global_1205b2cb9a43c5",
@@ -8563,7 +8325,7 @@
       },
       "posted": null,
       "first_seen": "2026-07-17T05:17:37.069139+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_03a6e5f8299469",
@@ -8588,7 +8350,7 @@
       },
       "posted": null,
       "first_seen": "2026-06-30T06:16:28.416198+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_8900de8dfaf0da",
@@ -8613,7 +8375,7 @@
       },
       "posted": null,
       "first_seen": "2026-06-04T06:46:48.564591+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_0ac40216fc0c64",
@@ -8622,23 +8384,20 @@
       "location": "Abu Dhabi",
       "country": "United Arab Emirates",
       "city": "Abu Dhabi",
-      "description": "Sulzer is a leading engineering company with a proud heritage of innovation. Join our global team to grow your expertise and develop innovative solutions that enable a prosperous and more sustainable society. About the role Join Sulzer's Gas Turbine Service Centre in Abu Dhabi! About the Job We're looking for a Gas Turbine Cleanline Operator to support the cleaning, preparation, and processing of gas turbine and rotating equipment components within our workshop. Location: KEZAD - Abu Dhabi Clean gas turbine, compressor, pump, and steam turbine components. Operate chemical cleaning tanks and cleaning equipment. Perform grit blasting and vapor blasting activities. Carry out manual cleaning and preparation of components. Operate ball burnishing and surface treatment equipment. Support inspection and repair teams by ensuring components are prepared to the required standards. Maintain a safe, clean, and organized work area. Follow company quality, safety and environmental procedures at all times. Workshop Operations Safely handle, move and prepare components using approved workshop practices. Support disassembly, cleaning, inspection, and assembly teams by ensuring components are processed efficiently and on schedule. Maintain work areas, equipment and tooling in a clean and serviceable condition. Complete cleaning records, route cards and workshop documentation accurately. Ensure all work is completed in accordance with company procedures, OEM requirements and quality standards. Report quality concerns, damaged components, or process deviations to supervision. Support continuous improvement initiatives to improve workshop efficiency, quality, and productivity. Health, Safety & Environment Adhere to all company health, safety, environmental, and quality requirements. Wear and maintain appropriate PPE when handling chemicals, blasting equipment, and rotating equipment components. Ensure safe handling, storage, and disposal of cleaning agents and consumables. Actively contribute to maintaining a safe working environment and report hazards, unsafe acts or near misses. Essential skills Experience working in a workshop, manufacturing, maintenance, overhaul, production, or industrial environment. Ability to safely use hand tools, workshop equipment and cleaning machinery. Ability to follow technical instructions, standard operating procedures, and safety requirements. Good attention to detail and commitment to quality. Team player with a flexible and proactive approach. Why Join Us? Full training provided. Work on world-class gas turbines and rotating equipment. Career development opportunities within a global engineering company. Supportive team and modern workshop environment. What we offer you Sulzer is an equal opportunity employer. We believe in the strength of a diverse workforce and are committed to offering an inclusive work environment. We are proud to be recognized as a Top Employer 2026 in Brazil, Canada, China, Finland, Germany, Ireland, Mexico, Switzerland, South Africa, the UK and the USA.",
+      "description": "",
       "url": "https://sulzer.wd502.myworkdayjobs.com/en-US/SulzerJobs/job/Abu-Dhabi/Gas-Turbine-Cleanline-Operator_SJR96053",
       "source": "Workday:Sulzer",
       "company_type": "service",
       "industry": "Energy / Oil & Gas",
       "salary": null,
       "contact": null,
-      "skills": [
-        "rotating equipment",
-        "turbines"
-      ],
+      "skills": [],
       "seniority": "Mid",
       "shutdown": false,
       "nationals_only": null,
-      "posted": "2026-10-15",
+      "posted": null,
       "first_seen": "2026-06-01T07:25:53.508134+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "jooble_c599368f77c64b",
@@ -8660,7 +8419,7 @@
       "nationals_only": null,
       "posted": "2026-02-27T00:00:00.0000000",
       "first_seen": "2026-06-01T07:11:07.314658+00:00",
-      "last_seen": "2026-12-28T09:28:57.425654+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_974901cd5b0a51",
@@ -8669,23 +8428,25 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "Citi Commercial Bank offers its clients the convenience, a global banking network, thought leadership and global financial capabilities of Citi. We deliver extensive industry knowledge, local expertise and dedicated service support to Mid-Market companies, with an international footprint. We are focused on providing banking and financial solutions to our clients across 5 key growth industries - Business & Professional Services, Industrials, Digital, Technology & Communications, Consumer and Healthcare. The primary responsibility of the Associate will be, in cooperation with the Senior Relationship Managers, servicing the banking & financing needs of international Mid-Market clients, deepening existing client relationships and acquiring & onboarding new commercial banking clients. Responsibilities : Build relationships with Citi network and operational teams, becoming one of the key contacts for clients’ requests, internal requests/escalation and resolution. Support Senior Relationship manager in management of assigned portfolio of clients. Work closely with Senior Relationship Managers to ensure we provide a 'Client First' approach and help to deliver outstanding day to day banking & operational support to our Mid-Market clients. In cooperation with Senior Relationship Manager calls on clients and maximise ‘One Citi’ client experience, by proactively leveraging and sharing Citi’s market leading insights, global network and solutions. Monitor and support products’ implementation processes, clients on-boarding process and manage sales CRM platform. Liaise with Relationship Associate to ensure adherence to global KYC (Know Your Customer) standards during the onboarding process and, on an ongoing basis, ensuring the appropriate compliance deliverables are met. Develops and maintains strong ties with Commercial Banking teams across the globe, in particular CCB colleagues working across the same sector vertical, CCB colleagues supporting subsidiary businesses overseas (Commercial Subsidiaries Group). Collaborate and work closely with various product teams (cash sales, trade finance, markets, corporate finance), Underwriting / Risk teams. Work with Senior Relationship Managers to analyse client relationships, risks & opportunities, assists with credit application write-up, financial spreading, deal structuring, returns calculation, documentation review & preparation. Administrate the credit relationship of clients, ensuring the proper application of policies and institutional processes. Understand key commercial banking processes & solutions, including Transactional Banking, FX, Trade, Treasury, Working Capital and Lending products. Support Senior Relationship Managers on solutioning assessment, preparation of pitch books and meeting materials, assists with new clients’ acquisition. Work collaboratively with key internal stakeholders across CCB, share best practice across teams in order to deliver 'best in class' relationship management to new and existing clients. Appropriately assess risk when business decisions are made, demonstrating consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behaviour, conduct and business practices, and escalating, managing and reporting control issues with transparency. Qualifications: 5-8 years of experience Previous banking experience Working within Commercial/Corporate banking is desirable. Experience in a Client Relationship role or client facing role. Sales, presentation and communication skills. Focus on first class service quality. Analytical and credit skills High level of self-motivation Knowledge of general banking processes, general understanding of commercial banking solutions Ability to build & develop strong client relationships. Effective collaboration skills with Senior Relationship Managers and Commercial Bank …",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Junior-Banker---C12---DUBAI--UAE-Nationals-Only-_26941282-1",
       "source": "Workday:Citi",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [],
+      "skills": [
+        "aws"
+      ],
       "seniority": "Junior",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "only"
       },
-      "posted": null,
+      "posted": "2026-03-03",
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_a81ffc2a760d08",
@@ -8710,7 +8471,7 @@
       },
       "posted": null,
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_533e141f6ae318",
@@ -8732,7 +8493,7 @@
       "nationals_only": null,
       "posted": null,
       "first_seen": "2026-06-01T06:52:46.088053+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     },
     {
       "id": "workday_5c87f40917af87",
@@ -8741,45 +8502,25 @@
       "location": "Dubai United Arab Emirates",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "description": "",
+      "description": "The ten week summer analyst program starts in June and begins with an introduction to Citi and Corporate Banking. You will then join a team where you will gain a real-hands on experience by working on a number of live projects as well as attending speaker presentations. High performing summer analysts will be considered for a full time position in 2026 after graduation. Your time here will look something like this... Supporting the team in identifying and executing complex complex problems Analyzing transaction flows of the world's largest financial institutions Be a part of the front end of technological development for the financial transaction space. Work and support more than 50 different geographies across the region to deliver the best solutions to our clients. Work with Private Bankers to identify prospects and present value propositions offered by fiduciary offshore structures (trusts, investment holding vehicles and insurance solutions) to high-net-worth clients of Citi Private Bank (CPB). Attend client meetings with Bankers and participate in presentations and sales pitches We want to hear from you if... You are due to graduate in 2026 On course to achieve a 3.0 GPA out of 4.0 (or equivalent) at undergraduate level in any degree Keen interest in a career in financial services Who we think will be a great fit... We’re looking for motivated individuals, who are eager to start their careers at a global organization, tend to think globally, and have an innovative outlook on business. We know that anyone, not just those with business degrees can have a knack for business, so we’re open to all disciplines and candidates with diverse work experience. We value diversity and so do you. We’ll also be looking for the following: Excellent interpersonal skills to deal internally and externally with clients. Strong analytical and Presentation skills Desire to develop a deep understanding of the financial industry Intellectual curiosity and proactive approach to searching for new and creative ideas Articulate, strong communication, planning, and organisational skills You also have a strong desire to learn, are proactive and good at building rapport and relationships in team environments. Unquestioned commitment to integrity ethical decision-making We review applications on a rolling basis and therefore encourage you to apply as soon as possible. ------------------------------------------------------ Job Family Group: Private Client Coverage ------------------------------------------------------ Job Family: Development Program ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Citi is an equal opportunity and affirmative action employer. Qualified applicants will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. Citigroup Inc. and its subsidiaries (&#34;Citi”) invite all qualified interested applicants to apply for career opportunities. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi . View the &#34; EEO is the Law &#34; poster. View the EEO is the Law Supplement . View the EEO Policy Statement . View the Pay Transparency Posting",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/XMLNAME-2025-Wealth-Management-Summer-Internship--Dubai--UAE--UAE-Nationals-preferred-_25820546",
       "source": "Workday:Citi",
       "company_type": "employer",
       "industry": "Financial Services / Fintech",
       "salary": null,
       "contact": null,
-      "skills": [],
+      "skills": [
+        "offshore"
+      ],
       "seniority": "Junior",
       "shutdown": false,
       "nationals_only": {
         "country": "United Arab Emirates",
         "level": "preferred"
       },
-      "posted": null,
+      "posted": "2025-01-16",
       "first_seen": "2026-05-31T20:44:17.034244+00:00",
-      "last_seen": "2026-12-24T08:26:42.653098+00:00"
-    },
-    {
-      "id": "workday_540531d44b0712",
-      "title": "Executive Clinical Director, Pharmacy - Cleveland Clinic Abu Dhabi",
-      "company": "Cleveland Clinic",
-      "location": "Cleveland Clinic Abu Dhabi",
-      "country": "United Arab Emirates",
-      "city": "Abu Dhabi",
-      "description": "At Cleveland Clinic Health System, we believe in a better future for healthcare. And each of us is responsible for honoring our commitment to excellence, pushing the boundaries and transforming the patient experience, every day. We all have the power to help, heal and change lives — beginning with our own. That’s the power of the Cleveland Clinic Health System team, and The Power of Every One. Job Title Executive Clinical Director, Pharmacy - Cleveland Clinic Abu Dhabi Location Facility Cleveland Clinic Abu Dhabi Department Job Code T97812 Shift Days Schedule 8:00am-5:00pm Job Summary This position requires relocation to Abu Dhabi. The Executive Clinical Director, Pharmacy provides high level leadership, strategic direction and advocacy in the management of Pharmacy services at CCAD. Reporting to the CMO, the Executive Clinical Director, Pharmacy develops the overall strategy and plan for the support and delivery of operations of pharmacy programs and services to achieve the vision for CCAD, including outcomes and workforce issues at a strategic and tactical level. This position is also responsible for planning, directing and coordinating the activities of the pharmacy to ensure efficient, innovative and cost-effective pharmacy service. Job Details Primary Job Responsibilities: Leads the development, implementation and evaluation of the annual strategic plan and ensures effective mechanisms for the involvement of the Division’s leadership team in decision making Provides strategic leadership in facilitating compliance with operational standards and regulations, through assessment and monitoring of Pharmacy practices, processes and systems Leads the application of digital and artificial intelligence to support innovative pharmacy services Responsible for all operational aspects of the Inpatient and Outpatient pharmacy, including leading and continuously enhancing the effectiveness of Patient and Provider Access functions for the Cleveland Clinic. Plans, implements and manages the provision of pharmaceutical care in all pharmacies and patient care areas Coordinates operations among pharmacies and patient care areas to ensure appropriate levels of program offerings, access and consistent levels of service quality, regulatory compliance and financial performance. Ensures the cost-effectiveness of pharmacy service provisions and operations throughout CCAD. Ensures consistent compliance with applicable legislative, regulatory and/or accreditation standards relating to pharmaceuticals within pharmacies and other patient care areas. Enables the appropriate placement, facilitation and expedition of all pharmacy flow transactions, including direct and emergency patient admissions and transfers, in accordance with established clinical standards. Oversees the preparation and dispensing of medications. Develops standards and takes necessary actions to ensure the consistency and quality of pharmaceutical care and customer service. Works with patients and professional staff to design and implement therapy plans to produce specific therapeutic outcomes for patients. Manages purchasing activities to ensure adequate supplies and drug inventory, adhering to regulatory and financial compliance. Ensures adequate staffing levels to provide safe and effective pharmacy services. Reviews and advocate changes jointly with Quality Management team on how to implement them and provide training, tools and techniques to enable caregivers to achieve quality standards and practice in a safe manner. Contributes to the development of the strategic and operational planning across CCAD in line with regional Healthcare strategy and Health Authority Abu Dhabi. Work closely with Hospital, Administration, Physicians and other key stakeholders, to identify new and emerging approaches to enhancing pharmacy access for patients. Responsible for executing the overall direction and strategy to build strong centralized support teams. Organize functions of department through …",
-      "url": "https://ccf.wd1.myworkdayjobs.com/en-US/ClevelandClinicCareers/job/Cleveland-Clinic-Abu-Dhabi/Executive-Clinical-Director--Pharmacy---Cleveland-Clinic-Abu-Dhabi_334548-1",
-      "source": "Workday:Cleveland Clinic",
-      "company_type": "employer",
-      "industry": "Healthcare / Pharma",
-      "salary": null,
-      "contact": null,
-      "skills": [],
-      "seniority": "Lead",
-      "shutdown": false,
-      "nationals_only": null,
-      "posted": "2026-03-26",
-      "first_seen": "2026-05-31T20:44:17.034244+00:00",
-      "last_seen": "2026-12-07T11:08:16.301232+00:00"
+      "last_seen": "2026-12-29T09:14:07.515395+00:00"
     }
   ]
 }
